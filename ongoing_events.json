@@ -10,7 +10,7 @@
       },
       "label": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -228,7 +228,7 @@
       "label": "Russisches Kriegsschiff versenkt: \"Für Russland ist Libyen eine Art Rückzugsort\"",
       "first_seen": "2026-07-11",
       "last_seen": "2026-11-23",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -290,26 +290,6 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
-        },
-        {
-          "lat": 63.89170750753761,
-          "lon": 104.64065720566703
-        },
-        {
-          "lat": 58.75218127512657,
-          "lon": 106.68996853296085
-        },
-        {
-          "lat": 61.014012417195836,
-          "lon": 107.59616221004215
-        },
-        {
-          "lat": 59.25291085239335,
-          "lon": 106.21855336145138
-        },
-        {
-          "lat": 61.854176447827875,
-          "lon": 107.23642564585488
         }
       ],
       "url": "https://www.tagesschau.de/ausland/afrika/angriff-russisches-kriegsschiff-libyen-100.html"
@@ -326,7 +306,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-hackerangriffe-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-24",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -428,83 +408,6 @@
         {
           "lat": 35.67827396692878,
           "lon": -95.01808241792573
-        },
-        {
-          "lat": 37.912293099314276,
-          "lon": -92.94674763864657
-        },
-        {
-          "lat": 34.091124287829764,
-          "lon": -93.97216174578706
-        },
-        {
-          "lat": 38.516843244090175,
-          "lon": -93.15389588562758
-        },
-        {
-          "lat": 37.95085245789026,
-          "lon": -95.99543142612114
-        },
-        {
-          "lat": 39.36966268424379,
-          "lon": -98.28475842366234
-        }
-      ]
-    },
-    {
-      "id": "conflict-venezuela",
-      "type": "conflict",
-      "location": {
-        "name": "Venezuela",
-        "lat": 6.4238,
-        "lon": -66.5897
-      },
-      "label": "Militärabkommen zwischen Venezuela und USA unterzeichnet",
-      "url": "https://www.tagesschau.de/ausland/amerika/hegseth-usa-venezuela-100.html",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-22",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 8.817334683946878,
-          "lon": -63.816849261680225
-        },
-        {
-          "lat": 5.244436596954576,
-          "lon": -68.7077330685149
-        },
-        {
-          "lat": 9.387291911060057,
-          "lon": -66.8767734271796
-        },
-        {
-          "lat": 9.352143065066343,
-          "lon": -66.00396067389879
-        },
-        {
-          "lat": 9.321275161565811,
-          "lon": -66.8490023840476
-        },
-        {
-          "lat": 4.629646433342865,
-          "lon": -68.07646643578492
-        },
-        {
-          "lat": 3.845205584183849,
-          "lon": -67.4416373838445
-        },
-        {
-          "lat": 7.336814982341094,
-          "lon": -64.02238072056413
-        },
-        {
-          "lat": 3.7483024854141527,
-          "lon": -64.8595090116656
-        },
-        {
-          "lat": 7.144762339015902,
-          "lon": -65.72526677432161
         }
       ]
     },
@@ -519,7 +422,7 @@
       "label": "Brücken-Krieg: Gefahr für Kiew, Probleme für Russlands Logistik",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -736,7 +639,7 @@
       "label": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -943,63 +846,6 @@
       ]
     },
     {
-      "id": "conflict-finnland",
-      "type": "conflict",
-      "location": {
-        "name": "Finnland",
-        "lat": 61.9241,
-        "lon": 25.7482
-      },
-      "label": "Finnland meldet Drohnenangriff auf russischen Frachter in der Ostsee",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-ostsee-drohnenangriff-russland-frachter-100.html",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 62.30672159968322,
-          "lon": 27.17858149886541
-        },
-        {
-          "lat": 59.220770335414045,
-          "lon": 24.002133800210697
-        },
-        {
-          "lat": 59.48229835573393,
-          "lon": 27.738715846524045
-        },
-        {
-          "lat": 63.14017111539135,
-          "lon": 27.4764406437975
-        },
-        {
-          "lat": 64.82319201392417,
-          "lon": 24.836392215675534
-        },
-        {
-          "lat": 63.65674915187206,
-          "lon": 25.670649660236588
-        },
-        {
-          "lat": 62.76918940387636,
-          "lon": 23.199192752437245
-        },
-        {
-          "lat": 64.26424177213892,
-          "lon": 24.852290586328902
-        },
-        {
-          "lat": 59.865343346999694,
-          "lon": 24.99410054439518
-        },
-        {
-          "lat": 59.63571420566766,
-          "lon": 23.809951201064735
-        }
-      ]
-    },
-    {
       "id": "conflict-israel",
       "type": "conflict",
       "location": {
@@ -1011,7 +857,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-28",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1053,26 +899,6 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        },
-        {
-          "lat": 33.667045385569,
-          "lon": 33.15317554738726
-        },
-        {
-          "lat": 29.549608924856667,
-          "lon": 34.40519982712045
-        },
-        {
-          "lat": 32.82189403034779,
-          "lon": 36.296864544441654
-        },
-        {
-          "lat": 33.22593395540617,
-          "lon": 36.612669738017644
-        },
-        {
-          "lat": 33.23906464817435,
-          "lon": 36.00755101522187
         }
       ]
     },
@@ -1088,7 +914,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1210,26 +1036,6 @@
         {
           "lat": 4.155472672048717,
           "lon": -77.10116920315305
-        },
-        {
-          "lat": 7.14903248913226,
-          "lon": -74.86856911440196
-        },
-        {
-          "lat": 5.702418735580965,
-          "lon": -74.82501585144283
-        },
-        {
-          "lat": 7.494182176703979,
-          "lon": -76.66335091238535
-        },
-        {
-          "lat": 6.7388238730966865,
-          "lon": -73.49481198920364
-        },
-        {
-          "lat": 4.951203261657316,
-          "lon": -73.4216497091635
         }
       ]
     },
@@ -1302,7 +1108,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-27",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1364,26 +1170,6 @@
         {
           "lat": 51.4887623228762,
           "lon": 7.895969145136994
-        },
-        {
-          "lat": 49.51761492907515,
-          "lon": 8.686865152180978
-        },
-        {
-          "lat": 49.444432054698915,
-          "lon": 10.35149013834167
-        },
-        {
-          "lat": 49.353474452191726,
-          "lon": 9.222896063214957
-        },
-        {
-          "lat": 53.15928180700652,
-          "lon": 12.677392928248711
-        },
-        {
-          "lat": 51.17650378913572,
-          "lon": 11.876194805039255
         }
       ]
     },
@@ -1414,8 +1200,8 @@
       "label": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
       "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "intensity": 1,
+      "last_seen": "2026-11-29",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1477,6 +1263,26 @@
         {
           "lat": 47.76184917882337,
           "lon": 10.448911370491006
+        },
+        {
+          "lat": 46.100550875037335,
+          "lon": 5.726467261169796
+        },
+        {
+          "lat": 44.20566566148183,
+          "lon": 8.989085961971801
+        },
+        {
+          "lat": 45.27748271381633,
+          "lon": 9.306299156024771
+        },
+        {
+          "lat": 46.10938897167295,
+          "lon": 10.563858827849934
+        },
+        {
+          "lat": 44.80608860602953,
+          "lon": 7.728708598842194
         }
       ]
     },
@@ -1488,11 +1294,11 @@
         "lat": 32.4279,
         "lon": 53.688
       },
-      "label": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-      "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+      "label": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "intensity": 1,
+      "last_seen": "2026-11-29",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1554,9 +1360,122 @@
         {
           "lat": 35.299067077652914,
           "lon": 53.862193762981846
+        },
+        {
+          "lat": 35.12243445535492,
+          "lon": 56.26643792708089
+        },
+        {
+          "lat": 32.26638421062307,
+          "lon": 52.70885998096058
+        },
+        {
+          "lat": 33.90225158269349,
+          "lon": 54.011027908178754
+        },
+        {
+          "lat": 33.23949674790958,
+          "lon": 51.214738362975126
+        },
+        {
+          "lat": 30.222955083649946,
+          "lon": 52.005883823839454
         }
       ]
+    },
+    {
+      "id": "conflict-libyen",
+      "type": "conflict",
+      "location": {
+        "name": "Libyen",
+        "lat": 26.3351,
+        "lon": 17.2283
+      },
+      "label": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 23.47978737462179,
+          "lon": 17.088390569327608
+        },
+        {
+          "lat": 23.784829680654063,
+          "lon": 15.61476816960221
+        },
+        {
+          "lat": 24.869972605357056,
+          "lon": 16.719640690406816
+        },
+        {
+          "lat": 28.671498192061204,
+          "lon": 19.847828313078807
+        },
+        {
+          "lat": 24.98078974302283,
+          "lon": 15.914259124398875
+        },
+        {
+          "lat": 24.27911873902977,
+          "lon": 18.807847416553727
+        },
+        {
+          "lat": 28.721350191225262,
+          "lon": 16.21213246408399
+        },
+        {
+          "lat": 24.538037247977346,
+          "lon": 15.741752780319716
+        },
+        {
+          "lat": 27.865747629529857,
+          "lon": 14.484544726538715
+        },
+        {
+          "lat": 28.596847474610282,
+          "lon": 19.77877193624789
+        },
+        {
+          "lat": 26.57790252103759,
+          "lon": 18.2065731989348
+        },
+        {
+          "lat": 28.446574072819455,
+          "lon": 15.534780332581905
+        },
+        {
+          "lat": 25.92898001137271,
+          "lon": 15.987227266988654
+        },
+        {
+          "lat": 24.84945615111011,
+          "lon": 14.608006666427597
+        },
+        {
+          "lat": 24.189190656352718,
+          "lon": 20.080108795670935
+        }
+      ]
+    },
+    {
+      "id": "protest-georgien",
+      "type": "protest",
+      "location": {
+        "name": "Georgien",
+        "lat": 42.3154,
+        "lon": 43.3569
+      },
+      "label": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ],
-  "updated_at": "2026-11-28"
+  "updated_at": "2026-11-29"
 }
