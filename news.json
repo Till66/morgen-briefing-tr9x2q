@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:05:03.843432+00:00",
+  "generated_at": "2026-11-30T15:03:09.064240+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,6 +45,118 @@
   },
   "articles": [
     {
+      "title": "Mit Motivation zu guten Leistungen",
+      "summary": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 15:55:31 +0100"
+    },
+    {
+      "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
+      "summary": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 14:26:40 +0100"
+    },
+    {
+      "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
+      "summary": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 15:34:08 +0100"
+    },
+    {
+      "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+      "summary": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden. Die Bundestagsfraktionen von SPD, Linke und Grünen wollen vor Ort protestieren. Linke-Kandidatin von Angern hofft weiter auf eine überparteiliche Lösung.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+      "category": "politik",
+      "event_type": "protest",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 10:45:51 +0100"
+    },
+    {
+      "title": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
+      "summary": "Der FDP-Vorsitzende Kubicki nennt es \"die Beschlusslage der Wirklichkeit anzupassen\". Ab sofort dürfen Mandatsträger der Partei auch mit der AfD abstimmen. Ein alter Vorstandsbeschluss dazu wurde gekippt.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 04:05:42 +0100"
+    },
+    {
+      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "summary": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 08:04:34 +0100"
+    },
+    {
+      "title": "Schuster bleibt Präsident des Zentralrats der Juden",
+      "summary": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Zentralrats der Juden. Nun ist er für eine vierte Amtszeit wiedergewählt worden. Während der Antisemitismus zunimmt, wolle er bleiben - und nicht gehen, wenn es schwierig wird.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 29 Nov 2026 17:56:34 +0100"
+    },
+    {
       "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
       "summary": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
       "source": "Aktuelle Nachrichten aus Deutschland",
@@ -61,122 +173,10 @@
       "published": "Sun, 29 Nov 2026 13:41:44 +0100"
     },
     {
-      "title": "Wie der geplante Spritpreisdeckel aussehen soll",
-      "summary": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 13:27:10 +0100"
-    },
-    {
-      "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
-      "summary": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 11:17:27 +0100"
-    },
-    {
-      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
-      "summary": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 12:49:46 +0100"
-    },
-    {
-      "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
-      "summary": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker und M. Ebert.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Chile",
-        "lat": -35.6751,
-        "lon": -71.543
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 05:30:53 +0100"
-    },
-    {
-      "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
-      "summary": "Pfiffe, Buhrufe und Parteiaustritte teils via Saalmikrofon: Beim BSW-Bundesparteitag prallte Wagenknechts Idee vom \"Magdeburger Weg\" auf den Wunsch nach klarer Abgrenzung zur AfD. Durchgesetzt hat sich Wagenknecht - mit Folgen. Von A. Budweg.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 21:06:42 +0100"
-    },
-    {
-      "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
-      "summary": "Das BSW sucht die Nähe zur AfD - doch dort reagiert man wenig euphorisch. Niemand wisse, wofür das BSW stehe, sagt AfD-Politiker Brandner. Die Partei sei \"mausetot\". Die Linkspartei kommt zu einem ähnlichen Schluss.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 20:10:23 +0100"
-    },
-    {
-      "title": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
-      "summary": "Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann: Hubertus Heil. Auf dem Juso-Bundeskongress warb er um Unterstützung. Aber auch eine hoch gehandelte SPD-Frau meldete sich zu Wort. Von N. Kohnert und C. Nagel.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 18:15:17 +0100"
-    },
-    {
-      "title": "Warum die Preise wieder stärker steigen könnten",
-      "summary": "Zwar steigen die Preise aktuell nicht mehr so rasant wie 2022 und 2023. Doch Preiserwartungen der Unternehmen und höhere Erzeugerpreise geben Anlass zur Sorge. Was kommt im neuen Jahr auf Verbraucher zu? Von Steffen Clement.",
+      "title": "Preise und Steuern steigen - der Frust auch",
+      "summary": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -186,7 +186,55 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 18:46:10 +0100"
+      "published": "Mon, 30 Nov 2026 15:27:44 +0100"
+    },
+    {
+      "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+      "summary": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 15:27:43 +0100"
+    },
+    {
+      "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
+      "summary": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 14:43:37 +0100"
+    },
+    {
+      "title": "Was beim Wechsel der Kfz-Versicherung zu beachten ist",
+      "summary": "Um mehr als 60 Prozent sind die Preise für Kfz-Versicherungen in den vergangenen fünf Jahren gestiegen. Wer allerdings seinen Vertrag wechseln will, sollte nicht nur auf die Kündigungsfrist achten. Von C. Dörr und L.-M. Hiltscher.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 28 Nov 2026 08:21:53 +0100"
     },
     {
       "title": "So einfach kann man schlüssellose Autos mit Keyless Go knacken",
@@ -205,10 +253,10 @@
       "published": "Sat, 28 Nov 2026 08:21:53 +0100"
     },
     {
-      "title": "Marktbericht: Schnäppchenjagd an der Börse",
-      "summary": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende. Vor allem Technologie-Werte steigen.",
+      "title": "Ökonomen kritisieren Schweitzers Rentenkonzept",
+      "summary": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -218,13 +266,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 18:30:38 +0100"
+      "published": "Mon, 30 Nov 2026 13:49:24 +0100"
     },
     {
-      "title": "Wie Firmen mit Weiterbildung gegen Fachkräftemangel vorbeugen",
-      "summary": "Der demografische Wandel kommt immer stärker am Arbeitsmarkt an. Auch gezielte Zuwanderung kann den Fachkräftemangel nicht mehr ausgleichen. Viele Firmen setzen daher auf Weiterbildung. Von Axel John.",
+      "title": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
+      "summary": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt zwanzig Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/demografie-fachkraefte-weiterbildung-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -234,13 +282,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 10:57:51 +0100"
+      "published": "Mon, 30 Nov 2026 14:03:31 +0100"
     },
     {
-      "title": "Arbeitslosenzahl sinkt im November nur leicht - wenig Herbstbelebung",
-      "summary": "Für die deutsche Wirtschaft sah es zuletzt wieder etwas besser aus. Doch die übliche Belebung des Arbeitsmarktes im Herbst ist größtenteils ausgeblieben. Auch im November ging die Zahl der Arbeitslosen nur leicht zurück.",
+      "title": "Experten kritisieren vorzeitige Rente",
+      "summary": "Dass viele Menschen Regelungen für einen Vorruhestand nutzen, verschärft den Fachkräftemangel. Doch gerade die Autoindustrie versucht, auf diesem Weg Stellen abzubauen. Experten sehen das kritisch. Von J. Bartlitz.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -250,55 +298,113 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 10:57:19 +0100"
+      "published": "Sun, 29 Nov 2026 17:11:15 +0100"
     },
     {
-      "title": "Rekordhohe Arbeitslosigkeit bei Menschen mit Schwerbehinderung",
-      "summary": "Menschen mit Schwerbehinderung bekommen die gesamtwirtschaftliche Lage besonders stark zu spüren. Die Arbeitslosenquote bei ihnen lag im Jahresdurchschnitt 2025 mit zwölf Prozent fast doppelt so hoch wie im gesamten Arbeitsmarkt.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
+      "title": "USA melden Zerstörung von iranischer Seedrohne",
+      "summary": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
       },
-      "connections": [],
+      "connections": [
+        {
+          "from": {
+            "name": "USA",
+            "lat": 37.0902,
+            "lon": -95.7129
+          },
+          "to": {
+            "name": "Iran",
+            "lat": 32.4279,
+            "lon": 53.688
+          }
+        }
+      ],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 05:13:07 +0100"
+      "published": "Mon, 30 Nov 2026 14:22:46 +0100"
     },
     {
-      "title": "SAP erwägt offenbar Abbau von Tausenden Stellen",
-      "summary": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen. Hintergrund soll auch die Automatisierung durch Künstliche Intelligenz sein.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
+      "title": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+      "summary": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "Den Haag",
+        "lat": 52.0705,
+        "lon": 4.3007
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 12:09:46 +0100"
+      "published": "Mon, 30 Nov 2026 13:51:07 +0100"
     },
     {
-      "title": "SAP meldet verdächtige Aktivitäten",
-      "summary": "Mitarbeiter des Softwareriesen sollen prüfen, ob sie Zugangsdaten ändern müssen: Laut einem Medienbericht gab es einen Hackerangriff auf SAP. Das aber will der DAX-Konzern nicht bestätigen.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-hacker-angriff-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
+      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "summary": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Von S. Biegger.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+      "category": "konflikte",
+      "event_type": "conflict",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 07:48:30 +0100"
+      "published": "Sun, 29 Nov 2026 19:19:36 +0100"
+    },
+    {
+      "title": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+      "summary": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [
+        {
+          "from": {
+            "name": "Deutschland",
+            "lat": 51.1657,
+            "lon": 10.4515
+          },
+          "to": {
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
+          }
+        }
+      ],
+      "chokepoint_lane": null,
+      "published": "Sun, 29 Nov 2026 17:08:50 +0100"
+    },
+    {
+      "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+      "summary": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Libyen",
+        "lat": 26.3351,
+        "lon": 17.2283
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 29 Nov 2026 11:00:15 +0100"
     },
     {
       "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
@@ -327,68 +433,36 @@
         }
       ],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 11:36:45 +0100"
+      "published": "Sun, 29 Nov 2026 20:34:37 +0100"
     },
     {
-      "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-      "summary": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
+      "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+      "summary": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Libyen",
-        "lat": 26.3351,
-        "lon": 17.2283
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 11:00:15 +0100"
-    },
-    {
-      "title": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-      "summary": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Schweiz",
-        "lat": 46.8182,
-        "lon": 8.2275
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 10:45:23 +0100"
-    },
-    {
-      "title": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
-      "summary": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen. Innenpolitisch könnte ihm das nutzen. Von M. Allweiss.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Polen",
-        "lat": 51.9194,
-        "lon": 19.1451
+        "name": "Russland",
+        "lat": 61.524,
+        "lon": 105.3188
       },
       "connections": [
         {
           "from": {
-            "name": "Polen",
-            "lat": 51.9194,
-            "lon": 19.1451
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
           },
           "to": {
-            "name": "Ungarn",
-            "lat": 47.1625,
-            "lon": 19.5033
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
           }
         }
       ],
       "chokepoint_lane": null,
-      "published": "Thu, 26 Nov 2026 12:04:32 +0100"
+      "published": "Sun, 29 Nov 2026 15:22:26 +0100"
     },
     {
       "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
@@ -420,118 +494,44 @@
       "published": "Sat, 28 Nov 2026 19:08:12 +0100"
     },
     {
-      "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "summary": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
+      "title": "Schweden: Kristersson wird wieder Ministerpräsident",
+      "summary": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          },
-          "to": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 13:16:17 +0100"
-    },
-    {
-      "title": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
-      "summary": "Die Ukraine braucht viel Geld wegen der Schäden durch russische Luftangriffe. Das kommt oft von der EU. Journalisten und Politiker decken Fälle mutmaßlicher Korruption auf - und bewegen damit etwas. Von F. Kellermann.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 26 Nov 2026 08:53:31 +0100"
-    },
-    {
-      "title": "Brücken-Krieg: Gefahr für Kiew, Probleme für Russlands Logistik",
-      "summary": "Kiew, Saporischschja, Odessa - immer wieder greift Russland ukrainische Brücken an. Im Gegenzug schießt die Ukraine vermehrt zurück - auch auf die Krim-Brücke. Dabei geht es beiden Seiten nicht immer nur um militärische Ziele. Von R. Barth.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Kiew",
-        "lat": 50.4501,
-        "lon": 30.5234
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "Kiew",
-            "lat": 50.4501,
-            "lon": 30.5234
-          },
-          "to": {
-            "name": "Odessa",
-            "lat": 46.4825,
-            "lon": 30.7233
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Wed, 25 Nov 2026 02:40:52 +0100"
-    },
-    {
-      "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-      "summary": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-      "category": "welt",
-      "event_type": "protest",
-      "location": {
-        "name": "Georgien",
-        "lat": 42.3154,
-        "lon": 43.3569
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 10:14:56 +0100"
-    },
-    {
-      "title": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-      "summary": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+      "url": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
       "category": "welt",
       "event_type": "standard",
       "location": {
-        "name": "Taiwan",
-        "lat": 23.6978,
-        "lon": 120.9605
+        "name": "Schweden",
+        "lat": 60.1282,
+        "lon": 18.6435
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 07:12:08 +0100"
+      "published": "Mon, 30 Nov 2026 15:59:06 +0100"
     },
     {
-      "title": "Was die Wahl in Spanien entscheiden könnte",
-      "summary": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+      "title": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
+      "summary": "Der Seeweg von Afrika auf die Kanaren ist gefährlich. Trotzdem wagen ihn wieder mehr Migranten, oft in nicht hochseetauglichen Booten. Nicht alle erreichen ihr Ziel: Mauretaniens Küstenwache fing zuletzt 3.000 Menschen auf dem Wasser ab.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+      "url": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
       "category": "welt",
-      "event_type": "transport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 13:48:06 +0100"
+    },
+    {
+      "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+      "summary": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": "Spanien",
         "lat": 40.4637,
@@ -539,47 +539,15 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 07:04:05 +0100"
+      "published": "Mon, 30 Nov 2026 13:28:48 +0100"
     },
     {
-      "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-      "summary": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
+      "title": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+      "summary": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-      "category": "welt",
-      "event_type": "tension",
-      "location": {
-        "name": "Georgien",
-        "lat": 42.3154,
-        "lon": 43.3569
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 04:35:06 +0100"
-    },
-    {
-      "title": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-      "summary": "Bei erneuten Protesten in Albanien ist es zu Zusammenstößen zwischen Demonstrierenden und der Polizei gekommen. Der Unmut richtet sich seit Monaten gegen Großinvestoren und vermeintlich korrupte Politiker.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
       "category": "welt",
       "event_type": "protest",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 16:50:05 +0100"
-    },
-    {
-      "title": "Durchsuchung bei Le Pens früherem Bürochef",
-      "summary": "Er soll vertrauliche Informationen aus dem Innenministerium erhalten haben: In Frankreich sind die Parteizentrale des Rassemblement National und die Wohnung des früheren Bürochefs von Präsidentschaftskandidatin Le Pen durchsucht worden.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-durchsuchung-ex-mitarbeiter-le-pen-100.html",
-      "category": "welt",
-      "event_type": "standard",
       "location": {
         "name": "Frankreich",
         "lat": 46.2276,
@@ -587,13 +555,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 02:41:50 +0100"
+      "published": "Mon, 30 Nov 2026 13:11:26 +0100"
     },
     {
-      "title": "Serbiens Studenten nominieren Professor als Staatsoberhaupt",
-      "summary": "Die Parlamentswahl im September hatte Serbiens Studentenliste überraschend gewonnen. Nun soll Ende Dezember auch ein neuer Präsident gewählt werden. Ein Universitätsprofessor soll dafür ins Rennen gehen.",
+      "title": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+      "summary": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-professor-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
       "category": "welt",
       "event_type": "standard",
       "location": {
@@ -603,29 +571,61 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 14:37:34 +0100"
+      "published": "Mon, 30 Nov 2026 10:16:27 +0100"
     },
     {
-      "title": "Ursachensuche: EU streitet weiter ums Geld",
-      "summary": "Druck aus Frankreich, Widerstand aus Deutschland und der Gastgeber mit einer ungewöhnlichen Verhandlungsstrategie. Es gibt mehrere Gründe, warum der EU-Sondergipfel zum Haushalt gescheitert ist. Von Sabrina Fritz.",
+      "title": "Spaniens Konservative scheuen rechten Rand nicht",
+      "summary": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
       "category": "welt",
-      "event_type": "tension",
+      "event_type": "standard",
       "location": {
-        "name": "Frankreich",
-        "lat": 46.2276,
-        "lon": 2.2137
+        "name": "Spanien",
+        "lat": 40.4637,
+        "lon": -3.7492
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 27 Nov 2026 14:18:17 +0100"
+      "published": "Mon, 30 Nov 2026 05:43:40 +0100"
     },
     {
-      "title": "Rodeln: Taubitz bei Weltpremiere Zweite",
-      "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Spanien",
+        "lat": 40.4637,
+        "lon": -3.7492
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 10:06:09 +0100"
+    },
+    {
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "summary": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Spanien",
+        "lat": 40.4637,
+        "lon": -3.7492
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 29 Nov 2026 21:29:30 +0100"
+    },
+    {
+      "title": "\"Mein Körper ist am Ende\" - Selina Grotian pausiert für unbestimmte Zeit",
+      "summary": "In dieser Saison kam Selina Grotian noch nicht im Weltcup zum Einsatz. Nun unterbricht sie ihre Saison komplett und deutet mentale Probleme an.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "url": "https://www.sportschau.de/wintersport/biathlon/mein-koerper-ist-am-ende-selina-grotian-unterbricht-saison,grotian-pausiert-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -635,13 +635,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 12:53:14 +0100"
+      "published": "Mon, 30 Nov 2026 11:53:20 +0100"
     },
     {
-      "title": "Deutsche Kombinierer - Top-Ergebnisse und eine Botschaft ans IOC",
-      "summary": "Podien, Top-Ergebnisse und ein Appell ans IOC: Die deutschen Nordischen Kombinierer sind stark in den WM-Winter gestartet und kämpfen zugleich weiter um ihre Olympia-Zukunft.",
+      "title": "Neuer Shootingstar am DSV-Himmel? Das ist Jana Fritz",
+      "summary": "Jana Fritz fährt beim Riesenslalom in Killington überraschend in die Top 10. Wird sie die neue DSV-Hoffnung im Riesenslalom?",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/nordische-kombination/deutsche-kombinierer-top-ergebnisse-und-eine-botschaft-ans-ioc,nordische-kombination-ruka-maenner-106.html",
+      "url": "https://www.sportschau.de/wintersport/ski-alpin/jana-fritz-neuer-shootingstar-am-dsv-himmel,jana-fritz-portraet-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -651,13 +651,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 13:44:00 +0100"
+      "published": "Mon, 30 Nov 2026 15:03:27 +0100"
     },
     {
-      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
-      "summary": "Das erste große Wintersport-Wochenende steht an. Nach den Skirennfahrern und den Skispringern steigen auch die Biathleten, Langläufer und Kombinierer ins Weltcup-Geschehen ein.",
+      "title": "Schießen konnte er schon immer – jetzt verblüfft Strelow auch in der Loipe",
+      "summary": "Es war ein Traumstart für Justus Strelow: Mit zwei zweiten Plätzen und einem fünften Rang hat der 29-Jährige den besten Saisonstart seiner Karriere hingelegt.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "url": "https://www.sportschau.de/wintersport/biathlon/strelows-traumstart-ploetzlich-auch-in-der-loipe-vorn-dabei,biathlon-strelow-traumstart-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -667,13 +667,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 20:33:23 +0100"
+      "published": "Mon, 30 Nov 2026 13:20:31 +0100"
     },
     {
-      "title": "Erst verpokert, dann auf dem Podest: Reisch jubelt in Hinzenbach",
-      "summary": "Am Samstag noch verpokert, am Sonntag obenauf: Agnes Reisch hat dem Deutschen Skiverband das erste Skisprung-Podium in dieser Weltcup-Saison beschert.",
+      "title": "Historischer Heim-Misserfolg kein Grund zur Sorge für deutsche Rodler",
+      "summary": "Erstmals seit 1997 sind die deutschen Rodlerinnen und Rodler ohne einen eigenen Erfolg bei einem Heim-Weltcup geblieben.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/erst-verpokert-dann-auf-dem-podest-reisch-jubelt-in-hinzenbach,skispringen-hinzenbach-frauen-102.html",
+      "url": "https://www.sportschau.de/wintersport/rodeln/deutsches-rodel-team-mit-historischem-heim-misserfolg,historischer-misserfolg-heimweltcup-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -683,13 +683,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 11:49:53 +0100"
+      "published": "Mon, 30 Nov 2026 09:24:19 +0100"
     },
     {
-      "title": "Nach Spiel: Razzia gegen Ultras von Dynamo Dresden",
-      "summary": "Nach dem Zweitliga-Spiel zwischen Dynamo Dresden und St. Pauli hat die Polizei großangelegte Razzien durchgeführt. Der Grund: Verdacht der Bildung einer kriminellen Vereinigung unter Ultras. Selbst das Fanprojekt wurde heimgesucht.",
+      "title": "Anton Grammel rast erstmals aufs Podest",
+      "summary": "Anton Grammel sorgt beim Riesenslalom in Copper Mountain für eine Überraschung: Der 28-Jährige wird Dritter und feiert das beste Weltcup-Ergebnis seiner Karriere. Auch Alexander Schmid überzeugt.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/nach-spiel-razzia-gegen-ultras-von-dynamo-dresden,razzia-dresden-ultras-100.html",
+      "url": "https://www.sportschau.de/regional/br/br-riesenslalom-sensation-grammel-rast-erstmals-aufs-podest-102.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -699,29 +699,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 29 Nov 2026 10:23:12 +0100"
+      "published": "Sun, 29 Nov 2026 23:05:51 +0100"
     },
     {
-      "title": "Hertha BSC ohne Gnade mit Freunden des Karlsruher SC",
-      "summary": "Die Partie stand im Zeichen der Freundschaft - und der Klasse von Hertha BSC. Der überragende Tabellenführer zeigte auch gegen den Karlsruher SC eine Machtdemonstration.",
+      "title": "Aicher furios, Shiffrin enttäuscht erneut",
+      "summary": "Mikaela Shiffrin muss beim Slalom in Killington erneut anderen den Vortritt lassen. Emma Aicher überzeugt mit einer Aufholjagd im zweiten Lauf, während Lena Dürr weit zurückfällt.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/hertha-ohne-gnade-mit-karlsruher-freunden,spielbericht-hertha-bsc-karlsruher-sc-100.html",
-      "category": "sport",
-      "event_type": "protest",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 15:12:39 +0100"
-    },
-    {
-      "title": "Dresden bebt - Dynamo dreht Fußballkrimi gegen St. Pauli",
-      "summary": "St. Pauli sah in Dresden schon wie der Sieger aus. Doch dann kam Dynamo. Und riss vor begeisterten Fans eine verlorene Partie noch aus dem Feuer.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga2/dresden-bebt-dynamo-dreht-fussballkrimi-gegen-fc-st-pauli,spielbericht-dynamo-dresden-st-pauli-100.html",
+      "url": "https://www.sportschau.de/regional/br/br-slalom-killington-aicher-furios-shiffrin-enttaeuscht-erneut-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -731,13 +715,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 15:14:10 +0100"
+      "published": "Sun, 29 Nov 2026 21:21:54 +0100"
     },
     {
-      "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
-      "summary": "Der FC Schalke blamiert sich beim Auftritt in Paderborn. Aber warum hat gar nichts funktioniert? Eine Analyse.",
+      "title": "Darum könnte Hertha die Bayern tatsächlich schlagen",
+      "summary": "Hertha reist mit einer außergewöhnlichen Erfolgsserie nach München, während beim FC Bayern Verletzungen, interne Konflikte und eine Ergebnis-Flaute für Unruhe sorgen. Vier Gründe, warum Hertha die Sensation gelingen kann.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
+      "url": "https://www.sportschau.de/regional/rbb/rbb-vor-pokalspiel-darum-koennte-hertha-die-bayern-tatsaechlich-schlagen-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "München",
+        "lat": 48.1351,
+        "lon": 11.582
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 30 Nov 2026 15:10:21 +0100"
+    },
+    {
+      "title": "FCB-Personallage dramatisch: Kompany sieht nun Zeit für Talente",
+      "summary": "Die Personallage beim FC Bayern wird immer angespannter. Trainer Vincent Kompany will die schwierige Situation allerdings auch als Chance begreifen – und nimmt die jungen Spieler in die Pflicht.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/regional/br/br-fcb-personallage-dramatisch-kompany-sieht-nun-zeit-fuer-talente-102.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -747,7 +747,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 28 Nov 2026 19:32:00 +0100"
+      "published": "Mon, 30 Nov 2026 12:08:36 +0100"
     }
   ],
   "crises": [
@@ -759,9 +759,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
+      "label": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -966,7 +966,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
     },
     {
       "id": "conflict-russland",
@@ -976,10 +976,10 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Russisches Kriegsschiff versenkt: \"Für Russland ist Libyen eine Art Rückzugsort\"",
+      "label": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-23",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1041,9 +1041,29 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
+        },
+        {
+          "lat": 63.89170750753761,
+          "lon": 104.64065720566703
+        },
+        {
+          "lat": 58.75218127512657,
+          "lon": 106.68996853296085
+        },
+        {
+          "lat": 61.014012417195836,
+          "lon": 107.59616221004215
+        },
+        {
+          "lat": 59.25291085239335,
+          "lon": 106.21855336145138
+        },
+        {
+          "lat": 61.854176447827875,
+          "lon": 107.23642564585488
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/afrika/angriff-russisches-kriegsschiff-libyen-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
     },
     {
       "id": "conflict-usa",
@@ -1053,11 +1073,11 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Offenbar Hackerangriffe auf FBI und US-Agrarministerium",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-hackerangriffe-100.html",
+      "label": "USA melden Zerstörung von iranischer Seedrohne",
+      "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-24",
-      "intensity": 3,
+      "last_seen": "2026-11-30",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1159,6 +1179,26 @@
         {
           "lat": 35.67827396692878,
           "lon": -95.01808241792573
+        },
+        {
+          "lat": 37.912293099314276,
+          "lon": -92.94674763864657
+        },
+        {
+          "lat": 34.091124287829764,
+          "lon": -93.97216174578706
+        },
+        {
+          "lat": 38.516843244090175,
+          "lon": -93.15389588562758
+        },
+        {
+          "lat": 37.95085245789026,
+          "lon": -95.99543142612114
+        },
+        {
+          "lat": 39.36966268424379,
+          "lon": -98.28475842366234
         }
       ]
     },
@@ -1174,7 +1214,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1356,26 +1396,6 @@
         {
           "lat": 50.943135958961825,
           "lon": 33.05490798788562
-        },
-        {
-          "lat": 50.81441344863128,
-          "lon": 29.406422894124272
-        },
-        {
-          "lat": 48.65246507132704,
-          "lon": 33.12827777870262
-        },
-        {
-          "lat": 49.04367607448324,
-          "lon": 30.818688911856544
-        },
-        {
-          "lat": 50.54592653760347,
-          "lon": 30.094182622455335
-        },
-        {
-          "lat": 47.808661883764,
-          "lon": 32.86658647471796
         }
       ]
     },
@@ -1391,7 +1411,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1573,26 +1593,6 @@
         {
           "lat": 50.08056871572127,
           "lon": 18.386747411659744
-        },
-        {
-          "lat": 49.63536257079299,
-          "lon": 17.32576055215445
-        },
-        {
-          "lat": 52.48973861837591,
-          "lon": 20.409180389464293
-        },
-        {
-          "lat": 50.01999487379636,
-          "lon": 20.827415319004075
-        },
-        {
-          "lat": 52.340314634461734,
-          "lon": 20.712566561348982
-        },
-        {
-          "lat": 52.867670021460086,
-          "lon": 21.776325849881587
         }
       ]
     },
@@ -1665,7 +1665,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1767,26 +1767,6 @@
         {
           "lat": 2.77087109640389,
           "lon": -76.22478603572313
-        },
-        {
-          "lat": 4.966993533699423,
-          "lon": -76.19692385755489
-        },
-        {
-          "lat": 5.164852753020906,
-          "lon": -73.52556350159671
-        },
-        {
-          "lat": 1.7878501171952461,
-          "lon": -75.14700175005723
-        },
-        {
-          "lat": 4.076001686926815,
-          "lon": -76.91596340265113
-        },
-        {
-          "lat": 4.155472672048717,
-          "lon": -77.10116920315305
         }
       ]
     },
@@ -1855,11 +1835,11 @@
         "lat": 51.1657,
         "lon": 10.4515
       },
-      "label": "Deutschland baut künftig ukrainische Drohnen",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+      "label": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1921,6 +1901,26 @@
         {
           "lat": 51.4887623228762,
           "lon": 7.895969145136994
+        },
+        {
+          "lat": 49.51761492907515,
+          "lon": 8.686865152180978
+        },
+        {
+          "lat": 49.444432054698915,
+          "lon": 10.35149013834167
+        },
+        {
+          "lat": 49.353474452191726,
+          "lon": 9.222896063214957
+        },
+        {
+          "lat": 53.15928180700652,
+          "lon": 12.677392928248711
+        },
+        {
+          "lat": 51.17650378913572,
+          "lon": 11.876194805039255
         }
       ]
     },
@@ -1952,7 +1952,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2014,26 +2014,6 @@
         {
           "lat": 47.76184917882337,
           "lon": 10.448911370491006
-        },
-        {
-          "lat": 46.100550875037335,
-          "lon": 5.726467261169796
-        },
-        {
-          "lat": 44.20566566148183,
-          "lon": 8.989085961971801
-        },
-        {
-          "lat": 45.27748271381633,
-          "lon": 9.306299156024771
-        },
-        {
-          "lat": 46.10938897167295,
-          "lon": 10.563858827849934
-        },
-        {
-          "lat": 44.80608860602953,
-          "lon": 7.728708598842194
         }
       ]
     },
@@ -2048,8 +2028,8 @@
       "label": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "intensity": 2,
+      "last_seen": "2026-11-30",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2131,6 +2111,26 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
+        },
+        {
+          "lat": 34.53650658602524,
+          "lon": 51.50872357386834
+        },
+        {
+          "lat": 29.788215092923195,
+          "lon": 52.06036586617594
+        },
+        {
+          "lat": 31.535998509280965,
+          "lon": 53.88033092181206
+        },
+        {
+          "lat": 32.291035899152405,
+          "lon": 52.377806241935545
+        },
+        {
+          "lat": 32.81624579833512,
+          "lon": 55.56409883790745
         }
       ]
     },
@@ -2145,8 +2145,8 @@
       "label": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
       "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2208,6 +2208,26 @@
         {
           "lat": 24.189190656352718,
           "lon": 20.080108795670935
+        },
+        {
+          "lat": 24.203611917737433,
+          "lon": 18.317916352713112
+        },
+        {
+          "lat": 27.98766316835353,
+          "lon": 15.130090173002937
+        },
+        {
+          "lat": 25.307135362844363,
+          "lon": 14.966028115808623
+        },
+        {
+          "lat": 24.70195044676225,
+          "lon": 18.042220897388347
+        },
+        {
+          "lat": 28.51382243960824,
+          "lon": 17.650142089253908
         }
       ]
     },
@@ -2223,6 +2243,99 @@
       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
+      "intensity": 0,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-den-haag",
+      "type": "conflict",
+      "location": {
+        "name": "Den Haag",
+        "lat": 52.0705,
+        "lon": 4.3007
+      },
+      "label": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 51.02295769572269,
+          "lon": 3.886546796768216
+        },
+        {
+          "lat": 53.87746803955524,
+          "lon": 2.148660600361219
+        },
+        {
+          "lat": 54.46624706773175,
+          "lon": 6.96603251098947
+        },
+        {
+          "lat": 54.92731906432305,
+          "lon": 1.5276505071982163
+        },
+        {
+          "lat": 53.03178255034827,
+          "lon": 4.841055878775091
+        },
+        {
+          "lat": 54.90586464158338,
+          "lon": 4.6283395879983065
+        },
+        {
+          "lat": 53.61044727426673,
+          "lon": 1.4197651050114692
+        },
+        {
+          "lat": 52.37636481590427,
+          "lon": 3.271460696095126
+        },
+        {
+          "lat": 52.729214804253246,
+          "lon": 6.764220101146661
+        },
+        {
+          "lat": 51.096337083818824,
+          "lon": 3.7756891381885365
+        },
+        {
+          "lat": 49.303537238529195,
+          "lon": 3.1783835603354693
+        },
+        {
+          "lat": 54.490199026602255,
+          "lon": 2.0917669336074654
+        },
+        {
+          "lat": 49.079433932522534,
+          "lon": 6.933291650270063
+        },
+        {
+          "lat": 50.35825192827167,
+          "lon": 5.055614324673572
+        },
+        {
+          "lat": 50.20031550421795,
+          "lon": 4.01353173158598
+        }
+      ]
+    },
+    {
+      "id": "protest-frankreich",
+      "type": "protest",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": []

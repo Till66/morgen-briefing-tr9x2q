@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU-Geld für die Ukraine - wie gegen Korruption vorgegangen wird",
+      "label": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-korruption-118.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
     },
     {
       "id": "conflict-russland",
@@ -225,10 +225,10 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Russisches Kriegsschiff versenkt: \"Für Russland ist Libyen eine Art Rückzugsort\"",
+      "label": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-23",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -290,9 +290,29 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
+        },
+        {
+          "lat": 63.89170750753761,
+          "lon": 104.64065720566703
+        },
+        {
+          "lat": 58.75218127512657,
+          "lon": 106.68996853296085
+        },
+        {
+          "lat": 61.014012417195836,
+          "lon": 107.59616221004215
+        },
+        {
+          "lat": 59.25291085239335,
+          "lon": 106.21855336145138
+        },
+        {
+          "lat": 61.854176447827875,
+          "lon": 107.23642564585488
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/afrika/angriff-russisches-kriegsschiff-libyen-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
     },
     {
       "id": "conflict-usa",
@@ -302,11 +322,11 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Offenbar Hackerangriffe auf FBI und US-Agrarministerium",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-hackerangriffe-100.html",
+      "label": "USA melden Zerstörung von iranischer Seedrohne",
+      "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-24",
-      "intensity": 3,
+      "last_seen": "2026-11-30",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -408,6 +428,26 @@
         {
           "lat": 35.67827396692878,
           "lon": -95.01808241792573
+        },
+        {
+          "lat": 37.912293099314276,
+          "lon": -92.94674763864657
+        },
+        {
+          "lat": 34.091124287829764,
+          "lon": -93.97216174578706
+        },
+        {
+          "lat": 38.516843244090175,
+          "lon": -93.15389588562758
+        },
+        {
+          "lat": 37.95085245789026,
+          "lon": -95.99543142612114
+        },
+        {
+          "lat": 39.36966268424379,
+          "lon": -98.28475842366234
         }
       ]
     },
@@ -423,7 +463,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -605,26 +645,6 @@
         {
           "lat": 50.943135958961825,
           "lon": 33.05490798788562
-        },
-        {
-          "lat": 50.81441344863128,
-          "lon": 29.406422894124272
-        },
-        {
-          "lat": 48.65246507132704,
-          "lon": 33.12827777870262
-        },
-        {
-          "lat": 49.04367607448324,
-          "lon": 30.818688911856544
-        },
-        {
-          "lat": 50.54592653760347,
-          "lon": 30.094182622455335
-        },
-        {
-          "lat": 47.808661883764,
-          "lon": 32.86658647471796
         }
       ]
     },
@@ -640,7 +660,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -822,26 +842,6 @@
         {
           "lat": 50.08056871572127,
           "lon": 18.386747411659744
-        },
-        {
-          "lat": 49.63536257079299,
-          "lon": 17.32576055215445
-        },
-        {
-          "lat": 52.48973861837591,
-          "lon": 20.409180389464293
-        },
-        {
-          "lat": 50.01999487379636,
-          "lon": 20.827415319004075
-        },
-        {
-          "lat": 52.340314634461734,
-          "lon": 20.712566561348982
-        },
-        {
-          "lat": 52.867670021460086,
-          "lon": 21.776325849881587
         }
       ]
     },
@@ -914,7 +914,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1016,26 +1016,6 @@
         {
           "lat": 2.77087109640389,
           "lon": -76.22478603572313
-        },
-        {
-          "lat": 4.966993533699423,
-          "lon": -76.19692385755489
-        },
-        {
-          "lat": 5.164852753020906,
-          "lon": -73.52556350159671
-        },
-        {
-          "lat": 1.7878501171952461,
-          "lon": -75.14700175005723
-        },
-        {
-          "lat": 4.076001686926815,
-          "lon": -76.91596340265113
-        },
-        {
-          "lat": 4.155472672048717,
-          "lon": -77.10116920315305
         }
       ]
     },
@@ -1104,11 +1084,11 @@
         "lat": 51.1657,
         "lon": 10.4515
       },
-      "label": "Deutschland baut künftig ukrainische Drohnen",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-pistorius-104.html",
+      "label": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-27",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1170,6 +1150,26 @@
         {
           "lat": 51.4887623228762,
           "lon": 7.895969145136994
+        },
+        {
+          "lat": 49.51761492907515,
+          "lon": 8.686865152180978
+        },
+        {
+          "lat": 49.444432054698915,
+          "lon": 10.35149013834167
+        },
+        {
+          "lat": 49.353474452191726,
+          "lon": 9.222896063214957
+        },
+        {
+          "lat": 53.15928180700652,
+          "lon": 12.677392928248711
+        },
+        {
+          "lat": 51.17650378913572,
+          "lon": 11.876194805039255
         }
       ]
     },
@@ -1201,7 +1201,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1263,26 +1263,6 @@
         {
           "lat": 47.76184917882337,
           "lon": 10.448911370491006
-        },
-        {
-          "lat": 46.100550875037335,
-          "lon": 5.726467261169796
-        },
-        {
-          "lat": 44.20566566148183,
-          "lon": 8.989085961971801
-        },
-        {
-          "lat": 45.27748271381633,
-          "lon": 9.306299156024771
-        },
-        {
-          "lat": 46.10938897167295,
-          "lon": 10.563858827849934
-        },
-        {
-          "lat": 44.80608860602953,
-          "lon": 7.728708598842194
         }
       ]
     },
@@ -1297,8 +1277,8 @@
       "label": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "intensity": 2,
+      "last_seen": "2026-11-30",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1380,6 +1360,26 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
+        },
+        {
+          "lat": 34.53650658602524,
+          "lon": 51.50872357386834
+        },
+        {
+          "lat": 29.788215092923195,
+          "lon": 52.06036586617594
+        },
+        {
+          "lat": 31.535998509280965,
+          "lon": 53.88033092181206
+        },
+        {
+          "lat": 32.291035899152405,
+          "lon": 52.377806241935545
+        },
+        {
+          "lat": 32.81624579833512,
+          "lon": 55.56409883790745
         }
       ]
     },
@@ -1394,8 +1394,8 @@
       "label": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
       "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "intensity": 1,
+      "last_seen": "2026-11-30",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1457,6 +1457,26 @@
         {
           "lat": 24.189190656352718,
           "lon": 20.080108795670935
+        },
+        {
+          "lat": 24.203611917737433,
+          "lon": 18.317916352713112
+        },
+        {
+          "lat": 27.98766316835353,
+          "lon": 15.130090173002937
+        },
+        {
+          "lat": 25.307135362844363,
+          "lon": 14.966028115808623
+        },
+        {
+          "lat": 24.70195044676225,
+          "lon": 18.042220897388347
+        },
+        {
+          "lat": 28.51382243960824,
+          "lon": 17.650142089253908
         }
       ]
     },
@@ -1472,10 +1492,103 @@
       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
+      "intensity": 0,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-den-haag",
+      "type": "conflict",
+      "location": {
+        "name": "Den Haag",
+        "lat": 52.0705,
+        "lon": 4.3007
+      },
+      "label": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 51.02295769572269,
+          "lon": 3.886546796768216
+        },
+        {
+          "lat": 53.87746803955524,
+          "lon": 2.148660600361219
+        },
+        {
+          "lat": 54.46624706773175,
+          "lon": 6.96603251098947
+        },
+        {
+          "lat": 54.92731906432305,
+          "lon": 1.5276505071982163
+        },
+        {
+          "lat": 53.03178255034827,
+          "lon": 4.841055878775091
+        },
+        {
+          "lat": 54.90586464158338,
+          "lon": 4.6283395879983065
+        },
+        {
+          "lat": 53.61044727426673,
+          "lon": 1.4197651050114692
+        },
+        {
+          "lat": 52.37636481590427,
+          "lon": 3.271460696095126
+        },
+        {
+          "lat": 52.729214804253246,
+          "lon": 6.764220101146661
+        },
+        {
+          "lat": 51.096337083818824,
+          "lon": 3.7756891381885365
+        },
+        {
+          "lat": 49.303537238529195,
+          "lon": 3.1783835603354693
+        },
+        {
+          "lat": 54.490199026602255,
+          "lon": 2.0917669336074654
+        },
+        {
+          "lat": 49.079433932522534,
+          "lon": 6.933291650270063
+        },
+        {
+          "lat": 50.35825192827167,
+          "lon": 5.055614324673572
+        },
+        {
+          "lat": 50.20031550421795,
+          "lon": 4.01353173158598
+        }
+      ]
+    },
+    {
+      "id": "protest-frankreich",
+      "type": "protest",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": []
     }
   ],
-  "updated_at": "2026-11-29"
+  "updated_at": "2026-11-30"
 }
