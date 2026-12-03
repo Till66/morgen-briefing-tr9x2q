@@ -10,7 +10,7 @@
       },
       "label": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -228,7 +228,7 @@
       "label": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
       "first_seen": "2026-07-11",
       "last_seen": "2026-11-30",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -270,26 +270,6 @@
         {
           "lat": 63.75037015609685,
           "lon": 104.18022663561307
-        },
-        {
-          "lat": 62.484654079439274,
-          "lon": 103.05585023777137
-        },
-        {
-          "lat": 58.81504355682876,
-          "lon": 103.44979959332751
-        },
-        {
-          "lat": 63.88587262445732,
-          "lon": 103.33511471445232
-        },
-        {
-          "lat": 63.87191970330941,
-          "lon": 105.17372325174969
-        },
-        {
-          "lat": 59.787372958931925,
-          "lon": 108.27318202143516
         }
       ],
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
@@ -306,7 +286,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-30",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -388,26 +368,6 @@
         {
           "lat": 34.517970304127545,
           "lon": -93.35953343984788
-        },
-        {
-          "lat": 39.21289723441515,
-          "lon": -95.3185407491224
-        },
-        {
-          "lat": 34.85938201632081,
-          "lon": -98.08926331314602
-        },
-        {
-          "lat": 36.48879791435269,
-          "lon": -96.03788115844209
-        },
-        {
-          "lat": 37.97230655513269,
-          "lon": -93.49135820988958
-        },
-        {
-          "lat": 35.67827396692878,
-          "lon": -95.01808241792573
         }
       ]
     },
@@ -419,11 +379,11 @@
         "lat": 50.4501,
         "lon": 30.5234
       },
-      "label": "Brücken-Krieg: Gefahr für Kiew, Probleme für Russlands Logistik",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-bruecken-krieg-100.html",
+      "label": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-29",
-      "intensity": 6,
+      "last_seen": "2026-12-03",
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -585,6 +545,26 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
+        },
+        {
+          "lat": 48.735792542159395,
+          "lon": 31.424989008025264
+        },
+        {
+          "lat": 51.001623694664126,
+          "lon": 32.27506644546009
+        },
+        {
+          "lat": 50.33175458126032,
+          "lon": 32.41785046728813
+        },
+        {
+          "lat": 49.60084634229549,
+          "lon": 27.57851135283278
+        },
+        {
+          "lat": 50.943135958961825,
+          "lon": 33.05490798788562
         }
       ]
     },
@@ -600,7 +580,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 6,
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -742,26 +722,6 @@
         {
           "lat": 53.128736890422125,
           "lon": 20.66714624063383
-        },
-        {
-          "lat": 53.148183499502764,
-          "lon": 19.604327678240097
-        },
-        {
-          "lat": 53.72386997676149,
-          "lon": 17.14831574998163
-        },
-        {
-          "lat": 54.62993039834615,
-          "lon": 21.946562366199462
-        },
-        {
-          "lat": 49.69160621397072,
-          "lon": 20.628765369097998
-        },
-        {
-          "lat": 52.162314880449635,
-          "lon": 20.614929104484485
         }
       ]
     },
@@ -777,7 +737,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -819,26 +779,6 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        },
-        {
-          "lat": 33.667045385569,
-          "lon": 33.15317554738726
-        },
-        {
-          "lat": 29.549608924856667,
-          "lon": 34.40519982712045
-        },
-        {
-          "lat": 32.82189403034779,
-          "lon": 36.296864544441654
-        },
-        {
-          "lat": 33.22593395540617,
-          "lon": 36.612669738017644
-        },
-        {
-          "lat": 33.23906464817435,
-          "lon": 36.00755101522187
         }
       ]
     },
@@ -854,7 +794,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -916,26 +856,6 @@
         {
           "lat": 5.542416710233763,
           "lon": -75.52017187870194
-        },
-        {
-          "lat": 5.165587830562398,
-          "lon": -72.44200688559691
-        },
-        {
-          "lat": 2.5182804661415936,
-          "lon": -74.66689382411316
-        },
-        {
-          "lat": 4.2625234881364795,
-          "lon": -73.45785503398194
-        },
-        {
-          "lat": 6.734024325490353,
-          "lon": -74.67390995623484
-        },
-        {
-          "lat": 6.834180362650585,
-          "lon": -72.15311752957214
         }
       ]
     },
@@ -951,7 +871,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-30",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -993,26 +913,6 @@
         {
           "lat": 48.62424834245019,
           "lon": 13.367736918865758
-        },
-        {
-          "lat": 53.40213005621536,
-          "lon": 10.122458417158331
-        },
-        {
-          "lat": 49.283319853261304,
-          "lon": 12.751432592385433
-        },
-        {
-          "lat": 49.614547022244906,
-          "lon": 7.967204139255848
-        },
-        {
-          "lat": 51.464778068532766,
-          "lon": 13.21022522260964
-        },
-        {
-          "lat": 51.4887623228762,
-          "lon": 7.895969145136994
         }
       ]
     },
@@ -1101,7 +1001,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1203,26 +1103,6 @@
         {
           "lat": 32.81624579833512,
           "lon": 55.56409883790745
-        },
-        {
-          "lat": 35.112305196384625,
-          "lon": 53.30711127497887
-        },
-        {
-          "lat": 32.89522257946099,
-          "lon": 54.07495529927196
-        },
-        {
-          "lat": 33.953080421426236,
-          "lon": 54.54675200523501
-        },
-        {
-          "lat": 32.91046266198181,
-          "lon": 56.06458339398368
-        },
-        {
-          "lat": 34.28541969294099,
-          "lon": 54.37494936523376
         }
       ]
     },
@@ -1238,7 +1118,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-30",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1280,26 +1160,6 @@
         {
           "lat": 28.596847474610282,
           "lon": 19.77877193624789
-        },
-        {
-          "lat": 26.57790252103759,
-          "lon": 18.2065731989348
-        },
-        {
-          "lat": 28.446574072819455,
-          "lon": 15.534780332581905
-        },
-        {
-          "lat": 25.92898001137271,
-          "lon": 15.987227266988654
-        },
-        {
-          "lat": 24.84945615111011,
-          "lon": 14.608006666427597
-        },
-        {
-          "lat": 24.189190656352718,
-          "lon": 20.080108795670935
         }
       ]
     },
@@ -1404,7 +1264,7 @@
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -1420,7 +1280,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1462,29 +1322,240 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
+        }
+      ]
+    },
+    {
+      "id": "conflict-br-ssel",
+      "type": "conflict",
+      "location": {
+        "name": "Brüssel",
+        "lat": 50.8503,
+        "lon": 4.3517
+      },
+      "label": "Abschuss russischer Raketen entzweit NATO-Staaten",
+      "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 48.92077288005018,
+          "lon": 5.65231821599971
         },
         {
-          "lat": 29.70543966516979,
-          "lon": 31.731139805489484
+          "lat": 52.20772503086976,
+          "lon": 4.675350799534202
         },
         {
-          "lat": 31.872210198867183,
-          "lon": 33.97021486554765
+          "lat": 49.994663134667356,
+          "lon": 5.2564839995251935
         },
         {
-          "lat": 30.259098132084844,
-          "lon": 35.608834927263395
+          "lat": 49.620679635917575,
+          "lon": 6.273040367039978
         },
         {
-          "lat": 33.32409579512293,
-          "lon": 33.95328104347067
+          "lat": 51.992839588767694,
+          "lon": 5.8703347990573
         },
         {
-          "lat": 33.86002521248535,
-          "lon": 37.36008205893684
+          "lat": 49.817139859720044,
+          "lon": 4.687049022256059
+        },
+        {
+          "lat": 50.96464771053361,
+          "lon": 3.8257635832944104
+        },
+        {
+          "lat": 52.6423708131958,
+          "lon": 5.143269844305415
+        },
+        {
+          "lat": 48.060419451445085,
+          "lon": 6.767019526897585
+        },
+        {
+          "lat": 52.693592969940994,
+          "lon": 2.5564855470340664
+        },
+        {
+          "lat": 48.030830978408765,
+          "lon": 3.629076384538919
+        },
+        {
+          "lat": 47.86458190386255,
+          "lon": 5.030229926500872
+        },
+        {
+          "lat": 47.913399844395904,
+          "lon": 1.859414854205892
+        },
+        {
+          "lat": 51.18075602062029,
+          "lon": 2.869184527434568
+        },
+        {
+          "lat": 50.176232217372096,
+          "lon": 6.9059233897266505
+        }
+      ]
+    },
+    {
+      "id": "conflict-china",
+      "type": "conflict",
+      "location": {
+        "name": "China",
+        "lat": 35.8617,
+        "lon": 104.1954
+      },
+      "label": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 34.42115926847855,
+          "lon": 101.62339297637027
+        },
+        {
+          "lat": 33.945762285042385,
+          "lon": 104.64768443095747
+        },
+        {
+          "lat": 36.98290468498236,
+          "lon": 106.08246711979749
+        },
+        {
+          "lat": 35.90558381658212,
+          "lon": 106.56656228075958
+        },
+        {
+          "lat": 34.36026940086432,
+          "lon": 102.8653098529457
+        },
+        {
+          "lat": 38.49386454759989,
+          "lon": 103.10369986704242
+        },
+        {
+          "lat": 33.26231049871161,
+          "lon": 105.11836670841123
+        },
+        {
+          "lat": 37.01772328119707,
+          "lon": 105.33912977152089
+        },
+        {
+          "lat": 34.02509691755441,
+          "lon": 104.81732971995612
+        },
+        {
+          "lat": 35.10116756781998,
+          "lon": 106.31974982581166
+        },
+        {
+          "lat": 33.64793256478138,
+          "lon": 106.47919494633615
+        },
+        {
+          "lat": 32.8915709753039,
+          "lon": 106.62997561951005
+        },
+        {
+          "lat": 33.66898796841746,
+          "lon": 106.07167545019526
+        },
+        {
+          "lat": 36.734099382263516,
+          "lon": 107.04460189386448
+        },
+        {
+          "lat": 36.7950444139765,
+          "lon": 101.69089197184283
+        }
+      ]
+    },
+    {
+      "id": "conflict-charkiw",
+      "type": "conflict",
+      "location": {
+        "name": "Charkiw",
+        "lat": 49.9935,
+        "lon": 36.2304
+      },
+      "label": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 50.615988750988265,
+          "lon": 33.39141470034593
+        },
+        {
+          "lat": 47.65019504149274,
+          "lon": 38.51049928559887
+        },
+        {
+          "lat": 50.668792079727,
+          "lon": 36.670592038063006
+        },
+        {
+          "lat": 51.293833072035646,
+          "lon": 34.502464718714
+        },
+        {
+          "lat": 47.052612269910775,
+          "lon": 34.42414322639633
+        },
+        {
+          "lat": 47.66553297714517,
+          "lon": 36.482779749261866
+        },
+        {
+          "lat": 51.860492602792334,
+          "lon": 37.96048848184955
+        },
+        {
+          "lat": 47.1399296048848,
+          "lon": 35.0443189192592
+        },
+        {
+          "lat": 50.75753619762604,
+          "lon": 33.95454315601908
+        },
+        {
+          "lat": 51.57711552576153,
+          "lon": 35.965563715839195
+        },
+        {
+          "lat": 48.82559998808617,
+          "lon": 35.4129313042343
+        },
+        {
+          "lat": 49.80692789409994,
+          "lon": 38.03973023728648
+        },
+        {
+          "lat": 50.49980934804359,
+          "lon": 38.2572084534972
+        },
+        {
+          "lat": 51.54052681827988,
+          "lon": 37.117697881275255
+        },
+        {
+          "lat": 47.20030192769663,
+          "lon": 34.115884880508276
         }
       ]
     }
   ],
-  "updated_at": "2026-12-01"
+  "updated_at": "2026-12-03"
 }
