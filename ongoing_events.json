@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+      "label": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
     },
     {
       "id": "conflict-russland",
@@ -286,7 +286,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-30",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -348,26 +348,6 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
-        },
-        {
-          "lat": 34.116119926358834,
-          "lon": -93.2073491890479
-        },
-        {
-          "lat": 39.004944855583354,
-          "lon": -94.7579894185447
-        },
-        {
-          "lat": 39.89036589951706,
-          "lon": -94.34687975210892
-        },
-        {
-          "lat": 38.00759246619805,
-          "lon": -98.6588583219015
-        },
-        {
-          "lat": 34.517970304127545,
-          "lon": -93.35953343984788
         }
       ]
     },
@@ -382,8 +362,8 @@
       "label": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-03",
-      "intensity": 7,
+      "last_seen": "2026-12-04",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -565,6 +545,26 @@
         {
           "lat": 50.943135958961825,
           "lon": 33.05490798788562
+        },
+        {
+          "lat": 50.81441344863128,
+          "lon": 29.406422894124272
+        },
+        {
+          "lat": 48.65246507132704,
+          "lon": 33.12827777870262
+        },
+        {
+          "lat": 49.04367607448324,
+          "lon": 30.818688911856544
+        },
+        {
+          "lat": 50.54592653760347,
+          "lon": 30.094182622455335
+        },
+        {
+          "lat": 47.808661883764,
+          "lon": 32.86658647471796
         }
       ]
     },
@@ -580,7 +580,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -702,26 +702,6 @@
         {
           "lat": 52.69267970875737,
           "lon": 18.16814452704802
-        },
-        {
-          "lat": 54.11211080223674,
-          "lon": 21.08038454167193
-        },
-        {
-          "lat": 54.017156353462525,
-          "lon": 17.71474674954527
-        },
-        {
-          "lat": 49.57935948683936,
-          "lon": 21.016383401006664
-        },
-        {
-          "lat": 50.369993869539584,
-          "lon": 21.148539774504734
-        },
-        {
-          "lat": 53.128736890422125,
-          "lon": 20.66714624063383
         }
       ]
     },
@@ -794,7 +774,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-28",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -836,26 +816,6 @@
         {
           "lat": 7.228549985434872,
           "lon": -77.04670231669448
-        },
-        {
-          "lat": 3.845023792600381,
-          "lon": -76.62035769466867
-        },
-        {
-          "lat": 4.4764919598102555,
-          "lon": -74.95079068670849
-        },
-        {
-          "lat": 5.1289835970021045,
-          "lon": -75.38376031471121
-        },
-        {
-          "lat": 3.561333386059113,
-          "lon": -74.38436425807603
-        },
-        {
-          "lat": 5.542416710233763,
-          "lon": -75.52017187870194
         }
       ]
     },
@@ -917,22 +877,6 @@
       ]
     },
     {
-      "id": "storm-usa",
-      "type": "storm",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "label": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
-    },
-    {
       "id": "conflict-schweiz",
       "type": "conflict",
       "location": {
@@ -940,11 +884,11 @@
         "lat": 46.8182,
         "lon": 8.2275
       },
-      "label": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
+      "label": "Die OSZE führt nur noch ein Schattendasein",
+      "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "intensity": 0,
+      "last_seen": "2026-12-04",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -986,6 +930,26 @@
         {
           "lat": 44.4042445579947,
           "lon": 8.46405493260281
+        },
+        {
+          "lat": 44.39745023757369,
+          "lon": 8.690759134782304
+        },
+        {
+          "lat": 48.65713087944922,
+          "lon": 7.81734492127547
+        },
+        {
+          "lat": 43.935721963109614,
+          "lon": 8.94611363614877
+        },
+        {
+          "lat": 47.821579204776924,
+          "lon": 6.504279991871858
+        },
+        {
+          "lat": 47.76184917882337,
+          "lon": 10.448911370491006
         }
       ]
     },
@@ -1001,7 +965,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1083,26 +1047,6 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
-        },
-        {
-          "lat": 34.53650658602524,
-          "lon": 51.50872357386834
-        },
-        {
-          "lat": 29.788215092923195,
-          "lon": 52.06036586617594
-        },
-        {
-          "lat": 31.535998509280965,
-          "lon": 53.88033092181206
-        },
-        {
-          "lat": 32.291035899152405,
-          "lon": 52.377806241935545
-        },
-        {
-          "lat": 32.81624579833512,
-          "lon": 55.56409883790745
         }
       ]
     },
@@ -1337,7 +1281,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1379,26 +1323,6 @@
         {
           "lat": 52.693592969940994,
           "lon": 2.5564855470340664
-        },
-        {
-          "lat": 48.030830978408765,
-          "lon": 3.629076384538919
-        },
-        {
-          "lat": 47.86458190386255,
-          "lon": 5.030229926500872
-        },
-        {
-          "lat": 47.913399844395904,
-          "lon": 1.859414854205892
-        },
-        {
-          "lat": 51.18075602062029,
-          "lon": 2.869184527434568
-        },
-        {
-          "lat": 50.176232217372096,
-          "lon": 6.9059233897266505
         }
       ]
     },
@@ -1413,8 +1337,8 @@
       "label": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "intensity": 1,
+      "last_seen": "2026-12-04",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1476,6 +1400,26 @@
         {
           "lat": 36.7950444139765,
           "lon": 101.69089197184283
+        },
+        {
+          "lat": 35.04167569548431,
+          "lon": 106.43738765476282
+        },
+        {
+          "lat": 33.710281234190745,
+          "lon": 105.85859824025576
+        },
+        {
+          "lat": 37.227926258307285,
+          "lon": 104.1933391533411
+        },
+        {
+          "lat": 38.4783897731872,
+          "lon": 105.90007429717646
+        },
+        {
+          "lat": 35.26780185647525,
+          "lon": 103.65242774926486
         }
       ]
     },
@@ -1490,8 +1434,8 @@
       "label": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "intensity": 1,
+      "last_seen": "2026-12-04",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1553,9 +1497,29 @@
         {
           "lat": 47.20030192769663,
           "lon": 34.115884880508276
+        },
+        {
+          "lat": 51.71896706924342,
+          "lon": 37.300018854222266
+        },
+        {
+          "lat": 50.599100709469425,
+          "lon": 36.864563973767815
+        },
+        {
+          "lat": 47.883602825800445,
+          "lon": 38.76490188774954
+        },
+        {
+          "lat": 47.37667432822268,
+          "lon": 35.726001703528226
+        },
+        {
+          "lat": 52.28730402418174,
+          "lon": 33.57261695744019
         }
       ]
     }
   ],
-  "updated_at": "2026-12-03"
+  "updated_at": "2026-12-04"
 }
