@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
+      "label": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
     },
     {
       "id": "conflict-russland",
@@ -282,11 +282,11 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "USA melden Zerstörung von iranischer Seedrohne",
-      "url": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+      "label": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-30",
-      "intensity": 1,
+      "last_seen": "2026-12-05",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -348,6 +348,26 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
+        },
+        {
+          "lat": 34.116119926358834,
+          "lon": -93.2073491890479
+        },
+        {
+          "lat": 39.004944855583354,
+          "lon": -94.7579894185447
+        },
+        {
+          "lat": 39.89036589951706,
+          "lon": -94.34687975210892
+        },
+        {
+          "lat": 38.00759246619805,
+          "lon": -98.6588583219015
+        },
+        {
+          "lat": 34.517970304127545,
+          "lon": -93.35953343984788
         }
       ]
     },
@@ -363,7 +383,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-04",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -545,26 +565,6 @@
         {
           "lat": 50.943135958961825,
           "lon": 33.05490798788562
-        },
-        {
-          "lat": 50.81441344863128,
-          "lon": 29.406422894124272
-        },
-        {
-          "lat": 48.65246507132704,
-          "lon": 33.12827777870262
-        },
-        {
-          "lat": 49.04367607448324,
-          "lon": 30.818688911856544
-        },
-        {
-          "lat": 50.54592653760347,
-          "lon": 30.094182622455335
-        },
-        {
-          "lat": 47.808661883764,
-          "lon": 32.86658647471796
         }
       ]
     },
@@ -580,7 +580,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -682,26 +682,6 @@
         {
           "lat": 54.24119048641627,
           "lon": 17.910073879737073
-        },
-        {
-          "lat": 53.41580928313518,
-          "lon": 19.317814565222317
-        },
-        {
-          "lat": 51.660368707655785,
-          "lon": 20.63647702456009
-        },
-        {
-          "lat": 50.03643776361352,
-          "lon": 17.279217671086947
-        },
-        {
-          "lat": 49.71812231995658,
-          "lon": 19.534583496404597
-        },
-        {
-          "lat": 52.69267970875737,
-          "lon": 18.16814452704802
         }
       ]
     },
@@ -759,63 +739,6 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        }
-      ]
-    },
-    {
-      "id": "conflict-kolumbien",
-      "type": "conflict",
-      "location": {
-        "name": "Kolumbien",
-        "lat": 4.5709,
-        "lon": -74.2973
-      },
-      "label": "Zehn Jahre Friedensvertrag: Kolumbien so polarisiert wie lange nicht",
-      "url": "https://www.tagesschau.de/ausland/amerika/kolumbien-zehn-jahre-friedensvertrag-100.html",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 2.5614758721266346,
-          "lon": -75.91052648045915
-        },
-        {
-          "lat": 3.3649691336509933,
-          "lon": -74.41013465547321
-        },
-        {
-          "lat": 5.675022296465589,
-          "lon": -72.29814933475612
-        },
-        {
-          "lat": 6.443839951455439,
-          "lon": -74.09373225828104
-        },
-        {
-          "lat": 2.3571052760986158,
-          "lon": -75.88724509898825
-        },
-        {
-          "lat": 6.416849271890788,
-          "lon": -77.20044660172518
-        },
-        {
-          "lat": 7.08311432059822,
-          "lon": -72.43015024071413
-        },
-        {
-          "lat": 4.452382031401592,
-          "lon": -71.89256461097303
-        },
-        {
-          "lat": 2.1885082097500583,
-          "lon": -77.26486982150665
-        },
-        {
-          "lat": 7.228549985434872,
-          "lon": -77.04670231669448
         }
       ]
     },
@@ -888,7 +811,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-04",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -930,26 +853,6 @@
         {
           "lat": 44.4042445579947,
           "lon": 8.46405493260281
-        },
-        {
-          "lat": 44.39745023757369,
-          "lon": 8.690759134782304
-        },
-        {
-          "lat": 48.65713087944922,
-          "lon": 7.81734492127547
-        },
-        {
-          "lat": 43.935721963109614,
-          "lon": 8.94611363614877
-        },
-        {
-          "lat": 47.821579204776924,
-          "lon": 6.504279991871858
-        },
-        {
-          "lat": 47.76184917882337,
-          "lon": 10.448911370491006
         }
       ]
     },
@@ -965,7 +868,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1027,26 +930,6 @@
         {
           "lat": 35.299067077652914,
           "lon": 53.862193762981846
-        },
-        {
-          "lat": 35.12243445535492,
-          "lon": 56.26643792708089
-        },
-        {
-          "lat": 32.26638421062307,
-          "lon": 52.70885998096058
-        },
-        {
-          "lat": 33.90225158269349,
-          "lon": 54.011027908178754
-        },
-        {
-          "lat": 33.23949674790958,
-          "lon": 51.214738362975126
-        },
-        {
-          "lat": 30.222955083649946,
-          "lon": 52.005883823839454
         }
       ]
     },
@@ -1338,7 +1221,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1400,26 +1283,6 @@
         {
           "lat": 36.7950444139765,
           "lon": 101.69089197184283
-        },
-        {
-          "lat": 35.04167569548431,
-          "lon": 106.43738765476282
-        },
-        {
-          "lat": 33.710281234190745,
-          "lon": 105.85859824025576
-        },
-        {
-          "lat": 37.227926258307285,
-          "lon": 104.1933391533411
-        },
-        {
-          "lat": 38.4783897731872,
-          "lon": 105.90007429717646
-        },
-        {
-          "lat": 35.26780185647525,
-          "lon": 103.65242774926486
         }
       ]
     },
@@ -1435,7 +1298,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1497,29 +1360,240 @@
         {
           "lat": 47.20030192769663,
           "lon": 34.115884880508276
+        }
+      ]
+    },
+    {
+      "id": "conflict-pakistan",
+      "type": "conflict",
+      "location": {
+        "name": "Pakistan",
+        "lat": 30.3753,
+        "lon": 69.3451
+      },
+      "label": "Geiselnahme an Kupfermine in Pakistan",
+      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 28.012518604012676,
+          "lon": 70.45101141230099
         },
         {
-          "lat": 51.71896706924342,
-          "lon": 37.300018854222266
+          "lat": 29.038645614369806,
+          "lon": 66.85683158234724
         },
         {
-          "lat": 50.599100709469425,
-          "lon": 36.864563973767815
+          "lat": 30.70884142711813,
+          "lon": 71.68779947776169
         },
         {
-          "lat": 47.883602825800445,
-          "lon": 38.76490188774954
+          "lat": 33.01275384142675,
+          "lon": 69.16279669540639
         },
         {
-          "lat": 47.37667432822268,
-          "lon": 35.726001703528226
+          "lat": 27.86152814716916,
+          "lon": 71.64572768266086
         },
         {
-          "lat": 52.28730402418174,
-          "lon": 33.57261695744019
+          "lat": 29.33219559214676,
+          "lon": 70.7214656342347
+        },
+        {
+          "lat": 29.23605990411005,
+          "lon": 71.39111959256596
+        },
+        {
+          "lat": 32.344607079205595,
+          "lon": 69.5264036732332
+        },
+        {
+          "lat": 33.03365411279889,
+          "lon": 66.84250491912174
+        },
+        {
+          "lat": 28.75476927207044,
+          "lon": 66.8676517043198
+        },
+        {
+          "lat": 28.478663512806445,
+          "lon": 67.06854538632861
+        },
+        {
+          "lat": 31.95535467676093,
+          "lon": 68.95451151031513
+        },
+        {
+          "lat": 28.261433561582802,
+          "lon": 67.71534385746807
+        },
+        {
+          "lat": 29.568506688899827,
+          "lon": 72.04266628612466
+        },
+        {
+          "lat": 29.11923579031898,
+          "lon": 68.72475739620376
+        }
+      ]
+    },
+    {
+      "id": "conflict-jemen",
+      "type": "conflict",
+      "location": {
+        "name": "Jemen",
+        "lat": 15.5527,
+        "lon": 48.5164
+      },
+      "label": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+      "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 13.391977749145235,
+          "lon": 45.86265128897518
+        },
+        {
+          "lat": 13.208350826789356,
+          "lon": 45.94932310704312
+        },
+        {
+          "lat": 16.341169045839383,
+          "lon": 50.09967750735527
+        },
+        {
+          "lat": 14.485673443514894,
+          "lon": 46.51119850311642
+        },
+        {
+          "lat": 13.39593508032673,
+          "lon": 47.17025056651519
+        },
+        {
+          "lat": 17.79892996506426,
+          "lon": 46.108285313995154
+        },
+        {
+          "lat": 13.844999742179992,
+          "lon": 47.26928228032944
+        },
+        {
+          "lat": 16.469359943740038,
+          "lon": 48.47836913927839
+        },
+        {
+          "lat": 15.77407462283051,
+          "lon": 46.28537755935066
+        },
+        {
+          "lat": 18.471841408968515,
+          "lon": 47.30537403734479
+        },
+        {
+          "lat": 13.416416144781493,
+          "lon": 47.44470952068984
+        },
+        {
+          "lat": 16.691016039959507,
+          "lon": 50.279728971053316
+        },
+        {
+          "lat": 18.22277807355143,
+          "lon": 48.484114361140435
+        },
+        {
+          "lat": 16.692580646518405,
+          "lon": 51.42675265939085
+        },
+        {
+          "lat": 15.932584859402636,
+          "lon": 49.076989996995536
+        }
+      ]
+    },
+    {
+      "id": "conflict-norwegen",
+      "type": "conflict",
+      "location": {
+        "name": "Norwegen",
+        "lat": 60.472,
+        "lon": 8.4689
+      },
+      "label": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
+      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 58.10273825012677,
+          "lon": 8.59086010191039
+        },
+        {
+          "lat": 62.08181019553957,
+          "lon": 6.674385680421229
+        },
+        {
+          "lat": 61.53760575404801,
+          "lon": 8.014887784989641
+        },
+        {
+          "lat": 61.062231157278234,
+          "lon": 9.739262389802551
+        },
+        {
+          "lat": 63.37961722808416,
+          "lon": 10.126563236525296
+        },
+        {
+          "lat": 62.61626238209574,
+          "lon": 9.859864114198219
+        },
+        {
+          "lat": 60.65986625079528,
+          "lon": 7.952637478610998
+        },
+        {
+          "lat": 59.64445749295048,
+          "lon": 9.318214472602985
+        },
+        {
+          "lat": 63.147556035636825,
+          "lon": 7.338013346531315
+        },
+        {
+          "lat": 58.389415107813996,
+          "lon": 11.39781941171347
+        },
+        {
+          "lat": 62.631881495675046,
+          "lon": 5.8168875261774255
+        },
+        {
+          "lat": 59.64309877527019,
+          "lon": 11.179531431013027
+        },
+        {
+          "lat": 60.01835509675051,
+          "lon": 7.159924787652079
+        },
+        {
+          "lat": 58.32651217388141,
+          "lon": 7.864025842279551
+        },
+        {
+          "lat": 60.18364335233896,
+          "lon": 10.166092866051848
         }
       ]
     }
   ],
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-05"
 }
