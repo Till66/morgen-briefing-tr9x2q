@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:06:21.026528+00:00",
+  "generated_at": "2026-12-06T13:03:04.661522+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,6 +45,118 @@
   },
   "articles": [
     {
+      "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
+      "summary": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "China",
+        "lat": 35.8617,
+        "lon": 104.1954
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 11:27:41 +0100"
+    },
+    {
+      "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+      "summary": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
+      "category": "politik",
+      "event_type": "tension",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 10:59:05 +0100"
+    },
+    {
+      "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
+      "summary": "Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt wählen lassen. Dafür braucht er Stimmen von anderen Parteien. Die CDU-Spitze will verhindern, dass es Überläufer gibt - und warnt erneut die eigenen Leute.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 09:38:09 +0100"
+    },
+    {
+      "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+      "summary": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 04:03:40 +0100"
+    },
+    {
+      "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
+      "summary": "Die Co-Vorsitzende der Grünen, Franziska Brantner, bleibt an der Spitze ihrer Partei. Auf der Bundesdelegiertenkonferenz in Berlin erhielt sie gut 80 Prozent der Delegiertenstimmen.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 05 Dec 2026 19:20:29 +0100"
+    },
+    {
+      "title": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
+      "summary": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf innerhalb der Union. Auch Fraktionsvize Müller kündigte Widerstand an.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 05 Dec 2026 15:25:26 +0100"
+    },
+    {
+      "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+      "summary": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 05 Dec 2026 15:08:03 +0100"
+    },
+    {
       "title": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
       "summary": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
       "source": "Aktuelle Nachrichten aus Deutschland",
@@ -61,11 +173,11 @@
       "published": "Sat, 05 Dec 2026 10:57:56 +0100"
     },
     {
-      "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
-      "summary": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-      "category": "politik",
+      "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
+      "summary": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -74,14 +186,30 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 10:44:55 +0100"
+      "published": "Sun, 06 Dec 2026 08:17:02 +0100"
     },
     {
-      "title": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
-      "summary": "Fahrten zum Arzt, einkaufen, Rasenmähen - im Westerwald vermittelt der Verein \"Wäller helfen\" Unterstützung im Alltag. Immer mehr Anfragen kommen nicht von Privatleuten, sondern von Behörden. Bei den Ehrenamtlern sorgt das für Frust. Von M. Eiden und H. Schäfer.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html",
-      "category": "politik",
+      "title": "Wie China den Bau von Rechenzentren vorantreibt",
+      "summary": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "China",
+        "lat": 35.8617,
+        "lon": 104.1954
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 04:03:55 +0100"
+    },
+    {
+      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "summary": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -90,30 +218,14 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 09:47:55 +0100"
+      "published": "Sat, 05 Dec 2026 18:24:38 +0100"
     },
     {
-      "title": "Wie die AfD gegen NGOs vorgeht",
-      "summary": "Mit KI, bundesweiten Rechercheteams und Hinweisen an Finanzämter will die AfD gegen zivilgesellschaftliche Organisationen vorgehen. Unterstützung holt sich die Partei aus den USA. Von Ottilie Wied.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 09:18:44 +0100"
-    },
-    {
-      "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-      "summary": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-      "category": "politik",
+      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
+      "summary": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -122,55 +234,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 06:31:23 +0100"
-    },
-    {
-      "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-      "summary": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 21:31:11 +0100"
-    },
-    {
-      "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-      "summary": "Nach dem \"PiSA-Schock\" vor 25 Jahren verbesserte sich das deutsche Bildungssystem deutlich. Doch seit einigen Jahren werden die Leistungen wieder schlechter. Wie gelingt eine nachhaltige Trendumkehr? Von Anja Braun.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 18:27:28 +0100"
-    },
-    {
-      "title": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-      "summary": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J. Schreijäg.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Spanien",
-        "lat": 40.4637,
-        "lon": -3.7492
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 17:04:03 +0100"
+      "published": "Sat, 05 Dec 2026 16:10:56 +0100"
     },
     {
       "title": "Droht dem Bitcoin jetzt der Crash?",
@@ -237,106 +301,26 @@
       "published": "Fri, 04 Dec 2026 06:23:01 +0100"
     },
     {
-      "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-      "summary": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 12:34:42 +0100"
-    },
-    {
-      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-      "summary": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 17:07:03 +0100"
-    },
-    {
-      "title": "Koalition einigt sich auf Änderungen an Pflegereform",
-      "summary": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-      "category": "wirtschaft",
-      "event_type": "protest",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 13:45:29 +0100"
-    },
-    {
-      "title": "Facharzttermin in sieben Tagen - was ist geplant?",
-      "summary": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 11:53:33 +0100"
-    },
-    {
-      "title": "Geiselnahme an Kupfermine in Pakistan",
-      "summary": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
+      "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "summary": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Pakistan",
-        "lat": 30.3753,
-        "lon": 69.3451
+        "name": "Israel",
+        "lat": 31.0461,
+        "lon": 34.8516
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 13:48:00 +0100"
+      "published": "Sun, 06 Dec 2026 12:57:09 +0100"
     },
     {
-      "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-      "summary": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
+      "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+      "summary": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 13:11:39 +0100"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-      "summary": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf die Ukraine. Mindestens vier Menschen starben.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -359,23 +343,23 @@
         }
       ],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 13:54:09 +0100"
+      "published": "Sun, 06 Dec 2026 04:58:54 +0100"
     },
     {
-      "title": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
-      "summary": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
+      "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+      "summary": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+      "url": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Jemen",
-        "lat": 15.5527,
-        "lon": 48.5164
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 08:40:00 +0100"
+      "published": "Sat, 05 Dec 2026 13:11:39 +0100"
     },
     {
       "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
@@ -410,41 +394,99 @@
       "published": "Fri, 04 Dec 2026 21:51:52 +0100"
     },
     {
-      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
-      "summary": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
+      "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+      "summary": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Norwegen",
-        "lat": 60.472,
-        "lon": 8.4689
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
       },
       "connections": [
         {
           "from": {
-            "name": "Norwegen",
-            "lat": 60.472,
-            "lon": 8.4689
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
           },
           "to": {
-            "name": "Oslo",
-            "lat": 59.9139,
-            "lon": 10.7522
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
           }
         }
       ],
       "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 18:30:13 +0100"
+      "published": "Sat, 05 Dec 2026 16:27:46 +0100"
     },
     {
-      "title": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-      "summary": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
+      "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "summary": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
       "category": "konflikte",
       "event_type": "conflict",
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
+      },
+      "connections": [
+        {
+          "from": {
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
+          },
+          "to": {
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
+          }
+        }
+      ],
+      "chokepoint_lane": null,
+      "published": "Sat, 05 Dec 2026 15:49:53 +0100"
+    },
+    {
+      "title": "EU zahlt Ukraine weitere Hilfsgelder",
+      "summary": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
+      },
+      "connections": [
+        {
+          "from": {
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
+          },
+          "to": {
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
+          }
+        }
+      ],
+      "chokepoint_lane": null,
+      "published": "Fri, 04 Dec 2026 15:07:24 +0100"
+    },
+    {
+      "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+      "summary": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -452,23 +494,55 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 03 Dec 2026 06:35:43 +0100"
+      "published": "Sun, 06 Dec 2026 13:00:40 +0100"
     },
     {
-      "title": "Warum Polen in der NATO immer selbstbewusster auftritt",
-      "summary": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
+      "title": "Gemälde von TV-Maler Bob Ross versteigert",
+      "summary": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
+      "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
       "category": "welt",
       "event_type": "standard",
       "location": {
-        "name": "Polen",
-        "lat": 51.9194,
-        "lon": 19.1451
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 11:54:57 +0100"
+      "published": "Sun, 06 Dec 2026 11:43:14 +0100"
+    },
+    {
+      "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+      "summary": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+      "category": "welt",
+      "event_type": "storm",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 10:56:44 +0100"
+    },
+    {
+      "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+      "summary": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Türkei",
+        "lat": 38.9637,
+        "lon": 35.2433
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 08:11:31 +0100"
     },
     {
       "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
@@ -535,58 +609,10 @@
       "published": "Thu, 03 Dec 2026 20:26:00 +0100"
     },
     {
-      "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-      "summary": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Brüssel",
-        "lat": 50.8503,
-        "lon": 4.3517
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 03 Dec 2026 07:26:18 +0100"
-    },
-    {
-      "title": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
-      "summary": "Rund 22.500 Haushalte stehen derzeit allein in Sofia ohne Heizung und Warmwasser da - inmitten eisiger Temperaturen und Schneechaos. Bulgariens Strom- und Fernwärmenetz ist marode und müsste dringend saniert werden. Von Silke Hahne",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Sofia",
-        "lat": 42.6977,
-        "lon": 23.3219
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 02 Dec 2026 18:09:04 +0100"
-    },
-    {
-      "title": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-      "summary": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 01 Dec 2026 12:48:47 +0100"
-    },
-    {
-      "title": "Template Verfolgung Frauen",
-      "summary": "Janina Hettich-Walz hat die nächste brillante Leistung in den Schnee von Hochfilzen gezaubert. Einen Tag nach ihrem fünften Platz lief die 30-Jährige in der Verfolgung als Dritte auf das Podest.",
+      "title": "Zu viele Nachlader - DSV-Frauen hoffen nur kurz",
+      "summary": "Die deutschen Biathletinnen sind in der ersten Staffel des Winters lange hinterhergelaufen. Die kleine Podiums-Hoffnung am Ende erfüllte sich nicht.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/biathlon/hettich-walz-stuermt-in-hochfilzen-auf-podest,biathlon-hochfilzen-frauen-verfolgung--100.html",
+      "url": "https://www.sportschau.de/wintersport/biathlon/zu-viele-nachlader-dsv-frauen-hoffen-nur-kurz,staffel-frauen-hochfilzen-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -596,29 +622,45 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 13:05:23 +0100"
+      "published": "Sun, 06 Dec 2026 13:02:35 +0100"
     },
     {
-      "title": "Nächstes rein deutsches Bob-Podium",
+      "title": "Langlauf: Nächster starker Carl-Auftritt bei schwedischem Doppelsieg",
+      "summary": "Victoria Carl hat im Skiathlon in Trondheim den nächsten starken Auftritt hingelegt und das Podium knapp verpasst. Schweden feierte einen Doppelsieg.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/langlauf/naechster-starker-carl-auftritt-bei-schwedischem-doppelsieg,langlaufen-skiathlon-frauen-trondheim-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Schweden",
+        "lat": 60.1282,
+        "lon": 18.6435
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 06 Dec 2026 13:51:21 +0100"
+    },
+    {
+      "title": "Nolte dominiert im Zweierbob, Fiebig feiert Podestplatz für USA",
       "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "source": "Aktuelle Sportmeldungen ",
       "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 13:06:12 +0100"
+      "published": "Sun, 06 Dec 2026 12:38:41 +0100"
     },
     {
-      "title": "Senegal droht afrikanischem Verband mit rechtlichen Schritten",
-      "summary": "Der Streit nach dem Afrika-Cup schwelt weiter: Senegals Verband droht der afrikanischen Konföderation mit rechtlichen Schritten, weil er sich bei Preisverleihungen ignoriert fühlt.",
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "summary": "Geht die Erfolgsgeschichte der Biathleten in Hochfilzen weiter und springen die DSV-Ski-Adler in Wisla aus der Krise? Hier gibt es den Überblick über alle Events.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/senegal-droht-afrikanischem-verband-mit-rechtlichen-schritten,senegal-marokko-afrika-cup-preise-100.html",
+      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -628,29 +670,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 22:56:19 +0100"
+      "published": "Sat, 05 Dec 2026 16:27:57 +0100"
     },
     {
-      "title": "Ulreich rettet die Bayern gegen starke Paderborner",
-      "summary": "Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
+      "title": "Österreicher Haaser rast zum Premieren-Sieg",
+      "summary": "Marco Odermatt hatte es sich schon wieder in der Leaders Box gemütlich gemacht und auf seinen nächsten Weltcup-Sieg geschielt, da kam Raphael Haaser.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "München",
-        "lat": 48.1351,
-        "lon": 11.582
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 22:48:06 +0100"
-    },
-    {
-      "title": "Wie Adi Hütter das Eintracht-Feuer entfacht hat",
-      "summary": "In angemessener Ruhe hat Adi Hütter die Eintracht mit mutigen Entscheidungen zurück in die Spur gebracht. Die Mannschaft macht wieder Spaß. Gegen Bremen aber wird die zurückgewonnene Wehrhaftigkeit auf eine harte Probe gestellt.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/hr/hr-vor-heimspiel-gegen-bremen-wie-adi-huetter-das-eintracht-feuer-entfacht-hat-100.html",
+      "url": "https://www.sportschau.de/wintersport/ski-alpin/oesterreicher-haaser-rast-zum-premieren-sieg,super-g-beaver-creek-maenner-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -660,29 +686,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 21:14:53 +0100"
+      "published": "Sat, 05 Dec 2026 20:22:51 +0100"
     },
     {
-      "title": "Deutschland feiert klaren Auftaktsieg gegen Schweden",
-      "summary": "Die DHB-Frauen sind mit einem am Ende deutlichen Sieg gegen Schweden in die EM gestartet. Das Team von Bundestrainer Markus Gaugisch leistete sich dabei nur nach der Pause eine kurze Schwächephase.",
+      "title": "Hannovers Keeper Weinkauf sorgt für irres Finale gegen Hertha",
+      "summary": "Hertha BSC schien bei Hannover 96 lange auf den nächsten Sieg zuzusteuern, doch in der irren Schlussphase kamen die 96er stark zurück und feierten am Ende ihren Keeper.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 21:55:39 +0100"
-    },
-    {
-      "title": "Ingolstadts Pietta schreibt DEL-Geschichte",
-      "summary": "Daniel Pietta ist neuer alleiniger Rekordscorer der DEL. Der ERC-Stürmer erzielte gegen Iserlohn seinen 860. Scorerpunkt und überholte Patrick Reimer. Der 39-Jährige sagte anschließend: \"Ich mache genauso weiter\".",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-860-scorerpunkte-ingolstadts-pietta-schreibt-del-geschichte-102.html",
+      "url": "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -692,23 +702,39 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 05 Dec 2026 10:13:53 +0100"
+      "published": "Sat, 05 Dec 2026 23:44:01 +0100"
     },
     {
-      "title": "Eisbären Berlin verlieren in Nürnberg und bangen um Ronning",
-      "summary": "Die Eisbären Berlin mussten in der DEL nach fünf Siegen wieder eine Niederlage hinnehmen und die Tabellenführung an München abgeben.",
+      "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Derby",
+      "summary": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/rbb/rbb-eishockey-eisbaeren-verlieren-in-nuernberg-und-bangen-um-ronning-100.html",
+      "url": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
-        "name": "Berlin",
-        "lat": 52.52,
-        "lon": 13.405
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 04 Dec 2026 23:09:36 +0100"
+      "published": "Sun, 06 Dec 2026 09:39:13 +0100"
+    },
+    {
+      "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
+      "summary": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 05 Dec 2026 20:32:54 +0100"
     }
   ],
   "crises": [
@@ -720,9 +746,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "label": "EU zahlt Ukraine weitere Hilfsgelder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -927,7 +953,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
     },
     {
       "id": "conflict-russland",
@@ -997,8 +1023,8 @@
       "label": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-05",
-      "intensity": 2,
+      "last_seen": "2026-12-06",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1080,6 +1106,26 @@
         {
           "lat": 34.517970304127545,
           "lon": -93.35953343984788
+        },
+        {
+          "lat": 39.21289723441515,
+          "lon": -95.3185407491224
+        },
+        {
+          "lat": 34.85938201632081,
+          "lon": -98.08926331314602
+        },
+        {
+          "lat": 36.48879791435269,
+          "lon": -96.03788115844209
+        },
+        {
+          "lat": 37.97230655513269,
+          "lon": -93.49135820988958
+        },
+        {
+          "lat": 35.67827396692878,
+          "lon": -95.01808241792573
         }
       ]
     },
@@ -1095,7 +1141,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-04",
-      "intensity": 7,
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1257,26 +1303,6 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
-        },
-        {
-          "lat": 48.735792542159395,
-          "lon": 31.424989008025264
-        },
-        {
-          "lat": 51.001623694664126,
-          "lon": 32.27506644546009
-        },
-        {
-          "lat": 50.33175458126032,
-          "lon": 32.41785046728813
-        },
-        {
-          "lat": 49.60084634229549,
-          "lon": 27.57851135283278
-        },
-        {
-          "lat": 50.943135958961825,
-          "lon": 33.05490798788562
         }
       ]
     },
@@ -1292,7 +1318,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1374,26 +1400,6 @@
         {
           "lat": 53.57140967915636,
           "lon": 20.1064498528398
-        },
-        {
-          "lat": 50.628622392577036,
-          "lon": 19.54377604277066
-        },
-        {
-          "lat": 49.92625879751269,
-          "lon": 18.983356129258837
-        },
-        {
-          "lat": 54.375906749022874,
-          "lon": 17.898568780255285
-        },
-        {
-          "lat": 50.1121355987003,
-          "lon": 17.831168062597435
-        },
-        {
-          "lat": 54.24119048641627,
-          "lon": 17.910073879737073
         }
       ]
     },
@@ -1405,11 +1411,11 @@
         "lat": 31.0461,
         "lon": 34.8516
       },
-      "label": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+      "label": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01",
-      "intensity": 0,
+      "last_seen": "2026-12-06",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1451,6 +1457,26 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
+        },
+        {
+          "lat": 33.667045385569,
+          "lon": 33.15317554738726
+        },
+        {
+          "lat": 29.549608924856667,
+          "lon": 34.40519982712045
+        },
+        {
+          "lat": 32.82189403034779,
+          "lon": 36.296864544441654
+        },
+        {
+          "lat": 33.22593395540617,
+          "lon": 36.612669738017644
+        },
+        {
+          "lat": 33.23906464817435,
+          "lon": 36.00755101522187
         }
       ]
     },
@@ -1580,7 +1606,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1622,26 +1648,6 @@
         {
           "lat": 35.17946601838571,
           "lon": 51.50571259168576
-        },
-        {
-          "lat": 30.746069227642515,
-          "lon": 54.36580543530309
-        },
-        {
-          "lat": 29.635537402277357,
-          "lon": 51.546781450162364
-        },
-        {
-          "lat": 29.491322623105212,
-          "lon": 51.383612127123314
-        },
-        {
-          "lat": 34.96524126722844,
-          "lon": 52.81293564610485
-        },
-        {
-          "lat": 35.299067077652914,
-          "lon": 53.862193762981846
         }
       ]
     },
@@ -1701,22 +1707,6 @@
           "lon": 19.77877193624789
         }
       ]
-    },
-    {
-      "id": "protest-georgien",
-      "type": "protest",
-      "location": {
-        "name": "Georgien",
-        "lat": 42.3154,
-        "lon": 43.3569
-      },
-      "label": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "conflict-den-haag",
@@ -1933,7 +1923,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1975,26 +1965,6 @@
         {
           "lat": 35.10116756781998,
           "lon": 106.31974982581166
-        },
-        {
-          "lat": 33.64793256478138,
-          "lon": 106.47919494633615
-        },
-        {
-          "lat": 32.8915709753039,
-          "lon": 106.62997561951005
-        },
-        {
-          "lat": 33.66898796841746,
-          "lon": 106.07167545019526
-        },
-        {
-          "lat": 36.734099382263516,
-          "lon": 107.04460189386448
-        },
-        {
-          "lat": 36.7950444139765,
-          "lon": 101.69089197184283
         }
       ]
     },
@@ -2010,7 +1980,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2052,26 +2022,6 @@
         {
           "lat": 51.57711552576153,
           "lon": 35.965563715839195
-        },
-        {
-          "lat": 48.82559998808617,
-          "lon": 35.4129313042343
-        },
-        {
-          "lat": 49.80692789409994,
-          "lon": 38.03973023728648
-        },
-        {
-          "lat": 50.49980934804359,
-          "lon": 38.2572084534972
-        },
-        {
-          "lat": 51.54052681827988,
-          "lon": 37.117697881275255
-        },
-        {
-          "lat": 47.20030192769663,
-          "lon": 34.115884880508276
         }
       ]
     },
@@ -2087,7 +2037,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2129,26 +2079,6 @@
         {
           "lat": 28.75476927207044,
           "lon": 66.8676517043198
-        },
-        {
-          "lat": 28.478663512806445,
-          "lon": 67.06854538632861
-        },
-        {
-          "lat": 31.95535467676093,
-          "lon": 68.95451151031513
-        },
-        {
-          "lat": 28.261433561582802,
-          "lon": 67.71534385746807
-        },
-        {
-          "lat": 29.568506688899827,
-          "lon": 72.04266628612466
-        },
-        {
-          "lat": 29.11923579031898,
-          "lon": 68.72475739620376
         }
       ]
     },
@@ -2164,7 +2094,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2206,26 +2136,6 @@
         {
           "lat": 18.471841408968515,
           "lon": 47.30537403734479
-        },
-        {
-          "lat": 13.416416144781493,
-          "lon": 47.44470952068984
-        },
-        {
-          "lat": 16.691016039959507,
-          "lon": 50.279728971053316
-        },
-        {
-          "lat": 18.22277807355143,
-          "lon": 48.484114361140435
-        },
-        {
-          "lat": 16.692580646518405,
-          "lon": 51.42675265939085
-        },
-        {
-          "lat": 15.932584859402636,
-          "lon": 49.076989996995536
         }
       ]
     },
@@ -2241,7 +2151,7 @@
       "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -2283,26 +2193,6 @@
         {
           "lat": 58.389415107813996,
           "lon": 11.39781941171347
-        },
-        {
-          "lat": 62.631881495675046,
-          "lon": 5.8168875261774255
-        },
-        {
-          "lat": 59.64309877527019,
-          "lon": 11.179531431013027
-        },
-        {
-          "lat": 60.01835509675051,
-          "lon": 7.159924787652079
-        },
-        {
-          "lat": 58.32651217388141,
-          "lon": 7.864025842279551
-        },
-        {
-          "lat": 60.18364335233896,
-          "lon": 10.166092866051848
         }
       ]
     }

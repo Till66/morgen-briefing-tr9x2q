@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "label": "EU zahlt Ukraine weitere Hilfsgelder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
     },
     {
       "id": "conflict-russland",
@@ -285,8 +285,8 @@
       "label": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-05",
-      "intensity": 2,
+      "last_seen": "2026-12-06",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -368,6 +368,26 @@
         {
           "lat": 34.517970304127545,
           "lon": -93.35953343984788
+        },
+        {
+          "lat": 39.21289723441515,
+          "lon": -95.3185407491224
+        },
+        {
+          "lat": 34.85938201632081,
+          "lon": -98.08926331314602
+        },
+        {
+          "lat": 36.48879791435269,
+          "lon": -96.03788115844209
+        },
+        {
+          "lat": 37.97230655513269,
+          "lon": -93.49135820988958
+        },
+        {
+          "lat": 35.67827396692878,
+          "lon": -95.01808241792573
         }
       ]
     },
@@ -383,7 +403,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-04",
-      "intensity": 7,
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -545,26 +565,6 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
-        },
-        {
-          "lat": 48.735792542159395,
-          "lon": 31.424989008025264
-        },
-        {
-          "lat": 51.001623694664126,
-          "lon": 32.27506644546009
-        },
-        {
-          "lat": 50.33175458126032,
-          "lon": 32.41785046728813
-        },
-        {
-          "lat": 49.60084634229549,
-          "lon": 27.57851135283278
-        },
-        {
-          "lat": 50.943135958961825,
-          "lon": 33.05490798788562
         }
       ]
     },
@@ -580,7 +580,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -662,26 +662,6 @@
         {
           "lat": 53.57140967915636,
           "lon": 20.1064498528398
-        },
-        {
-          "lat": 50.628622392577036,
-          "lon": 19.54377604277066
-        },
-        {
-          "lat": 49.92625879751269,
-          "lon": 18.983356129258837
-        },
-        {
-          "lat": 54.375906749022874,
-          "lon": 17.898568780255285
-        },
-        {
-          "lat": 50.1121355987003,
-          "lon": 17.831168062597435
-        },
-        {
-          "lat": 54.24119048641627,
-          "lon": 17.910073879737073
         }
       ]
     },
@@ -693,11 +673,11 @@
         "lat": 31.0461,
         "lon": 34.8516
       },
-      "label": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-      "url": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
+      "label": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01",
-      "intensity": 0,
+      "last_seen": "2026-12-06",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -739,6 +719,26 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
+        },
+        {
+          "lat": 33.667045385569,
+          "lon": 33.15317554738726
+        },
+        {
+          "lat": 29.549608924856667,
+          "lon": 34.40519982712045
+        },
+        {
+          "lat": 32.82189403034779,
+          "lon": 36.296864544441654
+        },
+        {
+          "lat": 33.22593395540617,
+          "lon": 36.612669738017644
+        },
+        {
+          "lat": 33.23906464817435,
+          "lon": 36.00755101522187
         }
       ]
     },
@@ -868,7 +868,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -910,26 +910,6 @@
         {
           "lat": 35.17946601838571,
           "lon": 51.50571259168576
-        },
-        {
-          "lat": 30.746069227642515,
-          "lon": 54.36580543530309
-        },
-        {
-          "lat": 29.635537402277357,
-          "lon": 51.546781450162364
-        },
-        {
-          "lat": 29.491322623105212,
-          "lon": 51.383612127123314
-        },
-        {
-          "lat": 34.96524126722844,
-          "lon": 52.81293564610485
-        },
-        {
-          "lat": 35.299067077652914,
-          "lon": 53.862193762981846
         }
       ]
     },
@@ -989,22 +969,6 @@
           "lon": 19.77877193624789
         }
       ]
-    },
-    {
-      "id": "protest-georgien",
-      "type": "protest",
-      "location": {
-        "name": "Georgien",
-        "lat": 42.3154,
-        "lon": 43.3569
-      },
-      "label": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "conflict-den-haag",
@@ -1221,7 +1185,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-waffen-weltraum-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1263,26 +1227,6 @@
         {
           "lat": 35.10116756781998,
           "lon": 106.31974982581166
-        },
-        {
-          "lat": 33.64793256478138,
-          "lon": 106.47919494633615
-        },
-        {
-          "lat": 32.8915709753039,
-          "lon": 106.62997561951005
-        },
-        {
-          "lat": 33.66898796841746,
-          "lon": 106.07167545019526
-        },
-        {
-          "lat": 36.734099382263516,
-          "lon": 107.04460189386448
-        },
-        {
-          "lat": 36.7950444139765,
-          "lon": 101.69089197184283
         }
       ]
     },
@@ -1298,7 +1242,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-04",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1340,26 +1284,6 @@
         {
           "lat": 51.57711552576153,
           "lon": 35.965563715839195
-        },
-        {
-          "lat": 48.82559998808617,
-          "lon": 35.4129313042343
-        },
-        {
-          "lat": 49.80692789409994,
-          "lon": 38.03973023728648
-        },
-        {
-          "lat": 50.49980934804359,
-          "lon": 38.2572084534972
-        },
-        {
-          "lat": 51.54052681827988,
-          "lon": 37.117697881275255
-        },
-        {
-          "lat": 47.20030192769663,
-          "lon": 34.115884880508276
         }
       ]
     },
@@ -1375,7 +1299,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1417,26 +1341,6 @@
         {
           "lat": 28.75476927207044,
           "lon": 66.8676517043198
-        },
-        {
-          "lat": 28.478663512806445,
-          "lon": 67.06854538632861
-        },
-        {
-          "lat": 31.95535467676093,
-          "lon": 68.95451151031513
-        },
-        {
-          "lat": 28.261433561582802,
-          "lon": 67.71534385746807
-        },
-        {
-          "lat": 29.568506688899827,
-          "lon": 72.04266628612466
-        },
-        {
-          "lat": 29.11923579031898,
-          "lon": 68.72475739620376
         }
       ]
     },
@@ -1452,7 +1356,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1494,26 +1398,6 @@
         {
           "lat": 18.471841408968515,
           "lon": 47.30537403734479
-        },
-        {
-          "lat": 13.416416144781493,
-          "lon": 47.44470952068984
-        },
-        {
-          "lat": 16.691016039959507,
-          "lon": 50.279728971053316
-        },
-        {
-          "lat": 18.22277807355143,
-          "lon": 48.484114361140435
-        },
-        {
-          "lat": 16.692580646518405,
-          "lon": 51.42675265939085
-        },
-        {
-          "lat": 15.932584859402636,
-          "lon": 49.076989996995536
         }
       ]
     },
@@ -1529,7 +1413,7 @@
       "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1571,29 +1455,9 @@
         {
           "lat": 58.389415107813996,
           "lon": 11.39781941171347
-        },
-        {
-          "lat": 62.631881495675046,
-          "lon": 5.8168875261774255
-        },
-        {
-          "lat": 59.64309877527019,
-          "lon": 11.179531431013027
-        },
-        {
-          "lat": 60.01835509675051,
-          "lon": 7.159924787652079
-        },
-        {
-          "lat": 58.32651217388141,
-          "lon": 7.864025842279551
-        },
-        {
-          "lat": 60.18364335233896,
-          "lon": 10.166092866051848
         }
       ]
     }
   ],
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-06"
 }
