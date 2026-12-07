@@ -10,7 +10,7 @@
       },
       "label": "EU zahlt Ukraine weitere Hilfsgelder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -218,63 +218,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
     },
     {
-      "id": "conflict-russland",
-      "type": "conflict",
-      "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
-      },
-      "label": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-      "first_seen": "2026-07-11",
-      "last_seen": "2026-11-30",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 62.13926280306635,
-          "lon": 104.05053692769644
-        },
-        {
-          "lat": 62.66278424887983,
-          "lon": 103.3482246131157
-        },
-        {
-          "lat": 59.306593407850386,
-          "lon": 104.89106372011291
-        },
-        {
-          "lat": 60.25983483876098,
-          "lon": 106.67319605693201
-        },
-        {
-          "lat": 63.26064523398891,
-          "lon": 104.01409593309744
-        },
-        {
-          "lat": 64.38928812252574,
-          "lon": 105.49589105442675
-        },
-        {
-          "lat": 63.11154012002319,
-          "lon": 102.48753231673817
-        },
-        {
-          "lat": 63.52960888950844,
-          "lon": 106.88460029487744
-        },
-        {
-          "lat": 63.52643587535863,
-          "lon": 104.26130963254424
-        },
-        {
-          "lat": 63.75037015609685,
-          "lon": 104.18022663561307
-        }
-      ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
-    },
-    {
       "id": "conflict-usa",
       "type": "conflict",
       "location": {
@@ -286,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-06",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -368,26 +311,6 @@
         {
           "lat": 34.517970304127545,
           "lon": -93.35953343984788
-        },
-        {
-          "lat": 39.21289723441515,
-          "lon": -95.3185407491224
-        },
-        {
-          "lat": 34.85938201632081,
-          "lon": -98.08926331314602
-        },
-        {
-          "lat": 36.48879791435269,
-          "lon": -96.03788115844209
-        },
-        {
-          "lat": 37.97230655513269,
-          "lon": -93.49135820988958
-        },
-        {
-          "lat": 35.67827396692878,
-          "lon": -95.01808241792573
         }
       ]
     },
@@ -399,11 +322,11 @@
         "lat": 50.4501,
         "lon": 30.5234
       },
-      "label": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+      "label": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+      "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04",
-      "intensity": 6,
+      "last_seen": "2026-12-07",
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -565,6 +488,26 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
+        },
+        {
+          "lat": 48.735792542159395,
+          "lon": 31.424989008025264
+        },
+        {
+          "lat": 51.001623694664126,
+          "lon": 32.27506644546009
+        },
+        {
+          "lat": 50.33175458126032,
+          "lon": 32.41785046728813
+        },
+        {
+          "lat": 49.60084634229549,
+          "lon": 27.57851135283278
+        },
+        {
+          "lat": 50.943135958961825,
+          "lon": 33.05490798788562
         }
       ]
     },
@@ -580,7 +523,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -642,26 +585,6 @@
         {
           "lat": 51.1023088195653,
           "lon": 19.76106626686304
-        },
-        {
-          "lat": 50.76163129503481,
-          "lon": 19.024353967869853
-        },
-        {
-          "lat": 50.25640800764771,
-          "lon": 20.485090922329015
-        },
-        {
-          "lat": 50.27951507766324,
-          "lon": 19.93900006647303
-        },
-        {
-          "lat": 52.72821126406808,
-          "lon": 16.34274847312999
-        },
-        {
-          "lat": 53.57140967915636,
-          "lon": 20.1064498528398
         }
       ]
     },
@@ -677,7 +600,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-06",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -719,83 +642,6 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        },
-        {
-          "lat": 33.667045385569,
-          "lon": 33.15317554738726
-        },
-        {
-          "lat": 29.549608924856667,
-          "lon": 34.40519982712045
-        },
-        {
-          "lat": 32.82189403034779,
-          "lon": 36.296864544441654
-        },
-        {
-          "lat": 33.22593395540617,
-          "lon": 36.612669738017644
-        },
-        {
-          "lat": 33.23906464817435,
-          "lon": 36.00755101522187
-        }
-      ]
-    },
-    {
-      "id": "conflict-deutschland",
-      "type": "conflict",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "label": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 50.82922024224203,
-          "lon": 11.580771984596101
-        },
-        {
-          "lat": 53.995425798645456,
-          "lon": 11.223943091443843
-        },
-        {
-          "lat": 50.29161285587426,
-          "lon": 9.901911843240821
-        },
-        {
-          "lat": 49.363745932501104,
-          "lon": 12.9394516683258
-        },
-        {
-          "lat": 51.709996971416174,
-          "lon": 11.931800975143979
-        },
-        {
-          "lat": 49.67335318505179,
-          "lon": 7.851930739019166
-        },
-        {
-          "lat": 49.97367442184016,
-          "lon": 11.172326321682153
-        },
-        {
-          "lat": 54.119410664518576,
-          "lon": 8.402688948692564
-        },
-        {
-          "lat": 50.23820105824147,
-          "lon": 7.505818497435729
-        },
-        {
-          "lat": 48.62424834245019,
-          "lon": 13.367736918865758
         }
       ]
     },
@@ -912,136 +758,6 @@
           "lon": 51.50571259168576
         }
       ]
-    },
-    {
-      "id": "conflict-libyen",
-      "type": "conflict",
-      "location": {
-        "name": "Libyen",
-        "lat": 26.3351,
-        "lon": 17.2283
-      },
-      "label": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-      "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 23.47978737462179,
-          "lon": 17.088390569327608
-        },
-        {
-          "lat": 23.784829680654063,
-          "lon": 15.61476816960221
-        },
-        {
-          "lat": 24.869972605357056,
-          "lon": 16.719640690406816
-        },
-        {
-          "lat": 28.671498192061204,
-          "lon": 19.847828313078807
-        },
-        {
-          "lat": 24.98078974302283,
-          "lon": 15.914259124398875
-        },
-        {
-          "lat": 24.27911873902977,
-          "lon": 18.807847416553727
-        },
-        {
-          "lat": 28.721350191225262,
-          "lon": 16.21213246408399
-        },
-        {
-          "lat": 24.538037247977346,
-          "lon": 15.741752780319716
-        },
-        {
-          "lat": 27.865747629529857,
-          "lon": 14.484544726538715
-        },
-        {
-          "lat": 28.596847474610282,
-          "lon": 19.77877193624789
-        }
-      ]
-    },
-    {
-      "id": "conflict-den-haag",
-      "type": "conflict",
-      "location": {
-        "name": "Den Haag",
-        "lat": 52.0705,
-        "lon": 4.3007
-      },
-      "label": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-      "url": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 51.02295769572269,
-          "lon": 3.886546796768216
-        },
-        {
-          "lat": 53.87746803955524,
-          "lon": 2.148660600361219
-        },
-        {
-          "lat": 54.46624706773175,
-          "lon": 6.96603251098947
-        },
-        {
-          "lat": 54.92731906432305,
-          "lon": 1.5276505071982163
-        },
-        {
-          "lat": 53.03178255034827,
-          "lon": 4.841055878775091
-        },
-        {
-          "lat": 54.90586464158338,
-          "lon": 4.6283395879983065
-        },
-        {
-          "lat": 53.61044727426673,
-          "lon": 1.4197651050114692
-        },
-        {
-          "lat": 52.37636481590427,
-          "lon": 3.271460696095126
-        },
-        {
-          "lat": 52.729214804253246,
-          "lon": 6.764220101146661
-        },
-        {
-          "lat": 51.096337083818824,
-          "lon": 3.7756891381885365
-        }
-      ]
-    },
-    {
-      "id": "protest-frankreich",
-      "type": "protest",
-      "location": {
-        "name": "Frankreich",
-        "lat": 46.2276,
-        "lon": 2.2137
-      },
-      "label": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "wildfire-peking",
@@ -1459,5 +1175,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-06"
+  "updated_at": "2026-12-07"
 }
