@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "label": "EU zahlt Ukraine weitere Hilfsgelder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
     },
     {
       "id": "conflict-usa",
@@ -228,8 +228,8 @@
       "label": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-08",
-      "intensity": 3,
+      "last_seen": "2026-12-09",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -331,6 +331,26 @@
         {
           "lat": 35.67827396692878,
           "lon": -95.01808241792573
+        },
+        {
+          "lat": 37.912293099314276,
+          "lon": -92.94674763864657
+        },
+        {
+          "lat": 34.091124287829764,
+          "lon": -93.97216174578706
+        },
+        {
+          "lat": 38.516843244090175,
+          "lon": -93.15389588562758
+        },
+        {
+          "lat": 37.95085245789026,
+          "lon": -95.99543142612114
+        },
+        {
+          "lat": 39.36966268424379,
+          "lon": -98.28475842366234
         }
       ]
     },
@@ -345,8 +365,8 @@
       "label": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
       "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-07",
-      "intensity": 6,
+      "last_seen": "2026-12-09",
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -508,6 +528,26 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
+        },
+        {
+          "lat": 48.735792542159395,
+          "lon": 31.424989008025264
+        },
+        {
+          "lat": 51.001623694664126,
+          "lon": 32.27506644546009
+        },
+        {
+          "lat": 50.33175458126032,
+          "lon": 32.41785046728813
+        },
+        {
+          "lat": 49.60084634229549,
+          "lon": 27.57851135283278
+        },
+        {
+          "lat": 50.943135958961825,
+          "lon": 33.05490798788562
         }
       ]
     },
@@ -694,7 +734,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-08",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -736,26 +776,6 @@
         {
           "lat": 35.10116756781998,
           "lon": 106.31974982581166
-        },
-        {
-          "lat": 33.64793256478138,
-          "lon": 106.47919494633615
-        },
-        {
-          "lat": 32.8915709753039,
-          "lon": 106.62997561951005
-        },
-        {
-          "lat": 33.66898796841746,
-          "lon": 106.07167545019526
-        },
-        {
-          "lat": 36.734099382263516,
-          "lon": 107.04460189386448
-        },
-        {
-          "lat": 36.7950444139765,
-          "lon": 101.69089197184283
         }
       ]
     },
@@ -998,8 +1018,8 @@
       "label": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "intensity": 1,
+      "last_seen": "2026-12-09",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1061,9 +1081,29 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
+        },
+        {
+          "lat": 63.89170750753761,
+          "lon": 104.64065720566703
+        },
+        {
+          "lat": 58.75218127512657,
+          "lon": 106.68996853296085
+        },
+        {
+          "lat": 61.014012417195836,
+          "lon": 107.59616221004215
+        },
+        {
+          "lat": 59.25291085239335,
+          "lon": 106.21855336145138
+        },
+        {
+          "lat": 61.854176447827875,
+          "lon": 107.23642564585488
         }
       ]
     }
   ],
-  "updated_at": "2026-12-08"
+  "updated_at": "2026-12-09"
 }
