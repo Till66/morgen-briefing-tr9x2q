@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU zahlt Ukraine weitere Hilfsgelder",
+      "label": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
     },
     {
       "id": "conflict-usa",
@@ -228,8 +228,8 @@
       "label": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-09",
-      "intensity": 4,
+      "last_seen": "2026-12-10",
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -351,6 +351,26 @@
         {
           "lat": 39.36966268424379,
           "lon": -98.28475842366234
+        },
+        {
+          "lat": 38.3697643560308,
+          "lon": -97.89607526559885
+        },
+        {
+          "lat": 36.35301957939799,
+          "lon": -96.42129793461105
+        },
+        {
+          "lat": 34.82961812122693,
+          "lon": -98.41133620753345
+        },
+        {
+          "lat": 35.57143333823896,
+          "lon": -97.90946640924435
+        },
+        {
+          "lat": 34.88158078978085,
+          "lon": -93.37189557915028
         }
       ]
     },
@@ -366,7 +386,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-09",
-      "intensity": 7,
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -528,26 +548,6 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
-        },
-        {
-          "lat": 48.735792542159395,
-          "lon": 31.424989008025264
-        },
-        {
-          "lat": 51.001623694664126,
-          "lon": 32.27506644546009
-        },
-        {
-          "lat": 50.33175458126032,
-          "lon": 32.41785046728813
-        },
-        {
-          "lat": 49.60084634229549,
-          "lon": 27.57851135283278
-        },
-        {
-          "lat": 50.943135958961825,
-          "lon": 33.05490798788562
         }
       ]
     },
@@ -662,63 +662,6 @@
         {
           "lat": 44.4042445579947,
           "lon": 8.46405493260281
-        }
-      ]
-    },
-    {
-      "id": "conflict-br-ssel",
-      "type": "conflict",
-      "location": {
-        "name": "Brüssel",
-        "lat": 50.8503,
-        "lon": 4.3517
-      },
-      "label": "Abschuss russischer Raketen entzweit NATO-Staaten",
-      "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 48.92077288005018,
-          "lon": 5.65231821599971
-        },
-        {
-          "lat": 52.20772503086976,
-          "lon": 4.675350799534202
-        },
-        {
-          "lat": 49.994663134667356,
-          "lon": 5.2564839995251935
-        },
-        {
-          "lat": 49.620679635917575,
-          "lon": 6.273040367039978
-        },
-        {
-          "lat": 51.992839588767694,
-          "lon": 5.8703347990573
-        },
-        {
-          "lat": 49.817139859720044,
-          "lon": 4.687049022256059
-        },
-        {
-          "lat": 50.96464771053361,
-          "lon": 3.8257635832944104
-        },
-        {
-          "lat": 52.6423708131958,
-          "lon": 5.143269844305415
-        },
-        {
-          "lat": 48.060419451445085,
-          "lon": 6.767019526897585
-        },
-        {
-          "lat": 52.693592969940994,
-          "lon": 2.5564855470340664
         }
       ]
     },
@@ -1018,8 +961,8 @@
       "label": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "intensity": 2,
+      "last_seen": "2026-12-10",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1101,9 +1044,106 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
+        },
+        {
+          "lat": 60.550484926703035,
+          "lon": 103.69942325757476
+        },
+        {
+          "lat": 61.63667356367611,
+          "lon": 104.9261489167279
+        },
+        {
+          "lat": 58.643891106644624,
+          "lon": 103.74914459683819
+        },
+        {
+          "lat": 64.20791109157445,
+          "lon": 106.40524031828419
+        },
+        {
+          "lat": 62.15599283174053,
+          "lon": 106.21990910076208
+        }
+      ]
+    },
+    {
+      "id": "conflict-deutschland",
+      "type": "conflict",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "label": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 50.82922024224203,
+          "lon": 11.580771984596101
+        },
+        {
+          "lat": 53.995425798645456,
+          "lon": 11.223943091443843
+        },
+        {
+          "lat": 50.29161285587426,
+          "lon": 9.901911843240821
+        },
+        {
+          "lat": 49.363745932501104,
+          "lon": 12.9394516683258
+        },
+        {
+          "lat": 51.709996971416174,
+          "lon": 11.931800975143979
+        },
+        {
+          "lat": 49.67335318505179,
+          "lon": 7.851930739019166
+        },
+        {
+          "lat": 49.97367442184016,
+          "lon": 11.172326321682153
+        },
+        {
+          "lat": 54.119410664518576,
+          "lon": 8.402688948692564
+        },
+        {
+          "lat": 50.23820105824147,
+          "lon": 7.505818497435729
+        },
+        {
+          "lat": 48.62424834245019,
+          "lon": 13.367736918865758
+        },
+        {
+          "lat": 53.40213005621536,
+          "lon": 10.122458417158331
+        },
+        {
+          "lat": 49.283319853261304,
+          "lon": 12.751432592385433
+        },
+        {
+          "lat": 49.614547022244906,
+          "lon": 7.967204139255848
+        },
+        {
+          "lat": 51.464778068532766,
+          "lon": 13.21022522260964
+        },
+        {
+          "lat": 51.4887623228762,
+          "lon": 7.895969145136994
         }
       ]
     }
   ],
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-10"
 }
