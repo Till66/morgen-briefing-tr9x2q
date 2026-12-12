@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+      "label": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
     },
     {
       "id": "conflict-usa",
@@ -228,8 +228,8 @@
       "label": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
-      "intensity": 6,
+      "last_seen": "2026-12-12",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -391,6 +391,46 @@
         {
           "lat": 35.60809005368899,
           "lon": -93.91632261325648
+        },
+        {
+          "lat": 39.33990691819901,
+          "lon": -96.35009825205329
+        },
+        {
+          "lat": 34.42646525856934,
+          "lon": -98.35575278591395
+        },
+        {
+          "lat": 37.90376965513285,
+          "lon": -97.62919960362714
+        },
+        {
+          "lat": 34.994509763318,
+          "lon": -95.77146224872604
+        },
+        {
+          "lat": 39.08391466575976,
+          "lon": -94.66305653640734
+        },
+        {
+          "lat": 35.49649690825155,
+          "lon": -96.95681869228424
+        },
+        {
+          "lat": 35.07679443040067,
+          "lon": -94.91941997164976
+        },
+        {
+          "lat": 36.02632213477868,
+          "lon": -95.97438396154435
+        },
+        {
+          "lat": 35.882513766151746,
+          "lon": -98.05890867269235
+        },
+        {
+          "lat": 37.420333201398456,
+          "lon": -94.39844462392013
         }
       ]
     },
@@ -405,8 +445,8 @@
       "label": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
-      "intensity": 7,
+      "last_seen": "2026-12-12",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -588,6 +628,26 @@
         {
           "lat": 50.943135958961825,
           "lon": 33.05490798788562
+        },
+        {
+          "lat": 50.81441344863128,
+          "lon": 29.406422894124272
+        },
+        {
+          "lat": 48.65246507132704,
+          "lon": 33.12827777870262
+        },
+        {
+          "lat": 49.04367607448324,
+          "lon": 30.818688911856544
+        },
+        {
+          "lat": 50.54592653760347,
+          "lon": 30.094182622455335
+        },
+        {
+          "lat": 47.808661883764,
+          "lon": 32.86658647471796
         }
       ]
     },
@@ -706,177 +766,6 @@
       ]
     },
     {
-      "id": "conflict-pakistan",
-      "type": "conflict",
-      "location": {
-        "name": "Pakistan",
-        "lat": 30.3753,
-        "lon": 69.3451
-      },
-      "label": "Geiselnahme an Kupfermine in Pakistan",
-      "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 28.012518604012676,
-          "lon": 70.45101141230099
-        },
-        {
-          "lat": 29.038645614369806,
-          "lon": 66.85683158234724
-        },
-        {
-          "lat": 30.70884142711813,
-          "lon": 71.68779947776169
-        },
-        {
-          "lat": 33.01275384142675,
-          "lon": 69.16279669540639
-        },
-        {
-          "lat": 27.86152814716916,
-          "lon": 71.64572768266086
-        },
-        {
-          "lat": 29.33219559214676,
-          "lon": 70.7214656342347
-        },
-        {
-          "lat": 29.23605990411005,
-          "lon": 71.39111959256596
-        },
-        {
-          "lat": 32.344607079205595,
-          "lon": 69.5264036732332
-        },
-        {
-          "lat": 33.03365411279889,
-          "lon": 66.84250491912174
-        },
-        {
-          "lat": 28.75476927207044,
-          "lon": 66.8676517043198
-        }
-      ]
-    },
-    {
-      "id": "conflict-jemen",
-      "type": "conflict",
-      "location": {
-        "name": "Jemen",
-        "lat": 15.5527,
-        "lon": 48.5164
-      },
-      "label": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
-      "url": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 13.391977749145235,
-          "lon": 45.86265128897518
-        },
-        {
-          "lat": 13.208350826789356,
-          "lon": 45.94932310704312
-        },
-        {
-          "lat": 16.341169045839383,
-          "lon": 50.09967750735527
-        },
-        {
-          "lat": 14.485673443514894,
-          "lon": 46.51119850311642
-        },
-        {
-          "lat": 13.39593508032673,
-          "lon": 47.17025056651519
-        },
-        {
-          "lat": 17.79892996506426,
-          "lon": 46.108285313995154
-        },
-        {
-          "lat": 13.844999742179992,
-          "lon": 47.26928228032944
-        },
-        {
-          "lat": 16.469359943740038,
-          "lon": 48.47836913927839
-        },
-        {
-          "lat": 15.77407462283051,
-          "lon": 46.28537755935066
-        },
-        {
-          "lat": 18.471841408968515,
-          "lon": 47.30537403734479
-        }
-      ]
-    },
-    {
-      "id": "conflict-norwegen",
-      "type": "conflict",
-      "location": {
-        "name": "Norwegen",
-        "lat": 60.472,
-        "lon": 8.4689
-      },
-      "label": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
-      "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 58.10273825012677,
-          "lon": 8.59086010191039
-        },
-        {
-          "lat": 62.08181019553957,
-          "lon": 6.674385680421229
-        },
-        {
-          "lat": 61.53760575404801,
-          "lon": 8.014887784989641
-        },
-        {
-          "lat": 61.062231157278234,
-          "lon": 9.739262389802551
-        },
-        {
-          "lat": 63.37961722808416,
-          "lon": 10.126563236525296
-        },
-        {
-          "lat": 62.61626238209574,
-          "lon": 9.859864114198219
-        },
-        {
-          "lat": 60.65986625079528,
-          "lon": 7.952637478610998
-        },
-        {
-          "lat": 59.64445749295048,
-          "lon": 9.318214472602985
-        },
-        {
-          "lat": 63.147556035636825,
-          "lon": 7.338013346531315
-        },
-        {
-          "lat": 58.389415107813996,
-          "lon": 11.39781941171347
-        }
-      ]
-    },
-    {
       "id": "conflict-russland",
       "type": "conflict",
       "location": {
@@ -888,7 +777,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-11",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -990,26 +879,6 @@
         {
           "lat": 62.15599283174053,
           "lon": 106.21990910076208
-        },
-        {
-          "lat": 63.42260115779997,
-          "lon": 103.77809201633187
-        },
-        {
-          "lat": 62.30523703640449,
-          "lon": 106.93983084954922
-        },
-        {
-          "lat": 60.45305853733631,
-          "lon": 103.62578970921966
-        },
-        {
-          "lat": 59.3231286075672,
-          "lon": 107.25013836121562
-        },
-        {
-          "lat": 61.581154175605896,
-          "lon": 102.3256459054471
         }
       ]
     },
@@ -1024,8 +893,8 @@
       "label": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
       "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
-      "intensity": 2,
+      "last_seen": "2026-12-12",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1107,9 +976,106 @@
         {
           "lat": 51.17650378913572,
           "lon": 11.876194805039255
+        },
+        {
+          "lat": 54.115883693773625,
+          "lon": 7.475122098849997
+        },
+        {
+          "lat": 51.19202600651736,
+          "lon": 13.315057435540378
+        },
+        {
+          "lat": 51.06018689643631,
+          "lon": 9.876924173107701
+        },
+        {
+          "lat": 53.43679764965044,
+          "lon": 10.75168839130648
+        },
+        {
+          "lat": 50.28100893810915,
+          "lon": 11.92784432149966
+        }
+      ]
+    },
+    {
+      "id": "conflict-belgien",
+      "type": "conflict",
+      "location": {
+        "name": "Belgien",
+        "lat": 50.5039,
+        "lon": 4.4699
+      },
+      "label": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 47.9346909227048,
+          "lon": 2.1307604450386157
+        },
+        {
+          "lat": 52.02808620617227,
+          "lon": 5.491501944235527
+        },
+        {
+          "lat": 47.80392853933257,
+          "lon": 1.6278847429315522
+        },
+        {
+          "lat": 48.018736955935424,
+          "lon": 2.2796691570431387
+        },
+        {
+          "lat": 49.87476243423886,
+          "lon": 3.8913964230594917
+        },
+        {
+          "lat": 48.28466198435872,
+          "lon": 2.976735461945002
+        },
+        {
+          "lat": 49.38012838930139,
+          "lon": 6.543709661221181
+        },
+        {
+          "lat": 50.11976866029908,
+          "lon": 5.810459222349095
+        },
+        {
+          "lat": 53.051733375993145,
+          "lon": 1.5905972752978785
+        },
+        {
+          "lat": 49.51482161704109,
+          "lon": 3.0558190578539666
+        },
+        {
+          "lat": 47.56711824716014,
+          "lon": 1.7498105691443921
+        },
+        {
+          "lat": 50.7451487606614,
+          "lon": 3.452717634936147
+        },
+        {
+          "lat": 52.402887457365495,
+          "lon": 5.706798205763869
+        },
+        {
+          "lat": 51.39148098843684,
+          "lon": 2.757799583877972
+        },
+        {
+          "lat": 50.14193738044529,
+          "lon": 3.943781079925662
         }
       ]
     }
   ],
-  "updated_at": "2026-12-11"
+  "updated_at": "2026-12-12"
 }
