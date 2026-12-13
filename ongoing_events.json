@@ -10,7 +10,7 @@
       },
       "label": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -225,10 +225,10 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "label": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
+      "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -445,7 +445,7 @@
       "label": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -652,63 +652,6 @@
       ]
     },
     {
-      "id": "conflict-israel",
-      "type": "conflict",
-      "location": {
-        "name": "Israel",
-        "lat": 31.0461,
-        "lon": 34.8516
-      },
-      "label": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 33.66674323612038,
-          "lon": 35.19046252887055
-        },
-        {
-          "lat": 31.184756386439375,
-          "lon": 32.58215950010441
-        },
-        {
-          "lat": 32.43053201323609,
-          "lon": 34.225987581919874
-        },
-        {
-          "lat": 29.83770240939623,
-          "lon": 36.90332819808398
-        },
-        {
-          "lat": 29.223870797437467,
-          "lon": 35.960042034597606
-        },
-        {
-          "lat": 32.15285766321522,
-          "lon": 36.87970884989521
-        },
-        {
-          "lat": 32.065266119866806,
-          "lon": 34.76072980048664
-        },
-        {
-          "lat": 33.95746345265232,
-          "lon": 35.91208745942779
-        },
-        {
-          "lat": 29.576879213535314,
-          "lon": 36.828758643998476
-        },
-        {
-          "lat": 32.885738951895675,
-          "lon": 37.37357189804212
-        }
-      ]
-    },
-    {
       "id": "conflict-china",
       "type": "conflict",
       "location": {
@@ -777,7 +720,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-11",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -859,26 +802,6 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        },
-        {
-          "lat": 60.550484926703035,
-          "lon": 103.69942325757476
-        },
-        {
-          "lat": 61.63667356367611,
-          "lon": 104.9261489167279
-        },
-        {
-          "lat": 58.643891106644624,
-          "lon": 103.74914459683819
-        },
-        {
-          "lat": 64.20791109157445,
-          "lon": 106.40524031828419
-        },
-        {
-          "lat": 62.15599283174053,
-          "lon": 106.21990910076208
         }
       ]
     },
@@ -894,7 +817,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-12",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -976,26 +899,6 @@
         {
           "lat": 51.17650378913572,
           "lon": 11.876194805039255
-        },
-        {
-          "lat": 54.115883693773625,
-          "lon": 7.475122098849997
-        },
-        {
-          "lat": 51.19202600651736,
-          "lon": 13.315057435540378
-        },
-        {
-          "lat": 51.06018689643631,
-          "lon": 9.876924173107701
-        },
-        {
-          "lat": 53.43679764965044,
-          "lon": 10.75168839130648
-        },
-        {
-          "lat": 50.28100893810915,
-          "lon": 11.92784432149966
         }
       ]
     },
@@ -1010,8 +913,8 @@
       "label": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
       "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "intensity": 1,
+      "last_seen": "2026-12-13",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1073,9 +976,29 @@
         {
           "lat": 50.14193738044529,
           "lon": 3.943781079925662
+        },
+        {
+          "lat": 52.360462531286984,
+          "lon": 1.6892641290579373
+        },
+        {
+          "lat": 51.30725360574614,
+          "lon": 6.23352756797197
+        },
+        {
+          "lat": 48.72374695112795,
+          "lon": 6.8961618248877725
+        },
+        {
+          "lat": 51.73410897904183,
+          "lon": 6.396924096466374
+        },
+        {
+          "lat": 53.499687428691004,
+          "lon": 3.353124420222273
         }
       ]
     }
   ],
-  "updated_at": "2026-12-12"
+  "updated_at": "2026-12-13"
 }
