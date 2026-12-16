@@ -10,7 +10,7 @@
       },
       "label": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 7,
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -391,26 +391,6 @@
         {
           "lat": 35.60809005368899,
           "lon": -93.91632261325648
-        },
-        {
-          "lat": 39.33990691819901,
-          "lon": -96.35009825205329
-        },
-        {
-          "lat": 34.42646525856934,
-          "lon": -98.35575278591395
-        },
-        {
-          "lat": 37.90376965513285,
-          "lon": -97.62919960362714
-        },
-        {
-          "lat": 34.994509763318,
-          "lon": -95.77146224872604
-        },
-        {
-          "lat": 39.08391466575976,
-          "lon": -94.66305653640734
         }
       ]
     },
@@ -426,7 +406,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 7,
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -588,26 +568,6 @@
         {
           "lat": 48.159000078364855,
           "lon": 30.26382984627663
-        },
-        {
-          "lat": 48.735792542159395,
-          "lon": 31.424989008025264
-        },
-        {
-          "lat": 51.001623694664126,
-          "lon": 32.27506644546009
-        },
-        {
-          "lat": 50.33175458126032,
-          "lon": 32.41785046728813
-        },
-        {
-          "lat": 49.60084634229549,
-          "lon": 27.57851135283278
-        },
-        {
-          "lat": 50.943135958961825,
-          "lon": 33.05490798788562
         }
       ]
     },
@@ -622,8 +582,8 @@
       "label": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
       "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-14",
-      "intensity": 1,
+      "last_seen": "2026-12-16",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -685,6 +645,26 @@
         {
           "lat": 36.7950444139765,
           "lon": 101.69089197184283
+        },
+        {
+          "lat": 35.04167569548431,
+          "lon": 106.43738765476282
+        },
+        {
+          "lat": 33.710281234190745,
+          "lon": 105.85859824025576
+        },
+        {
+          "lat": 37.227926258307285,
+          "lon": 104.1933391533411
+        },
+        {
+          "lat": 38.4783897731872,
+          "lon": 105.90007429717646
+        },
+        {
+          "lat": 35.26780185647525,
+          "lon": 103.65242774926486
         }
       ]
     },
@@ -696,11 +676,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+      "label": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+      "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
-      "intensity": 1,
+      "last_seen": "2026-12-16",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -762,6 +742,26 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
+        },
+        {
+          "lat": 63.89170750753761,
+          "lon": 104.64065720566703
+        },
+        {
+          "lat": 58.75218127512657,
+          "lon": 106.68996853296085
+        },
+        {
+          "lat": 61.014012417195836,
+          "lon": 107.59616221004215
+        },
+        {
+          "lat": 59.25291085239335,
+          "lon": 106.21855336145138
+        },
+        {
+          "lat": 61.854176447827875,
+          "lon": 107.23642564585488
         }
       ]
     },
@@ -777,7 +777,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-12",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -819,26 +819,6 @@
         {
           "lat": 48.62424834245019,
           "lon": 13.367736918865758
-        },
-        {
-          "lat": 53.40213005621536,
-          "lon": 10.122458417158331
-        },
-        {
-          "lat": 49.283319853261304,
-          "lon": 12.751432592385433
-        },
-        {
-          "lat": 49.614547022244906,
-          "lon": 7.967204139255848
-        },
-        {
-          "lat": 51.464778068532766,
-          "lon": 13.21022522260964
-        },
-        {
-          "lat": 51.4887623228762,
-          "lon": 7.895969145136994
         }
       ]
     },
@@ -854,7 +834,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-14",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -936,26 +916,6 @@
         {
           "lat": 53.499687428691004,
           "lon": 3.353124420222273
-        },
-        {
-          "lat": 51.009165250686856,
-          "lon": 4.910153249704897
-        },
-        {
-          "lat": 52.44443733091349,
-          "lon": 4.543573368681612
-        },
-        {
-          "lat": 48.14860573483145,
-          "lon": 4.332103444554983
-        },
-        {
-          "lat": 49.84141229577175,
-          "lon": 7.388201892913482
-        },
-        {
-          "lat": 52.08537355275729,
-          "lon": 2.6968421693000337
         }
       ]
     },
@@ -971,7 +931,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1013,26 +973,6 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
-        },
-        {
-          "lat": 29.70543966516979,
-          "lon": 31.731139805489484
-        },
-        {
-          "lat": 31.872210198867183,
-          "lon": 33.97021486554765
-        },
-        {
-          "lat": 30.259098132084844,
-          "lon": 35.608834927263395
-        },
-        {
-          "lat": 33.32409579512293,
-          "lon": 33.95328104347067
-        },
-        {
-          "lat": 33.86002521248535,
-          "lon": 37.36008205893684
         }
       ]
     },
@@ -1047,8 +987,8 @@
       "label": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "intensity": 1,
+      "last_seen": "2026-12-16",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1110,9 +1050,29 @@
         {
           "lat": 57.765762608965225,
           "lon": -1.1558049427754722
+        },
+        {
+          "lat": 55.29246575048472,
+          "lon": -4.814367570782632
+        },
+        {
+          "lat": 54.82762958506754,
+          "lon": -2.385432835902421
+        },
+        {
+          "lat": 56.9031765109726,
+          "lon": -4.5570245578831585
+        },
+        {
+          "lat": 56.51149631402246,
+          "lon": -4.9801592867821824
+        },
+        {
+          "lat": 53.675473386402004,
+          "lon": -2.996832019560233
         }
       ]
     }
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-16"
 }
