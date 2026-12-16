@@ -8,7 +8,7 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+      "label": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
       "first_seen": "2026-07-11",
       "last_seen": "2026-12-16",
       "intensity": 8,
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
     },
     {
       "id": "conflict-usa",
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 6,
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -371,26 +371,6 @@
         {
           "lat": 34.88158078978085,
           "lon": -93.37189557915028
-        },
-        {
-          "lat": 35.45554713706127,
-          "lon": -97.73926851673629
-        },
-        {
-          "lat": 34.2282419028313,
-          "lon": -93.11416115372434
-        },
-        {
-          "lat": 37.212055023578245,
-          "lon": -95.10445200132904
-        },
-        {
-          "lat": 39.680696771407895,
-          "lon": -93.01773723299225
-        },
-        {
-          "lat": 35.60809005368899,
-          "lon": -93.91632261325648
         }
       ]
     },
@@ -406,7 +386,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 6,
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -548,26 +528,6 @@
         {
           "lat": 49.23793422982968,
           "lon": 28.97863135863599
-        },
-        {
-          "lat": 53.43557468008135,
-          "lon": 33.214243411649306
-        },
-        {
-          "lat": 49.21286349084516,
-          "lon": 29.8246017682896
-        },
-        {
-          "lat": 51.043292299267556,
-          "lon": 28.402064929624334
-        },
-        {
-          "lat": 53.29054301459576,
-          "lon": 33.39491082369301
-        },
-        {
-          "lat": 48.159000078364855,
-          "lon": 30.26382984627663
         }
       ]
     },
@@ -583,7 +543,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-16",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -645,26 +605,6 @@
         {
           "lat": 36.7950444139765,
           "lon": 101.69089197184283
-        },
-        {
-          "lat": 35.04167569548431,
-          "lon": 106.43738765476282
-        },
-        {
-          "lat": 33.710281234190745,
-          "lon": 105.85859824025576
-        },
-        {
-          "lat": 37.227926258307285,
-          "lon": 104.1933391533411
-        },
-        {
-          "lat": 38.4783897731872,
-          "lon": 105.90007429717646
-        },
-        {
-          "lat": 35.26780185647525,
-          "lon": 103.65242774926486
         }
       ]
     },
@@ -676,11 +616,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-      "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+      "label": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
-      "intensity": 2,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -762,6 +702,26 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
+        },
+        {
+          "lat": 60.550484926703035,
+          "lon": 103.69942325757476
+        },
+        {
+          "lat": 61.63667356367611,
+          "lon": 104.9261489167279
+        },
+        {
+          "lat": 58.643891106644624,
+          "lon": 103.74914459683819
+        },
+        {
+          "lat": 64.20791109157445,
+          "lon": 106.40524031828419
+        },
+        {
+          "lat": 62.15599283174053,
+          "lon": 106.21990910076208
         }
       ]
     },
@@ -834,7 +794,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-14",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -896,26 +856,6 @@
         {
           "lat": 50.14193738044529,
           "lon": 3.943781079925662
-        },
-        {
-          "lat": 52.360462531286984,
-          "lon": 1.6892641290579373
-        },
-        {
-          "lat": 51.30725360574614,
-          "lon": 6.23352756797197
-        },
-        {
-          "lat": 48.72374695112795,
-          "lon": 6.8961618248877725
-        },
-        {
-          "lat": 51.73410897904183,
-          "lon": 6.396924096466374
-        },
-        {
-          "lat": 53.499687428691004,
-          "lon": 3.353124420222273
         }
       ]
     },
@@ -988,7 +928,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-16",
-      "intensity": 2,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1070,6 +1010,26 @@
         {
           "lat": 53.675473386402004,
           "lon": -2.996832019560233
+        },
+        {
+          "lat": 56.525019024211105,
+          "lon": -5.514829838679831
+        },
+        {
+          "lat": 53.82009225992011,
+          "lon": -4.09209272282014
+        },
+        {
+          "lat": 57.94266746849338,
+          "lon": -2.2604785288871447
+        },
+        {
+          "lat": 56.50773678877094,
+          "lon": -1.49755222027133
+        },
+        {
+          "lat": 54.74940330977294,
+          "lon": -0.9913710224468657
         }
       ]
     }
