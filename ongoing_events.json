@@ -10,7 +10,7 @@
       },
       "label": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -351,26 +351,6 @@
         {
           "lat": 39.36966268424379,
           "lon": -98.28475842366234
-        },
-        {
-          "lat": 38.3697643560308,
-          "lon": -97.89607526559885
-        },
-        {
-          "lat": 36.35301957939799,
-          "lon": -96.42129793461105
-        },
-        {
-          "lat": 34.82961812122693,
-          "lon": -98.41133620753345
-        },
-        {
-          "lat": 35.57143333823896,
-          "lon": -97.90946640924435
-        },
-        {
-          "lat": 34.88158078978085,
-          "lon": -93.37189557915028
         }
       ]
     },
@@ -386,7 +366,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -508,26 +488,6 @@
         {
           "lat": 50.91290099671865,
           "lon": 30.325940042158805
-        },
-        {
-          "lat": 49.18340525302638,
-          "lon": 28.079588566739712
-        },
-        {
-          "lat": 52.8190998028262,
-          "lon": 29.558760026647185
-        },
-        {
-          "lat": 48.27402314887231,
-          "lon": 29.32772795449261
-        },
-        {
-          "lat": 50.96710365345855,
-          "lon": 32.00000546109001
-        },
-        {
-          "lat": 49.23793422982968,
-          "lon": 28.97863135863599
         }
       ]
     },
@@ -543,7 +503,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-16",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -585,26 +545,6 @@
         {
           "lat": 35.10116756781998,
           "lon": 106.31974982581166
-        },
-        {
-          "lat": 33.64793256478138,
-          "lon": 106.47919494633615
-        },
-        {
-          "lat": 32.8915709753039,
-          "lon": 106.62997561951005
-        },
-        {
-          "lat": 33.66898796841746,
-          "lon": 106.07167545019526
-        },
-        {
-          "lat": 36.734099382263516,
-          "lon": 107.04460189386448
-        },
-        {
-          "lat": 36.7950444139765,
-          "lon": 101.69089197184283
         }
       ]
     },
@@ -620,7 +560,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -702,26 +642,6 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        },
-        {
-          "lat": 60.550484926703035,
-          "lon": 103.69942325757476
-        },
-        {
-          "lat": 61.63667356367611,
-          "lon": 104.9261489167279
-        },
-        {
-          "lat": 58.643891106644624,
-          "lon": 103.74914459683819
-        },
-        {
-          "lat": 64.20791109157445,
-          "lon": 106.40524031828419
-        },
-        {
-          "lat": 62.15599283174053,
-          "lon": 106.21990910076208
         }
       ]
     },
@@ -794,7 +714,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-14",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -836,26 +756,6 @@
         {
           "lat": 49.51482161704109,
           "lon": 3.0558190578539666
-        },
-        {
-          "lat": 47.56711824716014,
-          "lon": 1.7498105691443921
-        },
-        {
-          "lat": 50.7451487606614,
-          "lon": 3.452717634936147
-        },
-        {
-          "lat": 52.402887457365495,
-          "lon": 5.706798205763869
-        },
-        {
-          "lat": 51.39148098843684,
-          "lon": 2.757799583877972
-        },
-        {
-          "lat": 50.14193738044529,
-          "lon": 3.943781079925662
         }
       ]
     },
@@ -927,8 +827,8 @@
       "label": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
-      "intensity": 3,
+      "last_seen": "2026-12-17",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1030,9 +930,29 @@
         {
           "lat": 54.74940330977294,
           "lon": -0.9913710224468657
+        },
+        {
+          "lat": 53.61637942955268,
+          "lon": -4.530297723866603
+        },
+        {
+          "lat": 55.998709218166354,
+          "lon": -1.14604095317564
+        },
+        {
+          "lat": 55.33451717057592,
+          "lon": -6.244544315818824
+        },
+        {
+          "lat": 54.64773700732906,
+          "lon": -4.781417676573949
+        },
+        {
+          "lat": 53.60980206771039,
+          "lon": -1.9653539183981144
         }
       ]
     }
   ],
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-17"
 }
