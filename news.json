@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:50:59.398698+00:00",
+  "generated_at": "2026-12-18T10:24:58.093347+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,26 +45,10 @@
   },
   "articles": [
     {
-      "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
-      "summary": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
+      "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+      "summary": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:34:13 +0100"
-    },
-    {
-      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
-      "summary": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -74,13 +58,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:08:27 +0100"
+      "published": "Fri, 18 Dec 2026 11:23:08 +0100"
     },
     {
-      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
-      "summary": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
+      "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+      "summary": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor - ein Ansatz, der für deutliche Kritik sorgt.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 10:49:53 +0100"
+    },
+    {
+      "title": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
+      "summary": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -90,13 +90,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 11:07:42 +0100"
+      "published": "Fri, 18 Dec 2026 09:14:40 +0100"
     },
     {
-      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
-      "summary": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey.",
+      "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
+      "summary": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
+      "category": "politik",
+      "event_type": "transport",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 07:32:50 +0100"
+    },
+    {
+      "title": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge",
+      "summary": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -106,13 +122,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 08:27:17 +0100"
+      "published": "Fri, 18 Dec 2026 07:19:15 +0100"
     },
     {
-      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-      "summary": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+      "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+      "summary": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -122,13 +138,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:37:40 +0100"
+      "published": "Fri, 18 Dec 2026 09:16:14 +0100"
     },
     {
-      "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
-      "summary": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten.",
+      "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
+      "summary": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Künftig werden auch nachträgliche Korrekturen berücksichtigt. Damit soll Altersarmut bekämpft werden, insbesondere bei Frauen.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -138,13 +154,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 07:41:35 +0100"
+      "published": "Fri, 18 Dec 2026 04:51:55 +0100"
     },
     {
-      "title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
-      "summary": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und S. Govedarica.",
+      "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+      "summary": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -154,29 +170,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 05:05:54 +0100"
+      "published": "Fri, 18 Dec 2026 03:03:27 +0100"
     },
     {
-      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-      "summary": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 22:37:14 +0100"
-    },
-    {
-      "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
-      "summary": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+      "title": "Börsenskandale: Was können die Anleger daraus lernen?",
+      "summary": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -186,29 +186,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 11:21:37 +0100"
+      "published": "Fri, 18 Dec 2026 06:08:12 +0100"
     },
     {
-      "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
-      "summary": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
+      "title": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
+      "summary": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
-        "name": "Köln",
-        "lat": 50.9375,
-        "lon": 6.9603
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 06:58:00 +0100"
+      "published": "Fri, 18 Dec 2026 09:13:42 +0100"
     },
     {
-      "title": "Datenschutz-Verstöße: Google muss 400 Millionen Euro Strafe zahlen",
-      "summary": "Der US-Techkonzern Google ist zu einer Millionenstrafe wegen Verstoßes gegen EU-Recht verurteilt worden. Grund sind Datenschutzverstöße bei der Verarbeitung von Standortdaten der Google-Nutzer.",
+      "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
+      "summary": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-eu-strafe-datenschutz-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -218,23 +218,39 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Sep 2026 15:49:08 +0200"
+      "published": "Thu, 17 Dec 2026 18:52:20 +0100"
     },
     {
-      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-      "summary": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
+      "title": "So schlagen Tages- und Festgeld die Inflation",
+      "summary": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.0152
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 06:00:28 +0100"
+      "published": "Thu, 17 Dec 2026 14:36:49 +0100"
+    },
+    {
+      "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+      "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 15:40:59 +0100"
     },
     {
       "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
@@ -269,12 +285,12 @@
       "published": "Wed, 16 Dec 2026 14:04:58 +0100"
     },
     {
-      "title": "Missbrauch von Kassenleistungen: Teure Geschenke",
-      "summary": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen Euro.",
+      "title": "Marktbericht: DAX startet gemächlich in den Tag",
+      "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
       "category": "wirtschaft",
-      "event_type": "standard",
+      "event_type": "trade",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -282,29 +298,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 06:00:47 +0100"
+      "published": "Fri, 18 Dec 2026 11:10:01 +0100"
     },
     {
-      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-      "summary": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:37:40 +0100"
-    },
-    {
-      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-      "summary": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
+      "summary": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -314,23 +314,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 05:41:32 +0100"
-    },
-    {
-      "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-      "summary": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 01:12:23 +0100"
+      "published": "Fri, 18 Dec 2026 10:14:17 +0100"
     },
     {
       "title": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
@@ -360,6 +344,22 @@
       ],
       "chokepoint_lane": null,
       "published": "Mon, 14 Dec 2026 13:51:37 +0100"
+    },
+    {
+      "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+      "summary": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 01:12:23 +0100"
     },
     {
       "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
@@ -407,10 +407,10 @@
       "published": "Wed, 16 Dec 2026 07:42:07 +0100"
     },
     {
-      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-      "summary": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+      "summary": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -418,22 +418,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "connections": [
-        {
-          "from": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          },
-          "to": {
-            "name": "Moskau",
-            "lat": 55.7558,
-            "lon": 37.6173
-          }
-        }
-      ],
+      "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 07:02:52 +0100"
+      "published": "Thu, 17 Dec 2026 05:41:32 +0100"
     },
     {
       "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
@@ -494,42 +481,10 @@
       "published": "Wed, 16 Dec 2026 02:32:05 +0100"
     },
     {
-      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-      "summary": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
+      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+      "summary": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:55:24 +0100"
-    },
-    {
-      "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-      "summary": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-      "category": "welt",
-      "event_type": "tension",
-      "location": {
-        "name": "Brüssel",
-        "lat": 50.8503,
-        "lon": 4.3517
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 06:35:21 +0100"
-    },
-    {
-      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-      "summary": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
       "category": "welt",
       "event_type": "standard",
       "location": {
@@ -539,7 +494,87 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 01:40:22 +0100"
+      "published": "Fri, 18 Dec 2026 10:39:20 +0100"
+    },
+    {
+      "title": "Peru: Tote und Verletzte durch Erdrutsch",
+      "summary": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+      "category": "welt",
+      "event_type": "disaster",
+      "location": {
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.0152
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 08:53:06 +0100"
+    },
+    {
+      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+      "summary": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 05:00:39 +0100"
+    },
+    {
+      "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+      "summary": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+      "category": "welt",
+      "event_type": "tension",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 22:27:17 +0100"
+    },
+    {
+      "title": "Premier Burnham will britisches Parlament reformieren",
+      "summary": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 15:42:50 +0100"
+    },
+    {
+      "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
+      "summary": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 15:17:13 +0100"
     },
     {
       "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
@@ -574,87 +609,7 @@
       "published": "Wed, 16 Dec 2026 09:14:11 +0100"
     },
     {
-      "title": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
-      "summary": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Rom",
-        "lat": 41.9028,
-        "lon": 12.4964
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 17:32:44 +0100"
-    },
-    {
-      "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-      "summary": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 18:53:49 +0100"
-    },
-    {
-      "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-      "summary": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 15:01:08 +0100"
-    },
-    {
-      "title": "So läuft der Wintersport ab heute in der Sportschau",
-      "summary": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 11:48:36 +0100"
-    },
-    {
-      "title": "Skispringen: Platzt bei Selina Freitag der Knoten in Engelberg?",
-      "summary": "Ausgerechnet vor der Premiere der Frauen-Vierschanzentournee hinkt Selina Freitag den eigenen Erwartungen hinterher. Beim Weltcup in Engelberg will sie neuen Schwung holen.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,freitag-krise-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 18:47:51 +0100"
-    },
-    {
-      "title": "DSV-Adler mit unverändertem Aufgebot in Engelberg",
+      "title": "Zwei Russen in Engelberg nicht zugelassen, Gröden verschoben",
       "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "source": "Aktuelle Sportmeldungen ",
       "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
@@ -667,7 +622,71 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 13:24:24 +0100"
+      "published": "Fri, 18 Dec 2026 11:08:44 +0100"
+    },
+    {
+      "title": "So läuft der Wintersport ab Freitag in der Sportschau",
+      "summary": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 11:18:32 +0100"
+    },
+    {
+      "title": "Paris sorgt in Gröden für Überraschung - Drei Deutsche punkten",
+      "summary": "Dominik Paris gelingt bei der Abfahrt in Gröden ein echter Husarenritt. Der Routinier fängt Top-Favorit Marco Odermatt ab. Die DSV-Starter überzeugen.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/ski-alpin/paris-siegt-groeden-husarenritt-odermatt-geschlagen-dsv-starter-ueberzeugen,ski-alpin-groeden-abfahrt-donnerstag-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 13:48:57 +0100"
+    },
+    {
+      "title": "Regionalligareform: DFB-Bundestag beschließt Kompassmodell",
+      "summary": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutschen Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/kompassmodell-einziger-antrag-beim-dfb-bundestag,regionalliga-reform-kompassmodell-zugestimmt-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 18 Dec 2026 11:08:30 +0100"
+    },
+    {
+      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
+      "summary": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 17 Dec 2026 16:26:16 +0100"
     },
     {
       "title": "Handballerin Emily Vogel: Duell mit der zweiten Heimat Ungarn",
@@ -683,7 +702,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:25:21 +0100"
+      "published": "Thu, 17 Dec 2026 17:06:12 +0100"
     },
     {
       "title": "Deutschland holt Gruppensieg und geht Norwegen aus dem Weg",
@@ -716,38 +735,6 @@
       "connections": [],
       "chokepoint_lane": null,
       "published": "Tue, 15 Dec 2026 22:21:34 +0100"
-    },
-    {
-      "title": "FC Bayern feiert Gala gegen Barcelona",
-      "summary": "Die Fußballerinnen des FC Bayern feiern einen 4:2-Erfolg gegen den FC Barcelona und ziehen direkt ins Viertelfinale der Champions League ein. Klara Bühl glänzt mit einem Doppelpack.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 00:17:20 +0100"
-    },
-    {
-      "title": "Las Vegas und Seattle bald dabei? NBA vor Vergrößerung",
-      "summary": "Seit 2004 spielt die NBA in unveränderter Größe - doch nun kommen nach langer Zeit wohl wieder zwei Teams dazu.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/basketball/nba/las-vegas-und-seattle-bald-dabei-nba-vor-vergroesserung,nba-erweiterung-seattle-las-vegas-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Thu, 17 Dec 2026 10:10:22 +0100"
     }
   ],
   "crises": [
@@ -761,7 +748,7 @@
       },
       "label": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -980,7 +967,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1082,26 +1069,6 @@
         {
           "lat": 35.67827396692878,
           "lon": -95.01808241792573
-        },
-        {
-          "lat": 37.912293099314276,
-          "lon": -92.94674763864657
-        },
-        {
-          "lat": 34.091124287829764,
-          "lon": -93.97216174578706
-        },
-        {
-          "lat": 38.516843244090175,
-          "lon": -93.15389588562758
-        },
-        {
-          "lat": 37.95085245789026,
-          "lon": -95.99543142612114
-        },
-        {
-          "lat": 39.36966268424379,
-          "lon": -98.28475842366234
         }
       ]
     },
@@ -1117,7 +1084,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1219,26 +1186,6 @@
         {
           "lat": 50.74693274107446,
           "lon": 28.645578690769284
-        },
-        {
-          "lat": 50.391376215236,
-          "lon": 30.93697309311013
-        },
-        {
-          "lat": 53.067299172176696,
-          "lon": 29.814882944575018
-        },
-        {
-          "lat": 53.37514642762361,
-          "lon": 28.1725140012278
-        },
-        {
-          "lat": 53.413141797271706,
-          "lon": 28.009643628544325
-        },
-        {
-          "lat": 50.91290099671865,
-          "lon": 30.325940042158805
         }
       ]
     },
@@ -1311,7 +1258,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1373,26 +1320,6 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
-        },
-        {
-          "lat": 63.89170750753761,
-          "lon": 104.64065720566703
-        },
-        {
-          "lat": 58.75218127512657,
-          "lon": 106.68996853296085
-        },
-        {
-          "lat": 61.014012417195836,
-          "lon": 107.59616221004215
-        },
-        {
-          "lat": 59.25291085239335,
-          "lon": 106.21855336145138
-        },
-        {
-          "lat": 61.854176447827875,
-          "lon": 107.23642564585488
         }
       ]
     },
@@ -1578,8 +1505,8 @@
       "label": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
-      "intensity": 4,
+      "last_seen": "2026-12-18",
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1701,8 +1628,44 @@
         {
           "lat": 53.60980206771039,
           "lon": -1.9653539183981144
+        },
+        {
+          "lat": 55.01843256905161,
+          "lon": -5.264063134296812
+        },
+        {
+          "lat": 52.425151552228414,
+          "lon": -5.228671801241271
+        },
+        {
+          "lat": 54.13665715287816,
+          "lon": -3.377831393386664
+        },
+        {
+          "lat": 56.72303845662683,
+          "lon": -0.5322347998507873
+        },
+        {
+          "lat": 58.18380229883439,
+          "lon": -5.245593653960524
         }
       ]
+    },
+    {
+      "id": "disaster-peru",
+      "type": "disaster",
+      "location": {
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.0152
+      },
+      "label": "Peru: Tote und Verletzte durch Erdrutsch",
+      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ]
 }
