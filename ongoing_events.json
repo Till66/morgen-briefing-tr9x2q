@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+      "label": "Ukraine und Russland setzen Gefangenenaustausch fort",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
     },
     {
       "id": "conflict-usa",
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -291,26 +291,6 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
-        },
-        {
-          "lat": 34.116119926358834,
-          "lon": -93.2073491890479
-        },
-        {
-          "lat": 39.004944855583354,
-          "lon": -94.7579894185447
-        },
-        {
-          "lat": 39.89036589951706,
-          "lon": -94.34687975210892
-        },
-        {
-          "lat": 38.00759246619805,
-          "lon": -98.6588583219015
-        },
-        {
-          "lat": 34.517970304127545,
-          "lon": -93.35953343984788
         }
       ]
     },
@@ -326,7 +306,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -388,26 +368,6 @@
         {
           "lat": 48.069011109543155,
           "lon": 29.35509277567223
-        },
-        {
-          "lat": 51.45047349201747,
-          "lon": 28.871659015322724
-        },
-        {
-          "lat": 51.86005130557798,
-          "lon": 30.754070191168474
-        },
-        {
-          "lat": 49.68477979259665,
-          "lon": 31.144236065993837
-        },
-        {
-          "lat": 50.77939239313334,
-          "lon": 31.598203924671093
-        },
-        {
-          "lat": 50.357442341474105,
-          "lon": 32.2222066715884
         }
       ]
     },
@@ -476,11 +436,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-      "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+      "label": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19",
-      "intensity": 4,
+      "last_seen": "2026-12-20",
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -602,6 +562,26 @@
         {
           "lat": 61.581154175605896,
           "lon": 102.3256459054471
+        },
+        {
+          "lat": 62.169296246196446,
+          "lon": 106.18316318230451
+        },
+        {
+          "lat": 62.649695335708024,
+          "lon": 102.68721981913158
+        },
+        {
+          "lat": 64.3988228391341,
+          "lon": 107.51674095195781
+        },
+        {
+          "lat": 63.66411229508093,
+          "lon": 103.33920471439724
+        },
+        {
+          "lat": 60.9922118036943,
+          "lon": 102.43018537621856
         }
       ]
     },
@@ -731,7 +711,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 6,
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -873,26 +853,6 @@
         {
           "lat": 58.18380229883439,
           "lon": -5.245593653960524
-        },
-        {
-          "lat": 53.02787641046275,
-          "lon": -5.0110745452416765
-        },
-        {
-          "lat": 54.03722325439489,
-          "lon": -1.4514769963155214
-        },
-        {
-          "lat": 57.97986473986399,
-          "lon": -4.723324520360521
-        },
-        {
-          "lat": 57.985487992462005,
-          "lon": -6.198642499469836
-        },
-        {
-          "lat": 55.90609175994657,
-          "lon": -1.5662448336803922
         }
       ]
     },
@@ -911,7 +871,116 @@
       "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": []
+    },
+    {
+      "id": "conflict-australien",
+      "type": "conflict",
+      "location": {
+        "name": "Australien",
+        "lat": -25.2744,
+        "lon": 133.7751
+      },
+      "label": "Neue Welle von Cyberangriffen in Australien",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": -26.06847831183497,
+          "lon": 131.26621256992703
+        },
+        {
+          "lat": -25.20044122053041,
+          "lon": 136.45923723811603
+        },
+        {
+          "lat": -26.530159141933115,
+          "lon": 134.8650251727597
+        },
+        {
+          "lat": -23.8160379928453,
+          "lon": 133.0675274034548
+        },
+        {
+          "lat": -27.978390812344475,
+          "lon": 134.30052198298625
+        },
+        {
+          "lat": -23.85133420946061,
+          "lon": 136.36788099927884
+        },
+        {
+          "lat": -26.576271541026482,
+          "lon": 135.69271482621488
+        },
+        {
+          "lat": -26.31117514475695,
+          "lon": 131.3089687097034
+        },
+        {
+          "lat": -23.76698851341265,
+          "lon": 134.63236303138243
+        },
+        {
+          "lat": -27.08672426986385,
+          "lon": 136.26738489992496
+        },
+        {
+          "lat": -23.128327879793087,
+          "lon": 135.9618584439895
+        },
+        {
+          "lat": -23.60903950812226,
+          "lon": 132.4289864075332
+        },
+        {
+          "lat": -26.746450155157234,
+          "lon": 135.57854626419328
+        },
+        {
+          "lat": -23.184218960565566,
+          "lon": 133.94904621744146
+        },
+        {
+          "lat": -27.902241740294322,
+          "lon": 133.99277862961108
+        }
+      ]
+    },
+    {
+      "id": "protest-israel",
+      "type": "protest",
+      "location": {
+        "name": "Israel",
+        "lat": 31.0461,
+        "lon": 34.8516
+      },
+      "label": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "protest-frankreich",
+      "type": "protest",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 2,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ],
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:55:15.055535+00:00",
+  "generated_at": "2026-12-20T09:58:48.550709+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,8 +45,88 @@
   },
   "articles": [
     {
+      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+      "summary": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 10:57:16 +0100"
+    },
+    {
+      "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+      "summary": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 05:40:12 +0100"
+    },
+    {
+      "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "summary": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 19 Dec 2026 21:06:45 +0100"
+    },
+    {
+      "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+      "summary": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 19 Dec 2026 17:08:54 +0100"
+    },
+    {
+      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+      "summary": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 05:53:55 +0100"
+    },
+    {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-      "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+      "summary": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
       "source": "Aktuelle Nachrichten aus Deutschland",
       "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "category": "politik",
@@ -93,11 +173,11 @@
       "published": "Fri, 18 Dec 2026 20:25:47 +0100"
     },
     {
-      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "summary": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "category": "politik",
+      "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "summary": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -106,71 +186,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 19:53:05 +0100"
-    },
-    {
-      "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-      "summary": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 18:54:31 +0100"
-    },
-    {
-      "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
-      "summary": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 17:33:43 +0100"
-    },
-    {
-      "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
-      "summary": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
-      "category": "politik",
-      "event_type": "tension",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 17:10:53 +0100"
-    },
-    {
-      "title": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
-      "summary": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt. Spekulationen über einen Koalitionsbruch nannte Schwesig \"absurd\".",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
-      "category": "politik",
-      "event_type": "political",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 16:58:41 +0100"
+      "published": "Sat, 19 Dec 2026 20:27:47 +0100"
     },
     {
       "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
@@ -285,20 +301,68 @@
       "published": "Fri, 18 Dec 2026 06:08:12 +0100"
     },
     {
-      "title": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
-      "summary": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "summary": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
       "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 09:13:42 +0100"
+      "published": "Sun, 20 Dec 2026 10:43:35 +0100"
+    },
+    {
+      "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+      "summary": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 10:35:21 +0100"
+    },
+    {
+      "title": "Neue Welle von Cyberangriffen in Australien",
+      "summary": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Australien",
+        "lat": -25.2744,
+        "lon": 133.7751
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 09:17:01 +0100"
+    },
+    {
+      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "summary": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 20 Dec 2026 08:46:03 +0100"
     },
     {
       "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
@@ -314,36 +378,23 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 09:27:03 +0100"
+      "published": "Sat, 19 Dec 2026 13:25:03 +0100"
     },
     {
-      "title": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-      "summary": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
+      "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+      "summary": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Großbritannien",
-        "lat": 55.3781,
-        "lon": -3.436
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
-      "connections": [
-        {
-          "from": {
-            "name": "Großbritannien",
-            "lat": 55.3781,
-            "lon": -3.436
-          },
-          "to": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          }
-        }
-      ],
+      "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 14 Dec 2026 13:51:37 +0100"
+      "published": "Sat, 19 Dec 2026 13:09:38 +0100"
     },
     {
       "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
@@ -391,152 +442,68 @@
       "published": "Wed, 16 Dec 2026 14:57:27 +0100"
     },
     {
-      "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-      "summary": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "category": "welt",
+      "event_type": "protest",
       "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
+        "name": "Israel",
+        "lat": 31.0461,
+        "lon": 34.8516
       },
-      "connections": [
-        {
-          "from": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          },
-          "to": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          }
-        }
-      ],
+      "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 02:32:05 +0100"
+      "published": "Sun, 20 Dec 2026 03:36:21 +0100"
     },
     {
-      "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-      "summary": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+      "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-      "category": "konflikte",
-      "event_type": "conflict",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": "Russland",
         "lat": 61.524,
         "lon": 105.3188
       },
-      "connections": [
-        {
-          "from": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          },
-          "to": {
-            "name": "Kiew",
-            "lat": 50.4501,
-            "lon": 30.5234
-          }
-        }
-      ],
+      "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 08:28:26 +0100"
+      "published": "Sun, 20 Dec 2026 02:08:18 +0100"
     },
     {
-      "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-      "summary": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          },
-          "to": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 17:06:33 +0100"
-    },
-    {
-      "title": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-      "summary": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          },
-          "to": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Tue, 15 Dec 2026 10:43:53 +0100"
-    },
-    {
-      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-      "summary": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
       "category": "welt",
-      "event_type": "standard",
+      "event_type": "protest",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 09:21:55 +0100"
+      "published": "Sat, 19 Dec 2026 21:11:20 +0100"
     },
     {
-      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+      "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+      "summary": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "category": "welt",
-      "event_type": "standard",
+      "event_type": "protest",
       "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 02:06:33 +0100"
+      "published": "Sat, 19 Dec 2026 16:53:12 +0100"
     },
     {
       "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
@@ -553,22 +520,6 @@
       "connections": [],
       "chokepoint_lane": null,
       "published": "Fri, 18 Dec 2026 18:14:48 +0100"
-    },
-    {
-      "title": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-      "summary": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-      "category": "welt",
-      "event_type": "protest",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 14:45:53 +0100"
     },
     {
       "title": "Premier Burnham will britisches Parlament reformieren",
@@ -619,11 +570,11 @@
       "published": "Wed, 16 Dec 2026 12:59:54 +0100"
     },
     {
-      "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-      "summary": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
-      "category": "welt",
+      "title": "Selina Freitag kann wieder nicht springen - Riesenslalom abgesagt",
+      "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "category": "sport",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -632,27 +583,11 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 16 Dec 2026 09:14:11 +0100"
+      "published": "Sun, 20 Dec 2026 10:51:47 +0100"
     },
     {
-      "title": "Wendl/Arlt geben in China Sieg aus der Hand",
-      "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "China",
-        "lat": 35.8617,
-        "lon": 104.1954
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 10:36:26 +0100"
-    },
-    {
-      "title": "So läuft der Wintersport heute und morgen in der Sportschau",
-      "summary": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "summary": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia. Außerdem gibts Bob in Cortina. Alle Highlights im Überblick.",
       "source": "Aktuelle Sportmeldungen ",
       "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "category": "sport",
@@ -664,13 +599,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 10:08:56 +0100"
+      "published": "Sun, 20 Dec 2026 10:04:17 +0100"
     },
     {
-      "title": "Hannawald erklärt Geigers Probleme: \"Hat ihn ausgezeichnet\"",
-      "summary": "Karl Geiger kämpft auch in der Qualifikation in Engelberg mit Problemen. Sportschau-Experte Sven Hannawald erklärt, warum.",
+      "title": "Skispringen: Roth sorgt für Lichtblick - Geiger und Wellinger enttäuschen",
+      "summary": "Die deutschen Skispringer bleiben vor der Vierschanzentournee weiter hinter den eigenen Erwartungen zurück. Für einen Lichtblick in Engelberg sorgte immerhin Luca Roth.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/hannawald-erklaert-geigers-probleme,karl-geiger-sven-hannawald-probleme-erklaerung-100.html",
+      "url": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -680,55 +615,23 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 18:55:54 +0100"
+      "published": "Sat, 19 Dec 2026 17:42:10 +0100"
     },
     {
-      "title": "Schritt aus der Krise: Alle DSV-Adler überstehen Quali in Engelberg",
-      "summary": "Der Skisprung-Weltcup am Samstag in Engelberg wird mit sechs deutschen Startern stattfinden. Alle DSV-Adler überstanden die Qualifikation.",
+      "title": "Finale der Handball-EM: Deutschlands Stresstest gegen Frankreich",
+      "summary": "Deutschlands Handballerinnen trennt noch ein Sieg gegen Frankreich von EM-Gold. Im vierten Duell in kurzer Zeit erwartet die DHB-Frauen \"Stress ohne Ende\".",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/schritt-aus-der-krise-dsv-adler-ueberstehen-qualifikation,engelberg-grossschanze-maenner-qualifikation-freitag-100.html",
+      "url": "https://www.sportschau.de/handball/nationalmannschaft/der-ultimative-stresstest-finale-gegen-frankreich,vorbericht-frankreich-deutschland-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 18:15:58 +0100"
-    },
-    {
-      "title": "Bayern München findet gegen Werder Bremen zurück in die Spur",
-      "summary": "Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "München",
-        "lat": 48.1351,
-        "lon": 11.582
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 22:22:47 +0100"
-    },
-    {
-      "title": "BVB ohne den \"besten Mittelfeldspieler der Liga\" in Leipzig",
-      "summary": "Schwere Auswärtsaufgabe für den BVB. Im Topspiel geht's bei RB Leipzig zur Sache. Ohne den \"besten Mittelfeldspieler der Liga\".",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 13:51:00 +0100"
+      "published": "Sat, 19 Dec 2026 13:34:29 +0100"
     },
     {
       "title": "Jahrelang nur Enttäuschungen, jetzt Weltspitze: Das Erfolgsrezept der DHB-Frauen",
@@ -747,20 +650,52 @@
       "published": "Sat, 19 Dec 2026 09:44:24 +0100"
     },
     {
-      "title": "Handball-EM: Deutschland kämpft sich gegen Ungarn ins Finale",
-      "summary": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn keine Chance.",
+      "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
+      "summary": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
+      "url": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
       "category": "sport",
-      "event_type": "celebration",
+      "event_type": "standard",
       "location": {
-        "name": "Deutschland",
+        "name": null,
         "lat": 51.1657,
         "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 19:45:51 +0100"
+      "published": "Sat, 19 Dec 2026 21:14:27 +0100"
+    },
+    {
+      "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
+      "summary": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 19 Dec 2026 18:29:30 +0100"
+    },
+    {
+      "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
+      "summary": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 19 Dec 2026 17:28:22 +0100"
     }
   ],
   "crises": [
@@ -772,9 +707,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+      "label": "Ukraine und Russland setzen Gefangenenaustausch fort",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -979,7 +914,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
     },
     {
       "id": "conflict-usa",
@@ -993,7 +928,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-13",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1055,26 +990,6 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
-        },
-        {
-          "lat": 34.116119926358834,
-          "lon": -93.2073491890479
-        },
-        {
-          "lat": 39.004944855583354,
-          "lon": -94.7579894185447
-        },
-        {
-          "lat": 39.89036589951706,
-          "lon": -94.34687975210892
-        },
-        {
-          "lat": 38.00759246619805,
-          "lon": -98.6588583219015
-        },
-        {
-          "lat": 34.517970304127545,
-          "lon": -93.35953343984788
         }
       ]
     },
@@ -1090,7 +1005,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-13",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1152,26 +1067,6 @@
         {
           "lat": 48.069011109543155,
           "lon": 29.35509277567223
-        },
-        {
-          "lat": 51.45047349201747,
-          "lon": 28.871659015322724
-        },
-        {
-          "lat": 51.86005130557798,
-          "lon": 30.754070191168474
-        },
-        {
-          "lat": 49.68477979259665,
-          "lon": 31.144236065993837
-        },
-        {
-          "lat": 50.77939239313334,
-          "lon": 31.598203924671093
-        },
-        {
-          "lat": 50.357442341474105,
-          "lon": 32.2222066715884
         }
       ]
     },
@@ -1240,11 +1135,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-      "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+      "label": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19",
-      "intensity": 4,
+      "last_seen": "2026-12-20",
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1366,6 +1261,26 @@
         {
           "lat": 61.581154175605896,
           "lon": 102.3256459054471
+        },
+        {
+          "lat": 62.169296246196446,
+          "lon": 106.18316318230451
+        },
+        {
+          "lat": 62.649695335708024,
+          "lon": 102.68721981913158
+        },
+        {
+          "lat": 64.3988228391341,
+          "lon": 107.51674095195781
+        },
+        {
+          "lat": 63.66411229508093,
+          "lon": 103.33920471439724
+        },
+        {
+          "lat": 60.9922118036943,
+          "lon": 102.43018537621856
         }
       ]
     },
@@ -1495,7 +1410,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 6,
+      "intensity": 5,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1637,26 +1552,6 @@
         {
           "lat": 58.18380229883439,
           "lon": -5.245593653960524
-        },
-        {
-          "lat": 53.02787641046275,
-          "lon": -5.0110745452416765
-        },
-        {
-          "lat": 54.03722325439489,
-          "lon": -1.4514769963155214
-        },
-        {
-          "lat": 57.97986473986399,
-          "lon": -4.723324520360521
-        },
-        {
-          "lat": 57.985487992462005,
-          "lon": -6.198642499469836
-        },
-        {
-          "lat": 55.90609175994657,
-          "lon": -1.5662448336803922
         }
       ]
     },
@@ -1673,6 +1568,115 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "intensity": 0,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-australien",
+      "type": "conflict",
+      "location": {
+        "name": "Australien",
+        "lat": -25.2744,
+        "lon": 133.7751
+      },
+      "label": "Neue Welle von Cyberangriffen in Australien",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": -26.06847831183497,
+          "lon": 131.26621256992703
+        },
+        {
+          "lat": -25.20044122053041,
+          "lon": 136.45923723811603
+        },
+        {
+          "lat": -26.530159141933115,
+          "lon": 134.8650251727597
+        },
+        {
+          "lat": -23.8160379928453,
+          "lon": 133.0675274034548
+        },
+        {
+          "lat": -27.978390812344475,
+          "lon": 134.30052198298625
+        },
+        {
+          "lat": -23.85133420946061,
+          "lon": 136.36788099927884
+        },
+        {
+          "lat": -26.576271541026482,
+          "lon": 135.69271482621488
+        },
+        {
+          "lat": -26.31117514475695,
+          "lon": 131.3089687097034
+        },
+        {
+          "lat": -23.76698851341265,
+          "lon": 134.63236303138243
+        },
+        {
+          "lat": -27.08672426986385,
+          "lon": 136.26738489992496
+        },
+        {
+          "lat": -23.128327879793087,
+          "lon": 135.9618584439895
+        },
+        {
+          "lat": -23.60903950812226,
+          "lon": 132.4289864075332
+        },
+        {
+          "lat": -26.746450155157234,
+          "lon": 135.57854626419328
+        },
+        {
+          "lat": -23.184218960565566,
+          "lon": 133.94904621744146
+        },
+        {
+          "lat": -27.902241740294322,
+          "lon": 133.99277862961108
+        }
+      ]
+    },
+    {
+      "id": "protest-israel",
+      "type": "protest",
+      "location": {
+        "name": "Israel",
+        "lat": 31.0461,
+        "lon": 34.8516
+      },
+      "label": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "protest-frankreich",
+      "type": "protest",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": []
     }
