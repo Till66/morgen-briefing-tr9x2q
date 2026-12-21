@@ -10,7 +10,7 @@
       },
       "label": "Ukraine und Russland setzen Gefangenenaustausch fort",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -218,160 +218,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
     },
     {
-      "id": "conflict-usa",
-      "type": "conflict",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "label": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
-      "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-12-13",
-      "intensity": 1,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 34.64032570008406,
-          "lon": -95.3466789293923
-        },
-        {
-          "lat": 38.93207474633611,
-          "lon": -92.9036841708024
-        },
-        {
-          "lat": 39.78729989328336,
-          "lon": -93.65078216331459
-        },
-        {
-          "lat": 35.25552380952624,
-          "lon": -97.49849583071284
-        },
-        {
-          "lat": 34.57719311318039,
-          "lon": -96.08695574586571
-        },
-        {
-          "lat": 39.513931597937585,
-          "lon": -97.6341478867083
-        },
-        {
-          "lat": 36.31327558828571,
-          "lon": -92.93220417889248
-        },
-        {
-          "lat": 35.286569142550135,
-          "lon": -93.01018556990095
-        },
-        {
-          "lat": 35.87396990784514,
-          "lon": -95.79719153568212
-        },
-        {
-          "lat": 39.92862994129249,
-          "lon": -95.11059597547076
-        },
-        {
-          "lat": 38.43736073385141,
-          "lon": -98.65380752814453
-        },
-        {
-          "lat": 39.92925566154026,
-          "lon": -96.39854146144448
-        },
-        {
-          "lat": 36.972966781580354,
-          "lon": -94.59677147241362
-        },
-        {
-          "lat": 35.98751382809051,
-          "lon": -93.14693743916052
-        },
-        {
-          "lat": 37.152688269308236,
-          "lon": -97.57292459676472
-        }
-      ]
-    },
-    {
-      "id": "conflict-kiew",
-      "type": "conflict",
-      "location": {
-        "name": "Kiew",
-        "lat": 50.4501,
-        "lon": 30.5234
-      },
-      "label": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-13",
-      "intensity": 1,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 52.62998156601318,
-          "lon": 28.326232658589543
-        },
-        {
-          "lat": 50.3313085159312,
-          "lon": 33.389491863221046
-        },
-        {
-          "lat": 51.20745816912664,
-          "lon": 30.683347839835644
-        },
-        {
-          "lat": 52.64227211408358,
-          "lon": 29.159287383864232
-        },
-        {
-          "lat": 49.989688305293484,
-          "lon": 29.873332284175866
-        },
-        {
-          "lat": 52.789783221965024,
-          "lon": 32.13611678810304
-        },
-        {
-          "lat": 47.613306473030896,
-          "lon": 31.572025212639716
-        },
-        {
-          "lat": 50.49795398325134,
-          "lon": 28.57057723397705
-        },
-        {
-          "lat": 48.97908699220479,
-          "lon": 28.400787643530357
-        },
-        {
-          "lat": 48.940084609533564,
-          "lon": 28.087134363895778
-        },
-        {
-          "lat": 47.94889658466643,
-          "lon": 29.295217752572665
-        },
-        {
-          "lat": 49.311037932939485,
-          "lon": 29.905565967110117
-        },
-        {
-          "lat": 53.269015380122816,
-          "lon": 31.036540829632322
-        },
-        {
-          "lat": 50.509987159396864,
-          "lon": 27.66817148841712
-        },
-        {
-          "lat": 48.069011109543155,
-          "lon": 29.35509277567223
-        }
-      ]
-    },
-    {
       "id": "conflict-china",
       "type": "conflict",
       "location": {
@@ -439,8 +285,8 @@
       "label": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
-      "intensity": 5,
+      "last_seen": "2026-12-21",
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -582,120 +428,26 @@
         {
           "lat": 60.9922118036943,
           "lon": 102.43018537621856
-        }
-      ]
-    },
-    {
-      "id": "conflict-belgien",
-      "type": "conflict",
-      "location": {
-        "name": "Belgien",
-        "lat": 50.5039,
-        "lon": 4.4699
-      },
-      "label": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
-      "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 47.9346909227048,
-          "lon": 2.1307604450386157
         },
         {
-          "lat": 52.02808620617227,
-          "lon": 5.491501944235527
+          "lat": 63.01591423191035,
+          "lon": 106.50348857002088
         },
         {
-          "lat": 47.80392853933257,
-          "lon": 1.6278847429315522
+          "lat": 63.406282377426116,
+          "lon": 106.11403138929978
         },
         {
-          "lat": 48.018736955935424,
-          "lon": 2.2796691570431387
+          "lat": 63.56320607199874,
+          "lon": 107.52500839744951
         },
         {
-          "lat": 49.87476243423886,
-          "lon": 3.8913964230594917
+          "lat": 61.86481182566956,
+          "lon": 106.43257439045202
         },
         {
-          "lat": 48.28466198435872,
-          "lon": 2.976735461945002
-        },
-        {
-          "lat": 49.38012838930139,
-          "lon": 6.543709661221181
-        },
-        {
-          "lat": 50.11976866029908,
-          "lon": 5.810459222349095
-        },
-        {
-          "lat": 53.051733375993145,
-          "lon": 1.5905972752978785
-        },
-        {
-          "lat": 49.51482161704109,
-          "lon": 3.0558190578539666
-        }
-      ]
-    },
-    {
-      "id": "conflict-gaza",
-      "type": "conflict",
-      "location": {
-        "name": "Gaza",
-        "lat": 31.5,
-        "lon": 34.47
-      },
-      "label": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-      "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 33.99088596447624,
-          "lon": 37.00237641731565
-        },
-        {
-          "lat": 33.6317900654701,
-          "lon": 34.939312186229344
-        },
-        {
-          "lat": 33.717993414778725,
-          "lon": 34.21031090707059
-        },
-        {
-          "lat": 31.102891843906345,
-          "lon": 35.243221978399255
-        },
-        {
-          "lat": 32.67631720569365,
-          "lon": 33.69207499160945
-        },
-        {
-          "lat": 30.889221001041406,
-          "lon": 33.74611917589701
-        },
-        {
-          "lat": 30.527281604247932,
-          "lon": 34.584698458256824
-        },
-        {
-          "lat": 28.991904489344897,
-          "lon": 35.53996505476301
-        },
-        {
-          "lat": 32.90611084746339,
-          "lon": 33.807677410882356
-        },
-        {
-          "lat": 32.88771255043981,
-          "lon": 32.23738530648113
+          "lat": 62.867105840110945,
+          "lon": 106.93341763191377
         }
       ]
     },
@@ -711,7 +463,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -833,26 +585,6 @@
         {
           "lat": 53.60980206771039,
           "lon": -1.9653539183981144
-        },
-        {
-          "lat": 55.01843256905161,
-          "lon": -5.264063134296812
-        },
-        {
-          "lat": 52.425151552228414,
-          "lon": -5.228671801241271
-        },
-        {
-          "lat": 54.13665715287816,
-          "lon": -3.377831393386664
-        },
-        {
-          "lat": 56.72303845662683,
-          "lon": -0.5322347998507873
-        },
-        {
-          "lat": 58.18380229883439,
-          "lon": -5.245593653960524
         }
       ]
     },
@@ -884,7 +616,7 @@
       "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -926,26 +658,6 @@
         {
           "lat": -27.08672426986385,
           "lon": 136.26738489992496
-        },
-        {
-          "lat": -23.128327879793087,
-          "lon": 135.9618584439895
-        },
-        {
-          "lat": -23.60903950812226,
-          "lon": 132.4289864075332
-        },
-        {
-          "lat": -26.746450155157234,
-          "lon": 135.57854626419328
-        },
-        {
-          "lat": -23.184218960565566,
-          "lon": 133.94904621744146
-        },
-        {
-          "lat": -27.902241740294322,
-          "lon": 133.99277862961108
         }
       ]
     },
@@ -961,7 +673,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -976,11 +688,104 @@
       "label": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "intensity": 2,
+      "last_seen": "2026-12-21",
+      "intensity": 4,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-griechenland",
+      "type": "conflict",
+      "location": {
+        "name": "Griechenland",
+        "lat": 39.0742,
+        "lon": 21.8243
+      },
+      "label": "Brisante Wende im griechischen Abhörskandal",
+      "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 39.10778113184421,
+          "lon": 23.07127760638012
+        },
+        {
+          "lat": 42.01056695200958,
+          "lon": 24.813525598515298
+        },
+        {
+          "lat": 38.03846293439331,
+          "lon": 22.06452373632533
+        },
+        {
+          "lat": 39.00743817405226,
+          "lon": 23.775272452515498
+        },
+        {
+          "lat": 40.63890178080832,
+          "lon": 21.879901004756896
+        },
+        {
+          "lat": 37.04655676063512,
+          "lon": 23.97578371577996
+        },
+        {
+          "lat": 36.9567359565398,
+          "lon": 20.81248359942832
+        },
+        {
+          "lat": 37.15950415061053,
+          "lon": 23.427239736704095
+        },
+        {
+          "lat": 39.860999604023526,
+          "lon": 19.55164022623099
+        },
+        {
+          "lat": 38.45403798989557,
+          "lon": 20.08414576327257
+        },
+        {
+          "lat": 38.71906552184561,
+          "lon": 22.890793929844932
+        },
+        {
+          "lat": 40.18425802501692,
+          "lon": 22.09378064222687
+        },
+        {
+          "lat": 42.03464921594682,
+          "lon": 23.612761870231775
+        },
+        {
+          "lat": 38.657719420256726,
+          "lon": 23.357450210169414
+        },
+        {
+          "lat": 36.8914895905602,
+          "lon": 23.90608890195717
+        }
+      ]
+    },
+    {
+      "id": "protest-beirut",
+      "type": "protest",
+      "location": {
+        "name": "Beirut",
+        "lat": 33.8938,
+        "lon": 35.5018
+      },
+      "label": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": []
     }
   ],
-  "updated_at": "2026-12-20"
+  "updated_at": "2026-12-21"
 }
