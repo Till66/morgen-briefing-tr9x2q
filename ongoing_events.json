@@ -8,10 +8,10 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Ukraine und Russland setzen Gefangenenaustausch fort",
+      "label": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-21",
-      "intensity": 7,
+      "last_seen": "2026-12-23",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -193,66 +193,29 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
+        },
+        {
+          "lat": 47.2410417403942,
+          "lon": 29.61412063093533
+        },
+        {
+          "lat": 45.75347750458784,
+          "lon": 32.04224714080203
+        },
+        {
+          "lat": 47.48508185572179,
+          "lon": 29.96273554535926
+        },
+        {
+          "lat": 50.457943303319844,
+          "lon": 28.654934935902
+        },
+        {
+          "lat": 45.48967851656784,
+          "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
-    },
-    {
-      "id": "conflict-china",
-      "type": "conflict",
-      "location": {
-        "name": "China",
-        "lat": 35.8617,
-        "lon": 104.1954
-      },
-      "label": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 34.42115926847855,
-          "lon": 101.62339297637027
-        },
-        {
-          "lat": 33.945762285042385,
-          "lon": 104.64768443095747
-        },
-        {
-          "lat": 36.98290468498236,
-          "lon": 106.08246711979749
-        },
-        {
-          "lat": 35.90558381658212,
-          "lon": 106.56656228075958
-        },
-        {
-          "lat": 34.36026940086432,
-          "lon": 102.8653098529457
-        },
-        {
-          "lat": 38.49386454759989,
-          "lon": 103.10369986704242
-        },
-        {
-          "lat": 33.26231049871161,
-          "lon": 105.11836670841123
-        },
-        {
-          "lat": 37.01772328119707,
-          "lon": 105.33912977152089
-        },
-        {
-          "lat": 34.02509691755441,
-          "lon": 104.81732971995612
-        },
-        {
-          "lat": 35.10116756781998,
-          "lon": 106.31974982581166
-        }
-      ]
+      "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
     },
     {
       "id": "conflict-russland",
@@ -266,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-21",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -388,26 +351,6 @@
         {
           "lat": 61.581154175605896,
           "lon": 102.3256459054471
-        },
-        {
-          "lat": 62.169296246196446,
-          "lon": 106.18316318230451
-        },
-        {
-          "lat": 62.649695335708024,
-          "lon": 102.68721981913158
-        },
-        {
-          "lat": 64.3988228391341,
-          "lon": 107.51674095195781
-        },
-        {
-          "lat": 63.66411229508093,
-          "lon": 103.33920471439724
-        },
-        {
-          "lat": 60.9922118036943,
-          "lon": 102.43018537621856
         }
       ]
     },
@@ -423,7 +366,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -505,26 +448,6 @@
         {
           "lat": 53.675473386402004,
           "lon": -2.996832019560233
-        },
-        {
-          "lat": 56.525019024211105,
-          "lon": -5.514829838679831
-        },
-        {
-          "lat": 53.82009225992011,
-          "lon": -4.09209272282014
-        },
-        {
-          "lat": 57.94266746849338,
-          "lon": -2.2604785288871447
-        },
-        {
-          "lat": 56.50773678877094,
-          "lon": -1.49755222027133
-        },
-        {
-          "lat": 54.74940330977294,
-          "lon": -0.9913710224468657
         }
       ]
     },
@@ -629,7 +552,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -644,8 +567,8 @@
       "label": "Brisante Wende im griechischen Abhörskandal",
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "intensity": 2,
+      "last_seen": "2026-12-23",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -727,6 +650,26 @@
         {
           "lat": 37.45670935202988,
           "lon": 22.74223981704813
+        },
+        {
+          "lat": 36.295973359044865,
+          "lon": 19.95412258133819
+        },
+        {
+          "lat": 40.9869879787499,
+          "lon": 20.739275509493375
+        },
+        {
+          "lat": 37.16343243570356,
+          "lon": 23.045293049959884
+        },
+        {
+          "lat": 40.068019554800586,
+          "lon": 18.93976421146846
+        },
+        {
+          "lat": 36.85865900855224,
+          "lon": 20.589771816473984
         }
       ]
     },
@@ -754,11 +697,11 @@
         "lat": 32.4279,
         "lon": 53.688
       },
-      "label": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+      "label": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 2,
+      "last_seen": "2026-12-23",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -840,6 +783,26 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
+        },
+        {
+          "lat": 34.53650658602524,
+          "lon": 51.50872357386834
+        },
+        {
+          "lat": 29.788215092923195,
+          "lon": 52.06036586617594
+        },
+        {
+          "lat": 31.535998509280965,
+          "lon": 53.88033092181206
+        },
+        {
+          "lat": 32.291035899152405,
+          "lon": 52.377806241935545
+        },
+        {
+          "lat": 32.81624579833512,
+          "lon": 55.56409883790745
         }
       ]
     },
@@ -854,8 +817,8 @@
       "label": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 1,
+      "last_seen": "2026-12-23",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -917,6 +880,26 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
+        },
+        {
+          "lat": 34.116119926358834,
+          "lon": -93.2073491890479
+        },
+        {
+          "lat": 39.004944855583354,
+          "lon": -94.7579894185447
+        },
+        {
+          "lat": 39.89036589951706,
+          "lon": -94.34687975210892
+        },
+        {
+          "lat": 38.00759246619805,
+          "lon": -98.6588583219015
+        },
+        {
+          "lat": 34.517970304127545,
+          "lon": -93.35953343984788
         }
       ]
     },
@@ -931,8 +914,8 @@
       "label": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 1,
+      "last_seen": "2026-12-23",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -994,9 +977,29 @@
         {
           "lat": 51.1023088195653,
           "lon": 19.76106626686304
+        },
+        {
+          "lat": 50.76163129503481,
+          "lon": 19.024353967869853
+        },
+        {
+          "lat": 50.25640800764771,
+          "lon": 20.485090922329015
+        },
+        {
+          "lat": 50.27951507766324,
+          "lon": 19.93900006647303
+        },
+        {
+          "lat": 52.72821126406808,
+          "lon": 16.34274847312999
+        },
+        {
+          "lat": 53.57140967915636,
+          "lon": 20.1064498528398
         }
       ]
     }
   ],
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-23"
 }

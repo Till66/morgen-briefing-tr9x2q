@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:11:25.961243+00:00",
+  "generated_at": "2026-12-23T11:16:13.954414+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,10 +45,10 @@
   },
   "articles": [
     {
-      "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
-      "summary": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+      "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+      "summary": "Die \"Barber Angels\" schneiden Bedürftigen kostenlos die Haare und schenken damit Würde und Selbstwert. Ihr Markenzeichen ist der Rocker-Look. Von Juri Sonnenholzner.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -58,13 +58,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 09:06:00 +0100"
+      "published": "Wed, 23 Dec 2026 11:07:04 +0100"
     },
     {
-      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-      "summary": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+      "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "summary": "Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -74,14 +74,158 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 10:14:24 +0100"
+      "published": "Wed, 23 Dec 2026 05:30:46 +0100"
     },
     {
-      "title": "Kosten für Pflegeheime deutlich gestiegen",
-      "summary": "Etwa 800.000 Menschen in Deutschland leben in Pflegeheimen. Nur einen Teil der Kosten für ihre Versorgung übernimmt die Pflegeversicherung, den Rest zahlen sie selbst. Dieser Eigenanteil ist zuletzt deutlich gestiegen.",
+      "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
+      "summary": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
       "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 19:54:11 +0100"
+    },
+    {
+      "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+      "summary": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "München",
+        "lat": 48.1351,
+        "lon": 11.582
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 19:40:44 +0100"
+    },
+    {
+      "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
+      "summary": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 17:39:52 +0100"
+    },
+    {
+      "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
+      "summary": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
+      "category": "politik",
+      "event_type": "tension",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 16:34:34 +0100"
+    },
+    {
+      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+      "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 18:55:17 +0100"
+    },
+    {
+      "title": "Aus für telefonische Krankschreibung - oder nicht?",
+      "summary": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 12:14:52 +0100"
+    },
+    {
+      "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
+      "summary": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 11:55:17 +0100"
+    },
+    {
+      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+      "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 09:53:41 +0100"
+    },
+    {
+      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+      "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 08:36:12 +0100"
+    },
+    {
+      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+      "summary": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": "Deutschland",
@@ -90,14 +234,14 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 18:26:02 +0100"
+      "published": "Wed, 23 Dec 2026 11:19:38 +0100"
     },
     {
-      "title": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "summary": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
-      "category": "politik",
+      "title": "Wenn Unternehmen für einen guten Zweck spenden",
+      "summary": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -106,14 +250,30 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 17:53:50 +0100"
+      "published": "Wed, 23 Dec 2026 06:45:09 +0100"
     },
     {
-      "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
-      "summary": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
-      "category": "politik",
+      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+      "summary": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 06:43:58 +0100"
+    },
+    {
+      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
+      "summary": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -122,55 +282,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 12:40:50 +0100"
-    },
-    {
-      "title": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
-      "summary": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 07:26:13 +0100"
-    },
-    {
-      "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-      "summary": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 05:09:14 +0100"
-    },
-    {
-      "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-      "summary": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 04:21:00 +0100"
+      "published": "Tue, 22 Dec 2026 14:16:39 +0100"
     },
     {
       "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
@@ -189,122 +301,26 @@
       "published": "Tue, 22 Dec 2026 09:17:52 +0100"
     },
     {
-      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-      "summary": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 09:30:37 +0100"
-    },
-    {
-      "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-      "summary": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 15:53:47 +0100"
-    },
-    {
-      "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-      "summary": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-      "category": "wirtschaft",
-      "event_type": "trade",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 10:02:41 +0100"
-    },
-    {
-      "title": "Wirtschaft vor acht vom 21.12.2026",
-      "summary": "Wirtschaft vor acht vom 21.12.2026",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/video/video-1705268.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 07:38:43 +0100"
-    },
-    {
-      "title": "Update Wirtschaft vom 18.12.2026",
-      "summary": "Update Wirtschaft vom 18.12.2026",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 18 Dec 2026 10:08:15 +0100"
-    },
-    {
-      "title": "Steigende Kurse sind nicht selbstverständlich",
-      "summary": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 05:40:55 +0100"
-    },
-    {
-      "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-      "summary": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 10:42:05 +0100"
-    },
-    {
-      "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-      "summary": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+      "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 08:39:06 +0100"
+    },
+    {
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "summary": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -314,52 +330,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 11:20:33 +0100"
-    },
-    {
-      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-      "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 09:59:05 +0100"
-    },
-    {
-      "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-      "summary": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Iran",
-        "lat": 32.4279,
-        "lon": 53.688
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "Iran",
-            "lat": 32.4279,
-            "lon": 53.688
-          },
-          "to": {
-            "name": "Irak",
-            "lat": 33.2232,
-            "lon": 43.6793
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 09:09:53 +0100"
+      "published": "Wed, 23 Dec 2026 02:22:53 +0100"
     },
     {
       "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
@@ -394,6 +365,22 @@
       "published": "Mon, 21 Dec 2026 01:58:49 +0100"
     },
     {
+      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 09:59:05 +0100"
+    },
+    {
       "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
       "summary": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "source": "Internationale Nachrichten aus aller Welt",
@@ -426,12 +413,41 @@
       "published": "Sun, 20 Dec 2026 08:46:03 +0100"
     },
     {
-      "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-      "summary": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
+      "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+      "summary": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
       "category": "konflikte",
       "event_type": "conflict",
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
+      },
+      "connections": [
+        {
+          "from": {
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
+          },
+          "to": {
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
+          }
+        }
+      ],
+      "chokepoint_lane": null,
+      "published": "Mon, 21 Dec 2026 13:26:40 +0100"
+    },
+    {
+      "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+      "summary": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -439,23 +455,55 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 19 Dec 2026 13:09:38 +0100"
+      "published": "Wed, 23 Dec 2026 11:16:23 +0100"
     },
     {
-      "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-      "summary": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+      "summary": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
       "category": "welt",
       "event_type": "standard",
       "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 10:05:03 +0100"
+      "published": "Wed, 23 Dec 2026 10:12:13 +0100"
+    },
+    {
+      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+      "summary": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 06:43:58 +0100"
+    },
+    {
+      "title": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
+      "summary": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Spanien",
+        "lat": 40.4637,
+        "lon": -3.7492
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 14:29:00 +0100"
     },
     {
       "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
@@ -522,58 +570,10 @@
       "published": "Mon, 21 Dec 2026 21:51:23 +0100"
     },
     {
-      "title": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
-      "summary": "Für Serbiens früheren Regierungschef Vucevic und weitere Verdächtige ist wegen Korruptionsvorwürfen U-Haft angeordnet worden. Bei den Ermittlungen geht es um mehr als 300.000 Euro und eine Straße, die nie gebaut wurde.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 14:44:44 +0100"
-    },
-    {
-      "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-      "summary": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Polen",
-        "lat": 51.9194,
-        "lon": 19.1451
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 03:27:05 +0100"
-    },
-    {
-      "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-      "summary": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 20 Dec 2026 18:01:32 +0100"
-    },
-    {
-      "title": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
-      "summary": "Emma Aicher startete mit zwei Riesenerfolgen in die Saison. Doch seit ihrem Triumph in Levi stockt es bei der Allrounderin. Im Speed fehlt die Konstanz, alte Schwächen werden sichtbar. Warum der DSV trotzdem gelassen bleibt.",
+      "title": "\"Richtig hart gerade\" - Straßer verzweifelt an sich selbst",
+      "summary": "Linus Straßer steckt in der Krise. Seit seinem 13. Platz zum Saisonstart ging es nur noch bergab. Nach Platz 27 in Alta Badia zeigt er offen, wie sehr die Situation an ihm nagt.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-alte-muster-grosse-leidenschaft-dsv-bleibt-bei-aicher-gelassen-102.html",
+      "url": "https://www.sportschau.de/regional/br/br-strasser-verzweifelt-an-sich-selbst-richtig-hart-gerade-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -583,13 +583,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 11:11:07 +0100"
+      "published": "Wed, 23 Dec 2026 10:36:44 +0100"
     },
     {
-      "title": "Meillard gewinnt den Nachtslalom, Straßer enttäuscht",
-      "summary": "Beim Nachtslalom in Alta Badia war der deutsche Skirennfahrer Linus Straßer ratlos. Auf der Gran Risa wurde er Letzter und blieb weit hinter der Spitze um Sieger Loic Meillard zurück.",
+      "title": "Lara Markthalers fordernder Weg in den Ski-Weltcup",
+      "summary": "Als erste Skirennläuferin vertrat Lara Markthaler Südafrika bei Olympia. Mit ihrem Vater und ohne großen Verband im Rücken sucht die 19-Jährige den Weg in den Ski-Weltcup.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-slalom-in-alta-badia-meillard-triumphiert-strasser-enttaeuscht-102.html",
+      "url": "https://www.sportschau.de/wintersport/ski-alpin/lara-markthalers-fordernder-weg-in-ski-weltcup,lara-markthaler-team-suedafrika-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Südafrika",
+        "lat": -30.5595,
+        "lon": 22.9375
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 12:07:04 +0100"
+    },
+    {
+      "title": "Emma Aichers furiose Aufholjagd endet fast auf dem Treppchen",
+      "summary": "Emma Aicher hat beim Nachtslalom in Courchevel einen großen Rückstand nach Lauf eins aufgeholt. Lena Dürr verlor hingegen einige Plätze.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -599,13 +615,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 23:19:34 +0100"
+      "published": "Wed, 23 Dec 2026 09:03:59 +0100"
     },
     {
-      "title": "Hoffnung auf Anzüge und auf zwei Ponys bei den deutschen Skispringern",
-      "summary": "Die deutschen Skispringer gehen mit historisch schlechten Ergebnissen in die Vierschanzentournee. Dennoch gibt es Hoffnung.",
+      "title": "Zeitplan, Favoriten, Preisgelder - alles zur Vierschanzentournee",
+      "summary": "Nach Weihnachten startet die 75. Vierschanzentournee, und sie wird historisch: Erstmals wird es auch einen Frauen-Wettbewerb geben. Alle Fragen und Antworten im Überblick.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,skispringen-deutsches-team-vor-vierschanzentournee-100.html",
+      "url": "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -615,7 +631,23 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 12:23:04 +0100"
+      "published": "Wed, 23 Dec 2026 10:31:33 +0100"
+    },
+    {
+      "title": "Skispringen: Stefan Kraft fehlt bei Vierschanzentournee",
+      "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Tue, 22 Dec 2026 21:44:51 +0100"
     },
     {
       "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
@@ -631,13 +663,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 09:18:04 +0100"
+      "published": "Tue, 22 Dec 2026 22:53:14 +0100"
     },
     {
-      "title": "DSV-Frauen bei Tournee-Generalprobe nicht ganz vorn dabei",
-      "summary": "Das letzte Springen vor Weihnachten und der Premiere der Frauen-Vierschanzentournee ist aus deutscher Sicht nicht vollends erfolgreich verlaufen.",
+      "title": "KSC stellt Cheftrainer Maximilian Senft frei - kommt Thorsten Fink?",
+      "summary": "Der Karlsruher SC hat sich von Cheftrainer Maximilian Senft getrennt. Das gab der Verein am Mittwochvormittag bekannt. Auch Co-Trainer Eduard Buxmann muss gehen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,engelberg-frauen-sonntag-100.html",
+      "url": "https://www.sportschau.de/regional/swr/swr-ksc-stellt-cheftrainer-maximilian-senft-frei-kommt-thorsten-fink-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -647,13 +679,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 20 Dec 2026 15:07:50 +0100"
+      "published": "Wed, 23 Dec 2026 11:14:00 +0100"
     },
     {
-      "title": "\"Abartig\" und \"krank\": Darts-Star Schindler kritisiert Hass",
-      "summary": "Sportlich hat Darts-Profi Martin Schindler derzeit keinen Grund zum Klagen. Die Hassnachrichten, die Landsmann Gabriel Clemens nach seinem WM-Aus bekommen hat, bringen ihn hingegen zur Weißglut.",
+      "title": "Welche deutschen Talente sich zur Freude von Jürgen Klopp entfalten",
+      "summary": "Erst Younes Ebnoutalib und Wael Mohya, bald vielleicht Mick Schmetgens und Francis Onyeka: Jürgen Klopp schöpft in der Bundesliga aus einem größeren Talentpool als gedacht.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/hr/hr-absolut-krank-darts-star-martin-schindler-kritisiert-hasskommentare-100.html",
+      "url": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -663,39 +695,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 10:41:33 +0100"
-    },
-    {
-      "title": "Souveräner Schindler zieht in die dritte Runde ein",
-      "summary": "Wieder eine Runde weiter: Martin Schindler hat sein Zweitrunden-Match bei der Darts-WM schadlos überstanden. Nach der Weihnachtspause wartet nun der Pole Krzysztof Ratajski.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/hr/hr-darts-wm-2027-martin-schindler-zieht-souveraen-in-dritte-runde-ein-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 21:31:30 +0100"
-    },
-    {
-      "title": "Ricardo \"Pikachu\" Pietreczko scheidet so früh aus wie noch nie",
-      "summary": "Der ehemalige Weltmeister Rob Cross hat mit einem klaren Sieg über Ricardo Pietreczko den nächsten Deutschen aus der Darts-WM befördert. \"Pikachu\" hatte zuvor Schlagzeilen mit seiner Sehschwäche gemacht.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/darts/ricardo-pikachu-pietreczko-scheidet-so-frueh-aus-wie-noch-nie,pikachu-darts-wm-aus-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 21 Dec 2026 19:11:10 +0100"
+      "published": "Tue, 22 Dec 2026 17:22:24 +0100"
     }
   ],
   "crises": [
@@ -707,10 +707,10 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Ukraine und Russland setzen Gefangenenaustausch fort",
+      "label": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-21",
-      "intensity": 7,
+      "last_seen": "2026-12-23",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -892,66 +892,29 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
+        },
+        {
+          "lat": 47.2410417403942,
+          "lon": 29.61412063093533
+        },
+        {
+          "lat": 45.75347750458784,
+          "lon": 32.04224714080203
+        },
+        {
+          "lat": 47.48508185572179,
+          "lon": 29.96273554535926
+        },
+        {
+          "lat": 50.457943303319844,
+          "lon": 28.654934935902
+        },
+        {
+          "lat": 45.48967851656784,
+          "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
-    },
-    {
-      "id": "conflict-china",
-      "type": "conflict",
-      "location": {
-        "name": "China",
-        "lat": 35.8617,
-        "lon": 104.1954
-      },
-      "label": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
-      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 34.42115926847855,
-          "lon": 101.62339297637027
-        },
-        {
-          "lat": 33.945762285042385,
-          "lon": 104.64768443095747
-        },
-        {
-          "lat": 36.98290468498236,
-          "lon": 106.08246711979749
-        },
-        {
-          "lat": 35.90558381658212,
-          "lon": 106.56656228075958
-        },
-        {
-          "lat": 34.36026940086432,
-          "lon": 102.8653098529457
-        },
-        {
-          "lat": 38.49386454759989,
-          "lon": 103.10369986704242
-        },
-        {
-          "lat": 33.26231049871161,
-          "lon": 105.11836670841123
-        },
-        {
-          "lat": 37.01772328119707,
-          "lon": 105.33912977152089
-        },
-        {
-          "lat": 34.02509691755441,
-          "lon": 104.81732971995612
-        },
-        {
-          "lat": 35.10116756781998,
-          "lon": 106.31974982581166
-        }
-      ]
+      "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
     },
     {
       "id": "conflict-russland",
@@ -965,7 +928,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-21",
-      "intensity": 5,
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1087,26 +1050,6 @@
         {
           "lat": 61.581154175605896,
           "lon": 102.3256459054471
-        },
-        {
-          "lat": 62.169296246196446,
-          "lon": 106.18316318230451
-        },
-        {
-          "lat": 62.649695335708024,
-          "lon": 102.68721981913158
-        },
-        {
-          "lat": 64.3988228391341,
-          "lon": 107.51674095195781
-        },
-        {
-          "lat": 63.66411229508093,
-          "lon": 103.33920471439724
-        },
-        {
-          "lat": 60.9922118036943,
-          "lon": 102.43018537621856
         }
       ]
     },
@@ -1122,7 +1065,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1204,26 +1147,6 @@
         {
           "lat": 53.675473386402004,
           "lon": -2.996832019560233
-        },
-        {
-          "lat": 56.525019024211105,
-          "lon": -5.514829838679831
-        },
-        {
-          "lat": 53.82009225992011,
-          "lon": -4.09209272282014
-        },
-        {
-          "lat": 57.94266746849338,
-          "lon": -2.2604785288871447
-        },
-        {
-          "lat": 56.50773678877094,
-          "lon": -1.49755222027133
-        },
-        {
-          "lat": 54.74940330977294,
-          "lon": -0.9913710224468657
         }
       ]
     },
@@ -1328,7 +1251,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -1343,8 +1266,8 @@
       "label": "Brisante Wende im griechischen Abhörskandal",
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "intensity": 2,
+      "last_seen": "2026-12-23",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1426,6 +1349,26 @@
         {
           "lat": 37.45670935202988,
           "lon": 22.74223981704813
+        },
+        {
+          "lat": 36.295973359044865,
+          "lon": 19.95412258133819
+        },
+        {
+          "lat": 40.9869879787499,
+          "lon": 20.739275509493375
+        },
+        {
+          "lat": 37.16343243570356,
+          "lon": 23.045293049959884
+        },
+        {
+          "lat": 40.068019554800586,
+          "lon": 18.93976421146846
+        },
+        {
+          "lat": 36.85865900855224,
+          "lon": 20.589771816473984
         }
       ]
     },
@@ -1453,11 +1396,11 @@
         "lat": 32.4279,
         "lon": 53.688
       },
-      "label": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+      "label": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 2,
+      "last_seen": "2026-12-23",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1539,6 +1482,26 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
+        },
+        {
+          "lat": 34.53650658602524,
+          "lon": 51.50872357386834
+        },
+        {
+          "lat": 29.788215092923195,
+          "lon": 52.06036586617594
+        },
+        {
+          "lat": 31.535998509280965,
+          "lon": 53.88033092181206
+        },
+        {
+          "lat": 32.291035899152405,
+          "lon": 52.377806241935545
+        },
+        {
+          "lat": 32.81624579833512,
+          "lon": 55.56409883790745
         }
       ]
     },
@@ -1553,8 +1516,8 @@
       "label": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 1,
+      "last_seen": "2026-12-23",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1616,6 +1579,26 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
+        },
+        {
+          "lat": 34.116119926358834,
+          "lon": -93.2073491890479
+        },
+        {
+          "lat": 39.004944855583354,
+          "lon": -94.7579894185447
+        },
+        {
+          "lat": 39.89036589951706,
+          "lon": -94.34687975210892
+        },
+        {
+          "lat": 38.00759246619805,
+          "lon": -98.6588583219015
+        },
+        {
+          "lat": 34.517970304127545,
+          "lon": -93.35953343984788
         }
       ]
     },
@@ -1630,8 +1613,8 @@
       "label": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "intensity": 1,
+      "last_seen": "2026-12-23",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1693,6 +1676,26 @@
         {
           "lat": 51.1023088195653,
           "lon": 19.76106626686304
+        },
+        {
+          "lat": 50.76163129503481,
+          "lon": 19.024353967869853
+        },
+        {
+          "lat": 50.25640800764771,
+          "lon": 20.485090922329015
+        },
+        {
+          "lat": 50.27951507766324,
+          "lon": 19.93900006647303
+        },
+        {
+          "lat": 52.72821126406808,
+          "lon": 16.34274847312999
+        },
+        {
+          "lat": 53.57140967915636,
+          "lon": 20.1064498528398
         }
       ]
     }
