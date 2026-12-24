@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+      "label": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
     },
     {
       "id": "conflict-russland",
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-21",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -331,26 +331,6 @@
         {
           "lat": 62.15599283174053,
           "lon": 106.21990910076208
-        },
-        {
-          "lat": 63.42260115779997,
-          "lon": 103.77809201633187
-        },
-        {
-          "lat": 62.30523703640449,
-          "lon": 106.93983084954922
-        },
-        {
-          "lat": 60.45305853733631,
-          "lon": 103.62578970921966
-        },
-        {
-          "lat": 59.3231286075672,
-          "lon": 107.25013836121562
-        },
-        {
-          "lat": 61.581154175605896,
-          "lon": 102.3256459054471
         }
       ]
     },
@@ -366,7 +346,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -428,26 +408,6 @@
         {
           "lat": 57.765762608965225,
           "lon": -1.1558049427754722
-        },
-        {
-          "lat": 55.29246575048472,
-          "lon": -4.814367570782632
-        },
-        {
-          "lat": 54.82762958506754,
-          "lon": -2.385432835902421
-        },
-        {
-          "lat": 56.9031765109726,
-          "lon": -4.5570245578831585
-        },
-        {
-          "lat": 56.51149631402246,
-          "lon": -4.9801592867821824
-        },
-        {
-          "lat": 53.675473386402004,
-          "lon": -2.996832019560233
         }
       ]
     },
@@ -548,11 +508,11 @@
         "lat": 46.2276,
         "lon": 2.2137
       },
-      "label": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+      "label": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
-      "intensity": 2,
+      "last_seen": "2026-12-24",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -568,7 +528,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -650,26 +610,6 @@
         {
           "lat": 37.45670935202988,
           "lon": 22.74223981704813
-        },
-        {
-          "lat": 36.295973359044865,
-          "lon": 19.95412258133819
-        },
-        {
-          "lat": 40.9869879787499,
-          "lon": 20.739275509493375
-        },
-        {
-          "lat": 37.16343243570356,
-          "lon": 23.045293049959884
-        },
-        {
-          "lat": 40.068019554800586,
-          "lon": 18.93976421146846
-        },
-        {
-          "lat": 36.85865900855224,
-          "lon": 20.589771816473984
         }
       ]
     },
@@ -700,8 +640,8 @@
       "label": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "intensity": 3,
+      "last_seen": "2026-12-24",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -803,6 +743,26 @@
         {
           "lat": 32.81624579833512,
           "lon": 55.56409883790745
+        },
+        {
+          "lat": 35.112305196384625,
+          "lon": 53.30711127497887
+        },
+        {
+          "lat": 32.89522257946099,
+          "lon": 54.07495529927196
+        },
+        {
+          "lat": 33.953080421426236,
+          "lon": 54.54675200523501
+        },
+        {
+          "lat": 32.91046266198181,
+          "lon": 56.06458339398368
+        },
+        {
+          "lat": 34.28541969294099,
+          "lon": 54.37494936523376
         }
       ]
     },
@@ -818,7 +778,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -880,26 +840,6 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
-        },
-        {
-          "lat": 34.116119926358834,
-          "lon": -93.2073491890479
-        },
-        {
-          "lat": 39.004944855583354,
-          "lon": -94.7579894185447
-        },
-        {
-          "lat": 39.89036589951706,
-          "lon": -94.34687975210892
-        },
-        {
-          "lat": 38.00759246619805,
-          "lon": -98.6588583219015
-        },
-        {
-          "lat": 34.517970304127545,
-          "lon": -93.35953343984788
         }
       ]
     },
@@ -914,8 +854,8 @@
       "label": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "intensity": 2,
+      "last_seen": "2026-12-24",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -997,9 +937,106 @@
         {
           "lat": 53.57140967915636,
           "lon": 20.1064498528398
+        },
+        {
+          "lat": 50.628622392577036,
+          "lon": 19.54377604277066
+        },
+        {
+          "lat": 49.92625879751269,
+          "lon": 18.983356129258837
+        },
+        {
+          "lat": 54.375906749022874,
+          "lon": 17.898568780255285
+        },
+        {
+          "lat": 50.1121355987003,
+          "lon": 17.831168062597435
+        },
+        {
+          "lat": 54.24119048641627,
+          "lon": 17.910073879737073
+        }
+      ]
+    },
+    {
+      "id": "conflict-kiew",
+      "type": "conflict",
+      "location": {
+        "name": "Kiew",
+        "lat": 50.4501,
+        "lon": 30.5234
+      },
+      "label": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 52.62998156601318,
+          "lon": 28.326232658589543
+        },
+        {
+          "lat": 50.3313085159312,
+          "lon": 33.389491863221046
+        },
+        {
+          "lat": 51.20745816912664,
+          "lon": 30.683347839835644
+        },
+        {
+          "lat": 52.64227211408358,
+          "lon": 29.159287383864232
+        },
+        {
+          "lat": 49.989688305293484,
+          "lon": 29.873332284175866
+        },
+        {
+          "lat": 52.789783221965024,
+          "lon": 32.13611678810304
+        },
+        {
+          "lat": 47.613306473030896,
+          "lon": 31.572025212639716
+        },
+        {
+          "lat": 50.49795398325134,
+          "lon": 28.57057723397705
+        },
+        {
+          "lat": 48.97908699220479,
+          "lon": 28.400787643530357
+        },
+        {
+          "lat": 48.940084609533564,
+          "lon": 28.087134363895778
+        },
+        {
+          "lat": 47.94889658466643,
+          "lon": 29.295217752572665
+        },
+        {
+          "lat": 49.311037932939485,
+          "lon": 29.905565967110117
+        },
+        {
+          "lat": 53.269015380122816,
+          "lon": 31.036540829632322
+        },
+        {
+          "lat": 50.509987159396864,
+          "lon": 27.66817148841712
+        },
+        {
+          "lat": 48.069011109543155,
+          "lon": 29.35509277567223
         }
       ]
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-24"
 }
