@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+      "label": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
     },
     {
       "id": "conflict-russland",
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-21",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -311,26 +311,6 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        },
-        {
-          "lat": 60.550484926703035,
-          "lon": 103.69942325757476
-        },
-        {
-          "lat": 61.63667356367611,
-          "lon": 104.9261489167279
-        },
-        {
-          "lat": 58.643891106644624,
-          "lon": 103.74914459683819
-        },
-        {
-          "lat": 64.20791109157445,
-          "lon": 106.40524031828419
-        },
-        {
-          "lat": 62.15599283174053,
-          "lon": 106.21990910076208
         }
       ]
     },
@@ -346,7 +326,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -388,44 +368,8 @@
         {
           "lat": 56.303697043224986,
           "lon": -2.4428100965597688
-        },
-        {
-          "lat": 58.07060148201653,
-          "lon": -6.031674750766641
-        },
-        {
-          "lat": 57.32280035399886,
-          "lon": -5.5495404773786525
-        },
-        {
-          "lat": 54.81109409058713,
-          "lon": -1.2124960203265065
-        },
-        {
-          "lat": 53.43624835593527,
-          "lon": -2.447203422213719
-        },
-        {
-          "lat": 57.765762608965225,
-          "lon": -1.1558049427754722
         }
       ]
-    },
-    {
-      "id": "disaster-peru",
-      "type": "disaster",
-      "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.0152
-      },
-      "label": "Peru: Tote und Verletzte durch Erdrutsch",
-      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "conflict-australien",
@@ -511,8 +455,8 @@
       "label": "Präsidentschaftswahl in Frankreich vorverlegt",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24",
-      "intensity": 3,
+      "last_seen": "2026-12-25",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -528,7 +472,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -590,26 +534,6 @@
         {
           "lat": 36.8914895905602,
           "lon": 23.90608890195717
-        },
-        {
-          "lat": 37.732874336424715,
-          "lon": 23.87948554874118
-        },
-        {
-          "lat": 40.30320995198381,
-          "lon": 20.709646801924833
-        },
-        {
-          "lat": 37.25391285227214,
-          "lon": 23.758795558714144
-        },
-        {
-          "lat": 39.30307632279398,
-          "lon": 19.376856520456577
-        },
-        {
-          "lat": 37.45670935202988,
-          "lon": 22.74223981704813
         }
       ]
     },
@@ -641,7 +565,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -743,26 +667,6 @@
         {
           "lat": 32.81624579833512,
           "lon": 55.56409883790745
-        },
-        {
-          "lat": 35.112305196384625,
-          "lon": 53.30711127497887
-        },
-        {
-          "lat": 32.89522257946099,
-          "lon": 54.07495529927196
-        },
-        {
-          "lat": 33.953080421426236,
-          "lon": 54.54675200523501
-        },
-        {
-          "lat": 32.91046266198181,
-          "lon": 56.06458339398368
-        },
-        {
-          "lat": 34.28541969294099,
-          "lon": 54.37494936523376
         }
       ]
     },
@@ -778,7 +682,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -820,26 +724,6 @@
         {
           "lat": 39.92862994129249,
           "lon": -95.11059597547076
-        },
-        {
-          "lat": 38.43736073385141,
-          "lon": -98.65380752814453
-        },
-        {
-          "lat": 39.92925566154026,
-          "lon": -96.39854146144448
-        },
-        {
-          "lat": 36.972966781580354,
-          "lon": -94.59677147241362
-        },
-        {
-          "lat": 35.98751382809051,
-          "lon": -93.14693743916052
-        },
-        {
-          "lat": 37.152688269308236,
-          "lon": -97.57292459676472
         }
       ]
     },
@@ -855,7 +739,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -937,26 +821,6 @@
         {
           "lat": 53.57140967915636,
           "lon": 20.1064498528398
-        },
-        {
-          "lat": 50.628622392577036,
-          "lon": 19.54377604277066
-        },
-        {
-          "lat": 49.92625879751269,
-          "lon": 18.983356129258837
-        },
-        {
-          "lat": 54.375906749022874,
-          "lon": 17.898568780255285
-        },
-        {
-          "lat": 50.1121355987003,
-          "lon": 17.831168062597435
-        },
-        {
-          "lat": 54.24119048641627,
-          "lon": 17.910073879737073
         }
       ]
     },
@@ -972,7 +836,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1014,29 +878,86 @@
         {
           "lat": 48.940084609533564,
           "lon": 28.087134363895778
+        }
+      ]
+    },
+    {
+      "id": "conflict-gaza",
+      "type": "conflict",
+      "location": {
+        "name": "Gaza",
+        "lat": 31.5,
+        "lon": 34.47
+      },
+      "label": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 33.99088596447624,
+          "lon": 37.00237641731565
         },
         {
-          "lat": 47.94889658466643,
-          "lon": 29.295217752572665
+          "lat": 33.6317900654701,
+          "lon": 34.939312186229344
         },
         {
-          "lat": 49.311037932939485,
-          "lon": 29.905565967110117
+          "lat": 33.717993414778725,
+          "lon": 34.21031090707059
         },
         {
-          "lat": 53.269015380122816,
-          "lon": 31.036540829632322
+          "lat": 31.102891843906345,
+          "lon": 35.243221978399255
         },
         {
-          "lat": 50.509987159396864,
-          "lon": 27.66817148841712
+          "lat": 32.67631720569365,
+          "lon": 33.69207499160945
         },
         {
-          "lat": 48.069011109543155,
-          "lon": 29.35509277567223
+          "lat": 30.889221001041406,
+          "lon": 33.74611917589701
+        },
+        {
+          "lat": 30.527281604247932,
+          "lon": 34.584698458256824
+        },
+        {
+          "lat": 28.991904489344897,
+          "lon": 35.53996505476301
+        },
+        {
+          "lat": 32.90611084746339,
+          "lon": 33.807677410882356
+        },
+        {
+          "lat": 32.88771255043981,
+          "lon": 32.23738530648113
+        },
+        {
+          "lat": 29.70543966516979,
+          "lon": 31.731139805489484
+        },
+        {
+          "lat": 31.872210198867183,
+          "lon": 33.97021486554765
+        },
+        {
+          "lat": 30.259098132084844,
+          "lon": 35.608834927263395
+        },
+        {
+          "lat": 33.32409579512293,
+          "lon": 33.95328104347067
+        },
+        {
+          "lat": 33.86002521248535,
+          "lon": 37.36008205893684
         }
       ]
     }
   ],
-  "updated_at": "2026-12-24"
+  "updated_at": "2026-12-25"
 }
