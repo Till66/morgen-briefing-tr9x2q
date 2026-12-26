@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+      "label": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
     },
     {
       "id": "conflict-russland",
@@ -225,11 +225,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "label": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
-      "intensity": 2,
+      "last_seen": "2026-12-26",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -311,63 +311,26 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        }
-      ]
-    },
-    {
-      "id": "conflict-gro-britannien",
-      "type": "conflict",
-      "location": {
-        "name": "Großbritannien",
-        "lat": 55.3781,
-        "lon": -3.436
-      },
-      "label": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-19",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 53.65903687521316,
-          "lon": -1.5086364266762131
         },
         {
-          "lat": 55.47126346028195,
-          "lon": -4.931690400827604
+          "lat": 60.550484926703035,
+          "lon": 103.69942325757476
         },
         {
-          "lat": 57.77929181931978,
-          "lon": -4.561105853221637
+          "lat": 61.63667356367611,
+          "lon": 104.9261489167279
         },
         {
-          "lat": 57.018381904637884,
-          "lon": -5.890569316807801
+          "lat": 58.643891106644624,
+          "lon": 103.74914459683819
         },
         {
-          "lat": 55.948029529812636,
-          "lon": -5.66629593220686
+          "lat": 64.20791109157445,
+          "lon": 106.40524031828419
         },
         {
-          "lat": 52.887441356928775,
-          "lon": -1.9368770338028851
-        },
-        {
-          "lat": 55.130459543636526,
-          "lon": -3.4259692723969857
-        },
-        {
-          "lat": 53.56235473179302,
-          "lon": -1.7909553596775407
-        },
-        {
-          "lat": 56.40592195900284,
-          "lon": -2.989466246126561
-        },
-        {
-          "lat": 56.303697043224986,
-          "lon": -2.4428100965597688
+          "lat": 62.15599283174053,
+          "lon": 106.21990910076208
         }
       ]
     },
@@ -456,7 +419,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-25",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -472,7 +435,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -514,26 +477,6 @@
         {
           "lat": 38.45403798989557,
           "lon": 20.08414576327257
-        },
-        {
-          "lat": 38.71906552184561,
-          "lon": 22.890793929844932
-        },
-        {
-          "lat": 40.18425802501692,
-          "lon": 22.09378064222687
-        },
-        {
-          "lat": 42.03464921594682,
-          "lon": 23.612761870231775
-        },
-        {
-          "lat": 38.657719420256726,
-          "lon": 23.357450210169414
-        },
-        {
-          "lat": 36.8914895905602,
-          "lon": 23.90608890195717
         }
       ]
     },
@@ -565,7 +508,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -647,26 +590,6 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
-        },
-        {
-          "lat": 34.53650658602524,
-          "lon": 51.50872357386834
-        },
-        {
-          "lat": 29.788215092923195,
-          "lon": 52.06036586617594
-        },
-        {
-          "lat": 31.535998509280965,
-          "lon": 53.88033092181206
-        },
-        {
-          "lat": 32.291035899152405,
-          "lon": 52.377806241935545
-        },
-        {
-          "lat": 32.81624579833512,
-          "lon": 55.56409883790745
         }
       ]
     },
@@ -739,7 +662,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -801,26 +724,6 @@
         {
           "lat": 51.1023088195653,
           "lon": 19.76106626686304
-        },
-        {
-          "lat": 50.76163129503481,
-          "lon": 19.024353967869853
-        },
-        {
-          "lat": 50.25640800764771,
-          "lon": 20.485090922329015
-        },
-        {
-          "lat": 50.27951507766324,
-          "lon": 19.93900006647303
-        },
-        {
-          "lat": 52.72821126406808,
-          "lon": 16.34274847312999
-        },
-        {
-          "lat": 53.57140967915636,
-          "lon": 20.1064498528398
         }
       ]
     },
@@ -893,7 +796,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -935,29 +838,102 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
-        },
-        {
-          "lat": 29.70543966516979,
-          "lon": 31.731139805489484
-        },
-        {
-          "lat": 31.872210198867183,
-          "lon": 33.97021486554765
-        },
-        {
-          "lat": 30.259098132084844,
-          "lon": 35.608834927263395
-        },
-        {
-          "lat": 33.32409579512293,
-          "lon": 33.95328104347067
-        },
-        {
-          "lat": 33.86002521248535,
-          "lon": 37.36008205893684
         }
       ]
+    },
+    {
+      "id": "conflict-finnland",
+      "type": "conflict",
+      "location": {
+        "name": "Finnland",
+        "lat": 61.9241,
+        "lon": 25.7482
+      },
+      "label": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 62.30672159968322,
+          "lon": 27.17858149886541
+        },
+        {
+          "lat": 59.220770335414045,
+          "lon": 24.002133800210697
+        },
+        {
+          "lat": 59.48229835573393,
+          "lon": 27.738715846524045
+        },
+        {
+          "lat": 63.14017111539135,
+          "lon": 27.4764406437975
+        },
+        {
+          "lat": 64.82319201392417,
+          "lon": 24.836392215675534
+        },
+        {
+          "lat": 63.65674915187206,
+          "lon": 25.670649660236588
+        },
+        {
+          "lat": 62.76918940387636,
+          "lon": 23.199192752437245
+        },
+        {
+          "lat": 64.26424177213892,
+          "lon": 24.852290586328902
+        },
+        {
+          "lat": 59.865343346999694,
+          "lon": 24.99410054439518
+        },
+        {
+          "lat": 59.63571420566766,
+          "lon": 23.809951201064735
+        },
+        {
+          "lat": 61.849898525318,
+          "lon": 23.105397755565214
+        },
+        {
+          "lat": 60.072511320789815,
+          "lon": 23.293552488417493
+        },
+        {
+          "lat": 63.34814029714504,
+          "lon": 24.572652686082677
+        },
+        {
+          "lat": 60.61592768317215,
+          "lon": 23.864653793625454
+        },
+        {
+          "lat": 61.96861766168804,
+          "lon": 23.175483882728614
+        }
+      ]
+    },
+    {
+      "id": "protest-argentinien",
+      "type": "protest",
+      "location": {
+        "name": "Argentinien",
+        "lat": -38.4161,
+        "lon": -63.6167
+      },
+      "label": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ],
-  "updated_at": "2026-12-25"
+  "updated_at": "2026-12-26"
 }

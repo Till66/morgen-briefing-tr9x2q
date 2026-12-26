@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:24:16.217004+00:00",
+  "generated_at": "2026-12-26T10:52:03.423519+00:00",
   "categories": [
     {
       "id": "politik",
@@ -44,6 +44,54 @@
     "standard": null
   },
   "articles": [
+    {
+      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+      "summary": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 26 Dec 2026 07:21:22 +0100"
+    },
+    {
+      "title": "Kirchen rufen zu mehr Mitgefühl auf",
+      "summary": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 17:02:39 +0100"
+    },
+    {
+      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+      "summary": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 12:30:37 +0100"
+    },
     {
       "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
       "summary": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
@@ -125,27 +173,11 @@
       "published": "Thu, 24 Dec 2026 00:01:20 +0100"
     },
     {
-      "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-      "summary": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Polen",
-        "lat": 51.9194,
-        "lon": 19.1451
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 18:38:26 +0100"
-    },
-    {
-      "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-      "summary": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
-      "category": "politik",
+      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+      "summary": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "category": "wirtschaft",
       "event_type": "standard",
       "location": {
         "name": null,
@@ -154,23 +186,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 17:42:35 +0100"
-    },
-    {
-      "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
-      "summary": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 14:11:48 +0100"
+      "published": "Sat, 26 Dec 2026 08:31:31 +0100"
     },
     {
       "title": "Harry Potter kehrt zurück - diesmal als Serie",
@@ -285,26 +301,10 @@
       "published": "Wed, 23 Dec 2026 08:36:12 +0100"
     },
     {
-      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-      "summary": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 11:19:38 +0100"
-    },
-    {
-      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "summary": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+      "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "summary": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+      "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -314,23 +314,52 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 11:55:26 +0100"
+      "published": "Sat, 26 Dec 2026 09:38:19 +0100"
     },
     {
-      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-      "summary": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+      "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Gaza",
-        "lat": 31.5,
-        "lon": 34.47
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 07:12:52 +0100"
+      "published": "Fri, 25 Dec 2026 19:09:04 +0100"
+    },
+    {
+      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Finnland",
+        "lat": 61.9241,
+        "lon": 25.7482
+      },
+      "connections": [
+        {
+          "from": {
+            "name": "Finnland",
+            "lat": 61.9241,
+            "lon": 25.7482
+          },
+          "to": {
+            "name": "Russland",
+            "lat": 61.524,
+            "lon": 105.3188
+          }
+        }
+      ],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 15:09:48 +0100"
     },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
@@ -381,55 +410,39 @@
       "published": "Thu, 24 Dec 2026 08:24:37 +0100"
     },
     {
-      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-      "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+      "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 08:39:06 +0100"
-    },
-    {
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "summary": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
+        "name": "Russland",
+        "lat": 61.524,
+        "lon": 105.3188
       },
       "connections": [
         {
           "from": {
-            "name": "Ukraine",
-            "lat": 48.3794,
-            "lon": 31.1656
-          },
-          "to": {
             "name": "Russland",
             "lat": 61.524,
             "lon": 105.3188
+          },
+          "to": {
+            "name": "Kiew",
+            "lat": 50.4501,
+            "lon": 30.5234
           }
         }
       ],
       "chokepoint_lane": null,
-      "published": "Thu, 24 Dec 2026 17:31:03 +0100"
+      "published": "Sat, 26 Dec 2026 10:18:59 +0100"
     },
     {
-      "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-      "summary": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
+      "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+      "summary": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -439,15 +452,15 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 24 Dec 2026 14:02:08 +0100"
+      "published": "Fri, 25 Dec 2026 22:40:36 +0100"
     },
     {
-      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "summary": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+      "summary": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
       "category": "welt",
-      "event_type": "standard",
+      "event_type": "disaster",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -455,23 +468,87 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 09:05:40 +0100"
+      "published": "Sat, 26 Dec 2026 10:03:27 +0100"
     },
     {
-      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-      "summary": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "summary": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
       "category": "welt",
-      "event_type": "standard",
+      "event_type": "protest",
       "location": {
-        "name": "China",
-        "lat": 35.8617,
-        "lon": 104.1954
+        "name": "Argentinien",
+        "lat": -38.4161,
+        "lon": -63.6167
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 08:40:55 +0100"
+      "published": "Sat, 26 Dec 2026 08:49:44 +0100"
+    },
+    {
+      "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "summary": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Chile",
+        "lat": -35.6751,
+        "lon": -71.543
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 26 Dec 2026 03:51:34 +0100"
+    },
+    {
+      "title": "Finnland meldet Luftraumverletzung durch Russland",
+      "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Finnland",
+        "lat": 61.9241,
+        "lon": 25.7482
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 26 Dec 2026 03:51:00 +0100"
+    },
+    {
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "summary": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Österreich",
+        "lat": 47.5162,
+        "lon": 14.5501
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sat, 26 Dec 2026 08:21:56 +0100"
+    },
+    {
+      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
+      "summary": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 20:21:23 +0100"
     },
     {
       "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
@@ -506,90 +583,10 @@
       "published": "Thu, 24 Dec 2026 10:56:52 +0100"
     },
     {
-      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "summary": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-      "category": "welt",
-      "event_type": "protest",
-      "location": {
-        "name": "Frankreich",
-        "lat": 46.2276,
-        "lon": 2.2137
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 18:11:52 +0100"
-    },
-    {
-      "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "summary": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Finnland",
-        "lat": 61.9241,
-        "lon": 25.7482
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 17:13:14 +0100"
-    },
-    {
-      "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-      "summary": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Ungarn",
-        "lat": 47.1625,
-        "lon": 19.5033
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 14:49:48 +0100"
-    },
-    {
-      "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-      "summary": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 12:58:32 +0100"
-    },
-    {
-      "title": "\"Il gigante di Brema\" - Italiener feiern Woltemade mit eigenem Song",
-      "summary": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
+      "title": "Being Uli Hoeneß: Seine komplizierte Beziehung zu Paul Breitner",
+      "summary": "In der Doku-Serie \"Being Uli Hoeneß\" macht Paul Breitner deutlich, was Uli Hoeneß ihm bedeutet – und rührt ihn zu Tränen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "Italien",
-        "lat": 41.8719,
-        "lon": 12.5674
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 12:07:18 +0100"
-    },
-    {
-      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
-      "summary": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+      "url": "https://www.sportschau.de/regional/br/br-innige-freundschaft-und-grosser-bruch-uli-hoeness--paul-breitner-102.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -599,23 +596,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 09:52:44 +0100"
-    },
-    {
-      "title": "Im englischen Frauenfußball bröckelt vor Weihnachten der Lack",
-      "summary": "Sportlich war die Hinrunde in der Women’s Super League wieder ein Erfolg, aber der Zuschauerzuspruch in England geht deutlich zurück. Was sind die Gründe?",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/mehr-frauenfussball/im-englischen-frauenfussball-broeckelt-vor-weihnachten-der-lack,womens-super-league-in-england-klagt-ueber-zuschauerrueckggang-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 15:10:58 +0100"
+      "published": "Fri, 25 Dec 2026 18:18:21 +0100"
     },
     {
       "title": "Borussia Dortmund in der Einzelkritik: Kobel glänzt, Ryerson enttäuscht",
@@ -634,7 +615,7 @@
       "published": "Fri, 25 Dec 2026 11:52:26 +0100"
     },
     {
-      "title": "Eintracht Frankfurts turbulentes 2026 - Vom Volldesaster zur Wiedergeburt",
+      "title": "Eintracht Frankfurts turbulentes 2026 - vom Volldesaster zur Wiedergeburt",
       "summary": "Vier Trainer, ein alter Bekannter und angeblich auch Haie: Eintracht Frankfurt hat ein Jahr voller Irrungen und Wirrungen hinter sich. Auf die Turbulenzen um Albert Riera folgte ein versöhnlicher Ausklang.",
       "source": "Aktuelle Sportmeldungen ",
       "url": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
@@ -682,10 +663,10 @@
       "published": "Thu, 24 Dec 2026 14:43:00 +0100"
     },
     {
-      "title": "Neue für Klopp? Die Bundesliga strotzt vor deutschen Talenten",
-      "summary": "Erst Younes Ebnoutalib und Wael Mohya, bald vielleicht Mick Schmetgens und Francis Onyeka: Jürgen Klopp schöpft in der Bundesliga aus einem größeren Talentpool als gedacht.",
+      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
+      "summary": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
+      "url": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -695,7 +676,39 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 22 Dec 2026 17:22:24 +0100"
+      "published": "Fri, 25 Dec 2026 09:52:44 +0100"
+    },
+    {
+      "title": "\"Il gigante di Brema\" - Italiener feiern Woltemade mit eigenem Song",
+      "summary": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Italien",
+        "lat": 41.8719,
+        "lon": 12.5674
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 12:07:18 +0100"
+    },
+    {
+      "title": "Im englischen Frauenfußball bröckelt vor Weihnachten der Lack",
+      "summary": "Sportlich war die Hinrunde in der Women’s Super League wieder ein Erfolg, aber der Zuschauerzuspruch in England geht deutlich zurück. Was sind die Gründe?",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/fussball/mehr-frauenfussball/im-englischen-frauenfussball-broeckelt-vor-weihnachten-der-lack,womens-super-league-in-england-klagt-ueber-zuschauerrueckggang-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 23 Dec 2026 15:10:58 +0100"
     }
   ],
   "crises": [
@@ -707,9 +720,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+      "label": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -914,7 +927,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
     },
     {
       "id": "conflict-russland",
@@ -924,11 +937,11 @@
         "lat": 61.524,
         "lon": 105.3188
       },
-      "label": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "label": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
-      "intensity": 2,
+      "last_seen": "2026-12-26",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1010,63 +1023,26 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        }
-      ]
-    },
-    {
-      "id": "conflict-gro-britannien",
-      "type": "conflict",
-      "location": {
-        "name": "Großbritannien",
-        "lat": 55.3781,
-        "lon": -3.436
-      },
-      "label": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-19",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 53.65903687521316,
-          "lon": -1.5086364266762131
         },
         {
-          "lat": 55.47126346028195,
-          "lon": -4.931690400827604
+          "lat": 60.550484926703035,
+          "lon": 103.69942325757476
         },
         {
-          "lat": 57.77929181931978,
-          "lon": -4.561105853221637
+          "lat": 61.63667356367611,
+          "lon": 104.9261489167279
         },
         {
-          "lat": 57.018381904637884,
-          "lon": -5.890569316807801
+          "lat": 58.643891106644624,
+          "lon": 103.74914459683819
         },
         {
-          "lat": 55.948029529812636,
-          "lon": -5.66629593220686
+          "lat": 64.20791109157445,
+          "lon": 106.40524031828419
         },
         {
-          "lat": 52.887441356928775,
-          "lon": -1.9368770338028851
-        },
-        {
-          "lat": 55.130459543636526,
-          "lon": -3.4259692723969857
-        },
-        {
-          "lat": 53.56235473179302,
-          "lon": -1.7909553596775407
-        },
-        {
-          "lat": 56.40592195900284,
-          "lon": -2.989466246126561
-        },
-        {
-          "lat": 56.303697043224986,
-          "lon": -2.4428100965597688
+          "lat": 62.15599283174053,
+          "lon": 106.21990910076208
         }
       ]
     },
@@ -1155,7 +1131,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-25",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -1171,7 +1147,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1213,26 +1189,6 @@
         {
           "lat": 38.45403798989557,
           "lon": 20.08414576327257
-        },
-        {
-          "lat": 38.71906552184561,
-          "lon": 22.890793929844932
-        },
-        {
-          "lat": 40.18425802501692,
-          "lon": 22.09378064222687
-        },
-        {
-          "lat": 42.03464921594682,
-          "lon": 23.612761870231775
-        },
-        {
-          "lat": 38.657719420256726,
-          "lon": 23.357450210169414
-        },
-        {
-          "lat": 36.8914895905602,
-          "lon": 23.90608890195717
         }
       ]
     },
@@ -1264,7 +1220,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1346,26 +1302,6 @@
         {
           "lat": 30.222955083649946,
           "lon": 52.005883823839454
-        },
-        {
-          "lat": 34.53650658602524,
-          "lon": 51.50872357386834
-        },
-        {
-          "lat": 29.788215092923195,
-          "lon": 52.06036586617594
-        },
-        {
-          "lat": 31.535998509280965,
-          "lon": 53.88033092181206
-        },
-        {
-          "lat": 32.291035899152405,
-          "lon": 52.377806241935545
-        },
-        {
-          "lat": 32.81624579833512,
-          "lon": 55.56409883790745
         }
       ]
     },
@@ -1438,7 +1374,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1500,26 +1436,6 @@
         {
           "lat": 51.1023088195653,
           "lon": 19.76106626686304
-        },
-        {
-          "lat": 50.76163129503481,
-          "lon": 19.024353967869853
-        },
-        {
-          "lat": 50.25640800764771,
-          "lon": 20.485090922329015
-        },
-        {
-          "lat": 50.27951507766324,
-          "lon": 19.93900006647303
-        },
-        {
-          "lat": 52.72821126406808,
-          "lon": 16.34274847312999
-        },
-        {
-          "lat": 53.57140967915636,
-          "lon": 20.1064498528398
         }
       ]
     },
@@ -1592,7 +1508,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1634,28 +1550,101 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
-        },
-        {
-          "lat": 29.70543966516979,
-          "lon": 31.731139805489484
-        },
-        {
-          "lat": 31.872210198867183,
-          "lon": 33.97021486554765
-        },
-        {
-          "lat": 30.259098132084844,
-          "lon": 35.608834927263395
-        },
-        {
-          "lat": 33.32409579512293,
-          "lon": 33.95328104347067
-        },
-        {
-          "lat": 33.86002521248535,
-          "lon": 37.36008205893684
         }
       ]
+    },
+    {
+      "id": "conflict-finnland",
+      "type": "conflict",
+      "location": {
+        "name": "Finnland",
+        "lat": 61.9241,
+        "lon": 25.7482
+      },
+      "label": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 62.30672159968322,
+          "lon": 27.17858149886541
+        },
+        {
+          "lat": 59.220770335414045,
+          "lon": 24.002133800210697
+        },
+        {
+          "lat": 59.48229835573393,
+          "lon": 27.738715846524045
+        },
+        {
+          "lat": 63.14017111539135,
+          "lon": 27.4764406437975
+        },
+        {
+          "lat": 64.82319201392417,
+          "lon": 24.836392215675534
+        },
+        {
+          "lat": 63.65674915187206,
+          "lon": 25.670649660236588
+        },
+        {
+          "lat": 62.76918940387636,
+          "lon": 23.199192752437245
+        },
+        {
+          "lat": 64.26424177213892,
+          "lon": 24.852290586328902
+        },
+        {
+          "lat": 59.865343346999694,
+          "lon": 24.99410054439518
+        },
+        {
+          "lat": 59.63571420566766,
+          "lon": 23.809951201064735
+        },
+        {
+          "lat": 61.849898525318,
+          "lon": 23.105397755565214
+        },
+        {
+          "lat": 60.072511320789815,
+          "lon": 23.293552488417493
+        },
+        {
+          "lat": 63.34814029714504,
+          "lon": 24.572652686082677
+        },
+        {
+          "lat": 60.61592768317215,
+          "lon": 23.864653793625454
+        },
+        {
+          "lat": 61.96861766168804,
+          "lon": 23.175483882728614
+        }
+      ]
+    },
+    {
+      "id": "protest-argentinien",
+      "type": "protest",
+      "location": {
+        "name": "Argentinien",
+        "lat": -38.4161,
+        "lon": -63.6167
+      },
+      "label": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ]
 }
