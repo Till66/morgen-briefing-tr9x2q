@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+      "label": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
     },
     {
       "id": "conflict-russland",
@@ -229,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-26",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -311,101 +311,8 @@
         {
           "lat": 61.854176447827875,
           "lon": 107.23642564585488
-        },
-        {
-          "lat": 60.550484926703035,
-          "lon": 103.69942325757476
-        },
-        {
-          "lat": 61.63667356367611,
-          "lon": 104.9261489167279
-        },
-        {
-          "lat": 58.643891106644624,
-          "lon": 103.74914459683819
-        },
-        {
-          "lat": 64.20791109157445,
-          "lon": 106.40524031828419
-        },
-        {
-          "lat": 62.15599283174053,
-          "lon": 106.21990910076208
         }
       ]
-    },
-    {
-      "id": "conflict-australien",
-      "type": "conflict",
-      "location": {
-        "name": "Australien",
-        "lat": -25.2744,
-        "lon": 133.7751
-      },
-      "label": "Neue Welle von Cyberangriffen in Australien",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": -26.06847831183497,
-          "lon": 131.26621256992703
-        },
-        {
-          "lat": -25.20044122053041,
-          "lon": 136.45923723811603
-        },
-        {
-          "lat": -26.530159141933115,
-          "lon": 134.8650251727597
-        },
-        {
-          "lat": -23.8160379928453,
-          "lon": 133.0675274034548
-        },
-        {
-          "lat": -27.978390812344475,
-          "lon": 134.30052198298625
-        },
-        {
-          "lat": -23.85133420946061,
-          "lon": 136.36788099927884
-        },
-        {
-          "lat": -26.576271541026482,
-          "lon": 135.69271482621488
-        },
-        {
-          "lat": -26.31117514475695,
-          "lon": 131.3089687097034
-        },
-        {
-          "lat": -23.76698851341265,
-          "lon": 134.63236303138243
-        },
-        {
-          "lat": -27.08672426986385,
-          "lon": 136.26738489992496
-        }
-      ]
-    },
-    {
-      "id": "protest-israel",
-      "type": "protest",
-      "location": {
-        "name": "Israel",
-        "lat": 31.0461,
-        "lon": 34.8516
-      },
-      "label": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "protest-frankreich",
@@ -418,8 +325,8 @@
       "label": "Präsidentschaftswahl in Frankreich vorverlegt",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-25",
-      "intensity": 3,
+      "last_seen": "2026-12-27",
+      "intensity": 4,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -508,7 +415,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -570,26 +477,6 @@
         {
           "lat": 35.299067077652914,
           "lon": 53.862193762981846
-        },
-        {
-          "lat": 35.12243445535492,
-          "lon": 56.26643792708089
-        },
-        {
-          "lat": 32.26638421062307,
-          "lon": 52.70885998096058
-        },
-        {
-          "lat": 33.90225158269349,
-          "lon": 54.011027908178754
-        },
-        {
-          "lat": 33.23949674790958,
-          "lon": 51.214738362975126
-        },
-        {
-          "lat": 30.222955083649946,
-          "lon": 52.005883823839454
         }
       ]
     },
@@ -601,11 +488,11 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+      "label": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "intensity": 0,
+      "last_seen": "2026-12-27",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -647,6 +534,26 @@
         {
           "lat": 39.92862994129249,
           "lon": -95.11059597547076
+        },
+        {
+          "lat": 38.43736073385141,
+          "lon": -98.65380752814453
+        },
+        {
+          "lat": 39.92925566154026,
+          "lon": -96.39854146144448
+        },
+        {
+          "lat": 36.972966781580354,
+          "lon": -94.59677147241362
+        },
+        {
+          "lat": 35.98751382809051,
+          "lon": -93.14693743916052
+        },
+        {
+          "lat": 37.152688269308236,
+          "lon": -97.57292459676472
         }
       ]
     },
@@ -662,7 +569,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -704,26 +611,6 @@
         {
           "lat": 54.68723291757289,
           "lon": 18.97683596971476
-        },
-        {
-          "lat": 51.86856870606811,
-          "lon": 21.599171076925394
-        },
-        {
-          "lat": 49.301530560554134,
-          "lon": 16.365495189761276
-        },
-        {
-          "lat": 51.09892038212203,
-          "lon": 21.525218514732487
-        },
-        {
-          "lat": 53.701662015338584,
-          "lon": 18.48578713717644
-        },
-        {
-          "lat": 51.1023088195653,
-          "lon": 19.76106626686304
         }
       ]
     },
@@ -852,8 +739,8 @@
       "label": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "intensity": 1,
+      "last_seen": "2026-12-27",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -915,6 +802,26 @@
         {
           "lat": 61.96861766168804,
           "lon": 23.175483882728614
+        },
+        {
+          "lat": 64.59706843176544,
+          "lon": 24.32440611404446
+        },
+        {
+          "lat": 59.030616416675066,
+          "lon": 25.430342449236043
+        },
+        {
+          "lat": 61.83805976741658,
+          "lon": 22.988719257784012
+        },
+        {
+          "lat": 59.11085439622877,
+          "lon": 26.74884851623044
+        },
+        {
+          "lat": 61.92933315812583,
+          "lon": 27.38997603196394
         }
       ]
     },
@@ -930,10 +837,87 @@
       "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": []
+    },
+    {
+      "id": "conflict-israel",
+      "type": "conflict",
+      "location": {
+        "name": "Israel",
+        "lat": 31.0461,
+        "lon": 34.8516
+      },
+      "label": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 33.66674323612038,
+          "lon": 35.19046252887055
+        },
+        {
+          "lat": 31.184756386439375,
+          "lon": 32.58215950010441
+        },
+        {
+          "lat": 32.43053201323609,
+          "lon": 34.225987581919874
+        },
+        {
+          "lat": 29.83770240939623,
+          "lon": 36.90332819808398
+        },
+        {
+          "lat": 29.223870797437467,
+          "lon": 35.960042034597606
+        },
+        {
+          "lat": 32.15285766321522,
+          "lon": 36.87970884989521
+        },
+        {
+          "lat": 32.065266119866806,
+          "lon": 34.76072980048664
+        },
+        {
+          "lat": 33.95746345265232,
+          "lon": 35.91208745942779
+        },
+        {
+          "lat": 29.576879213535314,
+          "lon": 36.828758643998476
+        },
+        {
+          "lat": 32.885738951895675,
+          "lon": 37.37357189804212
+        },
+        {
+          "lat": 33.667045385569,
+          "lon": 33.15317554738726
+        },
+        {
+          "lat": 29.549608924856667,
+          "lon": 34.40519982712045
+        },
+        {
+          "lat": 32.82189403034779,
+          "lon": 36.296864544441654
+        },
+        {
+          "lat": 33.22593395540617,
+          "lon": 36.612669738017644
+        },
+        {
+          "lat": 33.23906464817435,
+          "lon": 36.00755101522187
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-26"
+  "updated_at": "2026-12-27"
 }
