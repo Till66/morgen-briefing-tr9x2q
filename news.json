@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:00:07.592759+00:00",
+  "generated_at": "2026-12-28T12:53:36.544918+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,6 +45,102 @@
   },
   "articles": [
     {
+      "title": "Was ist beim Böllern erlaubt - und was nicht?",
+      "summary": "Morgen startet der Verkauf von Pyrotechnik für den Privatgebrauch. Welches Feuerwerk erlaubt ist, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 12:46:10 +0100"
+    },
+    {
+      "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+      "summary": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 08:54:52 +0100"
+    },
+    {
+      "title": "Krankenhausreform aus Sicht der Kassen wirkungslos",
+      "summary": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 08:04:18 +0100"
+    },
+    {
+      "title": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
+      "summary": "Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 06:29:22 +0100"
+    },
+    {
+      "title": "Noch schnell tanken vor dem Jahreswechsel?",
+      "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 27 Dec 2026 15:45:22 +0100"
+    },
+    {
+      "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+      "summary": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 27 Dec 2026 12:02:27 +0100"
+    },
+    {
       "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
       "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
       "source": "Aktuelle Nachrichten aus Deutschland",
@@ -77,106 +173,10 @@
       "published": "Sun, 27 Dec 2026 08:45:16 +0100"
     },
     {
-      "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
-      "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 17:33:47 +0100"
-    },
-    {
-      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-      "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "Damaskus",
-        "lat": 33.5138,
-        "lon": 36.2765
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 16:45:43 +0100"
-    },
-    {
-      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-      "summary": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 07:21:22 +0100"
-    },
-    {
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "summary": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 17:02:39 +0100"
-    },
-    {
-      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-      "summary": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 12:30:37 +0100"
-    },
-    {
-      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-      "summary": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 09:23:47 +0100"
-    },
-    {
-      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "summary": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+      "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+      "summary": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -186,13 +186,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 08:31:31 +0100"
+      "published": "Mon, 28 Dec 2026 13:23:34 +0100"
     },
     {
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+      "title": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
+      "summary": "Die deutsche Wirtschaft blickt überwiegend positiv ins neue Jahr - das zeigt eine Befragung des Forschungsinstituts IW. Allerdings rechnen die Wirtschaftsverbände mit weniger Investitionen und Arbeitsplätzen. Von David Zajonz.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+      "category": "wirtschaft",
+      "event_type": "trade",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 10:01:33 +0100"
+    },
+    {
+      "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+      "summary": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -202,13 +218,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 08:17:33 +0100"
+      "published": "Mon, 28 Dec 2026 11:09:19 +0100"
     },
     {
-      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-      "summary": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+      "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+      "summary": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+      "category": "wirtschaft",
+      "event_type": "trade",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 27 Dec 2026 14:59:27 +0100"
+    },
+    {
+      "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+      "summary": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -218,29 +250,42 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Thu, 24 Dec 2026 11:15:40 +0100"
+      "published": "Mon, 28 Dec 2026 07:46:58 +0100"
     },
     {
-      "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-      "summary": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
+      "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+      "summary": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
       "category": "wirtschaft",
-      "event_type": "standard",
+      "event_type": "trade",
       "location": {
-        "name": "Tschechien",
-        "lat": 49.8175,
-        "lon": 15.473
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
       },
-      "connections": [],
+      "connections": [
+        {
+          "from": {
+            "name": "Deutschland",
+            "lat": 51.1657,
+            "lon": 10.4515
+          },
+          "to": {
+            "name": "Ukraine",
+            "lat": 48.3794,
+            "lon": 31.1656
+          }
+        }
+      ],
       "chokepoint_lane": null,
-      "published": "Thu, 24 Dec 2026 08:31:18 +0100"
+      "published": "Mon, 28 Dec 2026 08:54:52 +0100"
     },
     {
-      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "summary": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
+      "title": "Krankenhausreform aus Sicht der Kassen wirkungslos",
+      "summary": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -250,15 +295,15 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 15:16:50 +0100"
+      "published": "Mon, 28 Dec 2026 08:04:18 +0100"
     },
     {
-      "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-      "summary": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "summary": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
       "category": "wirtschaft",
-      "event_type": "standard",
+      "event_type": "trade",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -266,45 +311,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 11:55:17 +0100"
+      "published": "Sun, 27 Dec 2026 17:28:14 +0100"
     },
     {
-      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 09:53:41 +0100"
-    },
-    {
-      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-      "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 08:36:12 +0100"
-    },
-    {
-      "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-      "summary": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+      "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+      "summary": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -312,41 +325,99 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "connections": [],
+      "connections": [
+        {
+          "from": {
+            "name": "USA",
+            "lat": 37.0902,
+            "lon": -95.7129
+          },
+          "to": {
+            "name": "Washington",
+            "lat": 38.9072,
+            "lon": -77.0369
+          }
+        }
+      ],
       "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 10:38:33 +0100"
+      "published": "Mon, 28 Dec 2026 13:20:38 +0100"
     },
     {
-      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-      "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+      "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+      "summary": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
       },
-      "connections": [],
+      "connections": [
+        {
+          "from": {
+            "name": "USA",
+            "lat": 37.0902,
+            "lon": -95.7129
+          },
+          "to": {
+            "name": "Washington",
+            "lat": 38.9072,
+            "lon": -77.0369
+          }
+        }
+      ],
       "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 02:45:48 +0100"
+      "published": "Mon, 28 Dec 2026 12:53:56 +0100"
     },
     {
-      "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-      "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+      "title": "Fragen und Antworten zur Lage in Kuba",
+      "summary": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Israel",
-        "lat": 31.0461,
-        "lon": 34.8516
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 11:11:58 +0100"
+      "published": "Mon, 28 Dec 2026 11:30:29 +0100"
+    },
+    {
+      "title": "Viele Tote bei Angriff auf Kirche in Mosambik",
+      "summary": "Im Norden Mosambiks gibt es immer wieder Angriffe islamistischer Terroristen. Hunderttausende sind deshalb auf der Flucht. Jüngst sind in dem südostafrikanischen Land nun 34 Christen ermordet worden.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 10:14:03 +0100"
+    },
+    {
+      "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+      "summary": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 12:22:49 +0100"
     },
     {
       "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
@@ -365,41 +436,44 @@
       "published": "Fri, 25 Dec 2026 19:09:04 +0100"
     },
     {
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+      "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+      "summary": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Finnland",
-        "lat": 61.9241,
-        "lon": 25.7482
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
       },
-      "connections": [
-        {
-          "from": {
-            "name": "Finnland",
-            "lat": 61.9241,
-            "lon": 25.7482
-          },
-          "to": {
-            "name": "Russland",
-            "lat": 61.524,
-            "lon": 105.3188
-          }
-        }
-      ],
+      "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 15:09:48 +0100"
+      "published": "Sun, 27 Dec 2026 21:12:12 +0100"
     },
     {
-      "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-      "summary": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
+      "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+      "summary": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
       "category": "konflikte",
       "event_type": "conflict",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 27 Dec 2026 10:38:33 +0100"
+    },
+    {
+      "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
+      "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -407,31 +481,15 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 12:27:32 +0100"
+      "published": "Mon, 28 Dec 2026 03:05:24 +0100"
     },
     {
-      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-      "summary": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+      "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.3794,
-        "lon": 31.1656
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 07:40:54 +0100"
-    },
-    {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "summary": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
         "name": null,
         "lat": 51.1657,
@@ -439,7 +497,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 09:33:08 +0100"
+      "published": "Mon, 28 Dec 2026 00:36:34 +0100"
     },
     {
       "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
@@ -456,22 +514,6 @@
       "connections": [],
       "chokepoint_lane": null,
       "published": "Sun, 27 Dec 2026 05:03:54 +0100"
-    },
-    {
-      "title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
-      "summary": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
-      "category": "welt",
-      "event_type": "disaster",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 04:51:34 +0100"
     },
     {
       "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
@@ -506,6 +548,22 @@
       "published": "Fri, 25 Dec 2026 20:21:23 +0100"
     },
     {
+      "title": "Finnland: \"Höchstwahrscheinlich\" Marschflugkörper aus Russland abgeschossen",
+      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um einen russischen Marschflugkörper. Der russische Botschafter wurde einbestellt.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russischer-marschflugkoerper-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Finnland",
+        "lat": 61.9241,
+        "lon": 25.7482
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Fri, 25 Dec 2026 15:09:48 +0100"
+    },
+    {
       "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
       "summary": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
       "source": "Internationale Nachrichten aus aller Welt",
@@ -538,42 +596,10 @@
       "published": "Thu, 24 Dec 2026 10:56:52 +0100"
     },
     {
-      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "summary": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-      "category": "welt",
-      "event_type": "protest",
-      "location": {
-        "name": "Frankreich",
-        "lat": 46.2276,
-        "lon": 2.2137
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 18:11:52 +0100"
-    },
-    {
-      "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "summary": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Finnland",
-        "lat": 61.9241,
-        "lon": 25.7482
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 23 Dec 2026 17:13:14 +0100"
-    },
-    {
-      "title": "Auf den Titelrausch folgt die große Krise",
-      "summary": "Meisterschaft, Pokalsieg, Harry Kanes Ballon d'Or und spektakuläre Europapokalabende: Der FC Bayern feierte 2026 große Erfolge. Doch zum Jahresende steht Trainer Vincent Kompany vor seiner bislang schwierigsten Aufgabe.",
+      "title": "Marco Odermatt schreibt in Bormio Geschichte - Simon Jocher zeigt auf",
+      "summary": "Marco Odermatt triumphiert erstmals in seiner Karriere in einer Weltcup-Abfahrt in Bormio. Auch DSV-Abfahrer Simon Jocher wusste zu überzeugen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-fc-bayern-2026-auf-den-titelrausch-folgt-die-grosse-krise-108.html",
+      "url": "https://www.sportschau.de/wintersport/ski-alpin/marco-odermatt-sieg-bormio-abfahrt-simon-jocher-ueberzeugt,ski-alpin-abfahrt-bormio-weltcup-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -583,13 +609,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 09:23:57 +0100"
+      "published": "Mon, 28 Dec 2026 13:06:45 +0100"
     },
     {
-      "title": "Manchester City trotzt nächstem Patzer von Donnarumma",
-      "summary": "Gianluigi Donnarumma beschert Manchester City ein immer größer werdendes Torhüterproblem - aber dank seiner Vorderleute stimmte auch bei Newcastle United das Ergebnis.",
+      "title": "Endlich Vierschanzentournee: Skispringerinnen schreiben Geschichte",
+      "summary": "Die Skispringerinnen haben gekämpft, jetzt starten sie in ihre erste Vierschanzentournee und schreiben Geschichte. Es herrscht Vorfreude, aber noch keine Gleichberechtigung.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/premier-league/man-city-trotzt-naechstem-patzer-von-donnarumma,spielbericht-newcastle-man-city-100.html",
+      "url": "https://www.sportschau.de/wintersport/skispringen/endlich-vierschanzentournee-skispringerinnen-schreiben-geschichte,vierschanzentournee-vorschau-frauen-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -599,13 +625,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 09:19:10 +0100"
+      "published": "Sun, 27 Dec 2026 16:58:05 +0100"
     },
     {
-      "title": "Wirtz nur Joker - Auch FC Liverpool kann Hull City nicht knacken",
-      "summary": "Jetzt weiß auch der FC Liverpool, wie schwer Hull City zu bezwingen ist. Mit einem angeschlagenen Florian Wirtz haben es die \"Reds\" nicht geschafft, dem Aufsteiger die erste Heimniederlage zu bescheren.",
+      "title": "So läuft der Wintersport bis ins neue Jahr in der Sportschau",
+      "summary": "Vor dem Jahreswechsel steht Ski Alpin in Bormio und Gosau auf dem Programm. Außerdem startet die Vierschanzentournee. Alle Highlights im Überblick.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/premier-league/auch-liverpool-kann-hulls-heimkoenige-nicht-knacken,spielbericht-hull-liverpool-100.html",
+      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -615,13 +641,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 21:17:59 +0100"
+      "published": "Mon, 28 Dec 2026 08:59:22 +0100"
     },
     {
-      "title": "\"Boxing Day\" - Brighton macht Druck auf Giganten der Premier League",
-      "summary": "Hat Brighton & Hove Albion sogar das Zeug zum Titel? Diese Frage stellt sich spätestens seit dem nächsten eindrucksvollen Auftritt des Teams von Trainer Fabian Hürzeler am \"Boxing Day\".",
+      "title": "\"Es macht Megaspaß\" - Stimmung soll Skispringer tragen",
+      "summary": "Was macht man als Leistungssportler, wenn die Leistung nicht richtig passt? Trainieren und auf den Schub eines Großereignisses hoffen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/fussball/premier-league/boxing-day-brighton-macht-druck-auf-englands-giganten,spielbericht-fulham-brighton-100.html",
+      "url": "https://www.sportschau.de/wintersport/skispringen/es-macht-megaspass-stimmung-soll-skispringer-tragen,vierschanzentournee-deutsche-maenner-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -631,29 +657,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 23:01:34 +0100"
+      "published": "Sun, 27 Dec 2026 20:00:27 +0100"
     },
     {
-      "title": "Vozinha, Lopes Cabral, Kalajdzic - was aus den WM-Helden wurde",
-      "summary": "Kapverde-König Vozinha, Argentinien-Schocker Sidny Lopes Cabral, Sasa Kalajdzic nach drei Kreuzbandrissen oder Orlando Gill, der Deutschland in ein Tränental stürzte - was wurde aus all diesen WM-Helden?",
+      "title": "Darts-WM: Schindler mit historischem Neundarter ins Achtelfinale",
+      "summary": "Der erste deutsche Neundarter bei der Darts-WM ist perfekt: Martin Schindler hat im Londoner Alexandra Palace eine begeisternde Partie gespielt und ist ins Achtelfinale eingezogen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.tagesschau.de/sport/vozinha-gill-kalajdzic-was-aus-wm-helden-wurde,wm-was-aus-den-helden-wurde-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "Argentinien",
-        "lat": -38.4161,
-        "lon": -63.6167
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sat, 26 Dec 2026 21:13:06 +0100"
-    },
-    {
-      "title": "Being Uli Hoeneß: Seine komplizierte Beziehung zu Paul Breitner",
-      "summary": "In der Doku-Serie \"Being Uli Hoeneß\" macht Paul Breitner deutlich, was Uli Hoeneß ihm bedeutet – und rührt ihn zu Tränen.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/br/br-innige-freundschaft-und-grosser-bruch-uli-hoeness--paul-breitner-102.html",
+      "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -663,39 +673,55 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 18:18:21 +0100"
+      "published": "Sun, 27 Dec 2026 22:19:25 +0100"
     },
     {
-      "title": "Türkei schreibt neues Handball-Kapitel",
-      "summary": "Dank einer Wildcard feiert die Türkei ihr WM-Debüt. Für sie soll es der Beginn eines neuen Kapitels werden.",
+      "title": "Darts-WM: Beau Greaves als erste Frau im Achtelfinale",
+      "summary": "Ausnahmespielerin Beau Greaves hat bei der Darts-WM Geschichte geschrieben. Als erste Frau überhaupt erreichte die 22 Jahre alte Engländerin das Achtelfinale der PDC-Weltmeisterschaft.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/handball/wm/tuerkei-schreibt-neues-handball-kapitel,handballwm-tuerkei-100.html",
+      "url": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html",
       "category": "sport",
-      "event_type": "standard",
+      "event_type": "celebration",
       "location": {
-        "name": "Türkei",
-        "lat": 38.9637,
-        "lon": 35.2433
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 09:50:22 +0100"
-    },
-    {
-      "title": "Spielplan, Orte, Zeiten: Alles zur Handball-WM 2027",
-      "summary": "Die Handball-WM 2027 beginnt am 13. Januar. Kann Gastgeber Deutschland die dänischen Seriensieger entthronen? Die wichtigsten Infos zum Turnier im Überblick.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/handball/wm/das-wichtigste-zur-handball-wm-2027-deutschland,handball-wm-2027-faq-modus-spielplan-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
+        "name": null,
         "lat": 51.1657,
         "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Mon, 14 Dec 2026 12:28:26 +0100"
+      "published": "Sun, 27 Dec 2026 23:22:54 +0100"
+    },
+    {
+      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "summary": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Sun, 27 Dec 2026 23:05:43 +0100"
+    },
+    {
+      "title": "Thiounes Werder-Rückblick: \"Fühlte sich nach langsamem Ertrinken an\"",
+      "summary": "Für Werder Bremen war 2026 ein aufregendes, mitreißendes, teils niederschmetterndes Jahr - und Daniel Thioune hat es fast komplett mitbestimmt. Der Werder-Coach über Höhen und Tiefen.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/regional/rb/rb-thiounes-werder-rueckblick-fuehlte-sich-nach-langsamem-ertrinken-an-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Mon, 28 Dec 2026 12:25:27 +0100"
     }
   ],
   "crises": [
@@ -710,7 +736,7 @@
       "label": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
       "first_seen": "2026-07-11",
       "last_seen": "2026-12-27",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -892,26 +918,6 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
-        },
-        {
-          "lat": 47.2410417403942,
-          "lon": 29.61412063093533
-        },
-        {
-          "lat": 45.75347750458784,
-          "lon": 32.04224714080203
-        },
-        {
-          "lat": 47.48508185572179,
-          "lon": 29.96273554535926
-        },
-        {
-          "lat": 50.457943303319844,
-          "lon": 28.654934935902
-        },
-        {
-          "lat": 45.48967851656784,
-          "lon": 31.095251176307737
         }
       ],
       "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
@@ -928,7 +934,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-26",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -990,26 +996,6 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
-        },
-        {
-          "lat": 63.89170750753761,
-          "lon": 104.64065720566703
-        },
-        {
-          "lat": 58.75218127512657,
-          "lon": 106.68996853296085
-        },
-        {
-          "lat": 61.014012417195836,
-          "lon": 107.59616221004215
-        },
-        {
-          "lat": 59.25291085239335,
-          "lon": 106.21855336145138
-        },
-        {
-          "lat": 61.854176447827875,
-          "lon": 107.23642564585488
         }
       ]
     },
@@ -1025,7 +1011,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-27",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -1087,22 +1073,6 @@
       ]
     },
     {
-      "id": "protest-beirut",
-      "type": "protest",
-      "location": {
-        "name": "Beirut",
-        "lat": 33.8938,
-        "lon": 35.5018
-      },
-      "label": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
-    },
-    {
       "id": "conflict-iran",
       "type": "conflict",
       "location": {
@@ -1114,7 +1084,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1156,26 +1126,6 @@
         {
           "lat": 35.17946601838571,
           "lon": 51.50571259168576
-        },
-        {
-          "lat": 30.746069227642515,
-          "lon": 54.36580543530309
-        },
-        {
-          "lat": 29.635537402277357,
-          "lon": 51.546781450162364
-        },
-        {
-          "lat": 29.491322623105212,
-          "lon": 51.383612127123314
-        },
-        {
-          "lat": 34.96524126722844,
-          "lon": 52.81293564610485
-        },
-        {
-          "lat": 35.299067077652914,
-          "lon": 53.862193762981846
         }
       ]
     },
@@ -1190,8 +1140,8 @@
       "label": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27",
-      "intensity": 1,
+      "last_seen": "2026-12-28",
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1253,6 +1203,106 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
+        },
+        {
+          "lat": 34.116119926358834,
+          "lon": -93.2073491890479
+        },
+        {
+          "lat": 39.004944855583354,
+          "lon": -94.7579894185447
+        },
+        {
+          "lat": 39.89036589951706,
+          "lon": -94.34687975210892
+        },
+        {
+          "lat": 38.00759246619805,
+          "lon": -98.6588583219015
+        },
+        {
+          "lat": 34.517970304127545,
+          "lon": -93.35953343984788
+        },
+        {
+          "lat": 39.21289723441515,
+          "lon": -95.3185407491224
+        },
+        {
+          "lat": 34.85938201632081,
+          "lon": -98.08926331314602
+        },
+        {
+          "lat": 36.48879791435269,
+          "lon": -96.03788115844209
+        },
+        {
+          "lat": 37.97230655513269,
+          "lon": -93.49135820988958
+        },
+        {
+          "lat": 35.67827396692878,
+          "lon": -95.01808241792573
+        },
+        {
+          "lat": 37.912293099314276,
+          "lon": -92.94674763864657
+        },
+        {
+          "lat": 34.091124287829764,
+          "lon": -93.97216174578706
+        },
+        {
+          "lat": 38.516843244090175,
+          "lon": -93.15389588562758
+        },
+        {
+          "lat": 37.95085245789026,
+          "lon": -95.99543142612114
+        },
+        {
+          "lat": 39.36966268424379,
+          "lon": -98.28475842366234
+        },
+        {
+          "lat": 38.3697643560308,
+          "lon": -97.89607526559885
+        },
+        {
+          "lat": 36.35301957939799,
+          "lon": -96.42129793461105
+        },
+        {
+          "lat": 34.82961812122693,
+          "lon": -98.41133620753345
+        },
+        {
+          "lat": 35.57143333823896,
+          "lon": -97.90946640924435
+        },
+        {
+          "lat": 34.88158078978085,
+          "lon": -93.37189557915028
+        },
+        {
+          "lat": 35.45554713706127,
+          "lon": -97.73926851673629
+        },
+        {
+          "lat": 34.2282419028313,
+          "lon": -93.11416115372434
+        },
+        {
+          "lat": 37.212055023578245,
+          "lon": -95.10445200132904
+        },
+        {
+          "lat": 39.680696771407895,
+          "lon": -93.01773723299225
+        },
+        {
+          "lat": 35.60809005368899,
+          "lon": -93.91632261325648
         }
       ]
     },
@@ -1439,7 +1489,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1501,26 +1551,6 @@
         {
           "lat": 61.96861766168804,
           "lon": 23.175483882728614
-        },
-        {
-          "lat": 64.59706843176544,
-          "lon": 24.32440611404446
-        },
-        {
-          "lat": 59.030616416675066,
-          "lon": 25.430342449236043
-        },
-        {
-          "lat": 61.83805976741658,
-          "lon": 22.988719257784012
-        },
-        {
-          "lat": 59.11085439622877,
-          "lon": 26.74884851623044
-        },
-        {
-          "lat": 61.92933315812583,
-          "lon": 27.38997603196394
         }
       ]
     },
@@ -1552,7 +1582,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1594,26 +1624,6 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        },
-        {
-          "lat": 33.667045385569,
-          "lon": 33.15317554738726
-        },
-        {
-          "lat": 29.549608924856667,
-          "lon": 34.40519982712045
-        },
-        {
-          "lat": 32.82189403034779,
-          "lon": 36.296864544441654
-        },
-        {
-          "lat": 33.22593395540617,
-          "lon": 36.612669738017644
-        },
-        {
-          "lat": 33.23906464817435,
-          "lon": 36.00755101522187
         }
       ]
     }

@@ -11,7 +11,7 @@
       "label": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
       "first_seen": "2026-07-11",
       "last_seen": "2026-12-27",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -193,26 +193,6 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
-        },
-        {
-          "lat": 47.2410417403942,
-          "lon": 29.61412063093533
-        },
-        {
-          "lat": 45.75347750458784,
-          "lon": 32.04224714080203
-        },
-        {
-          "lat": 47.48508185572179,
-          "lon": 29.96273554535926
-        },
-        {
-          "lat": 50.457943303319844,
-          "lon": 28.654934935902
-        },
-        {
-          "lat": 45.48967851656784,
-          "lon": 31.095251176307737
         }
       ],
       "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
@@ -229,7 +209,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-26",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -291,26 +271,6 @@
         {
           "lat": 59.787372958931925,
           "lon": 108.27318202143516
-        },
-        {
-          "lat": 63.89170750753761,
-          "lon": 104.64065720566703
-        },
-        {
-          "lat": 58.75218127512657,
-          "lon": 106.68996853296085
-        },
-        {
-          "lat": 61.014012417195836,
-          "lon": 107.59616221004215
-        },
-        {
-          "lat": 59.25291085239335,
-          "lon": 106.21855336145138
-        },
-        {
-          "lat": 61.854176447827875,
-          "lon": 107.23642564585488
         }
       ]
     },
@@ -326,7 +286,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-27",
-      "intensity": 4,
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -388,22 +348,6 @@
       ]
     },
     {
-      "id": "protest-beirut",
-      "type": "protest",
-      "location": {
-        "name": "Beirut",
-        "lat": 33.8938,
-        "lon": 35.5018
-      },
-      "label": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
-    },
-    {
       "id": "conflict-iran",
       "type": "conflict",
       "location": {
@@ -415,7 +359,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -457,26 +401,6 @@
         {
           "lat": 35.17946601838571,
           "lon": 51.50571259168576
-        },
-        {
-          "lat": 30.746069227642515,
-          "lon": 54.36580543530309
-        },
-        {
-          "lat": 29.635537402277357,
-          "lon": 51.546781450162364
-        },
-        {
-          "lat": 29.491322623105212,
-          "lon": 51.383612127123314
-        },
-        {
-          "lat": 34.96524126722844,
-          "lon": 52.81293564610485
-        },
-        {
-          "lat": 35.299067077652914,
-          "lon": 53.862193762981846
         }
       ]
     },
@@ -491,8 +415,8 @@
       "label": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27",
-      "intensity": 1,
+      "last_seen": "2026-12-28",
+      "intensity": 6,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -554,6 +478,106 @@
         {
           "lat": 37.152688269308236,
           "lon": -97.57292459676472
+        },
+        {
+          "lat": 34.116119926358834,
+          "lon": -93.2073491890479
+        },
+        {
+          "lat": 39.004944855583354,
+          "lon": -94.7579894185447
+        },
+        {
+          "lat": 39.89036589951706,
+          "lon": -94.34687975210892
+        },
+        {
+          "lat": 38.00759246619805,
+          "lon": -98.6588583219015
+        },
+        {
+          "lat": 34.517970304127545,
+          "lon": -93.35953343984788
+        },
+        {
+          "lat": 39.21289723441515,
+          "lon": -95.3185407491224
+        },
+        {
+          "lat": 34.85938201632081,
+          "lon": -98.08926331314602
+        },
+        {
+          "lat": 36.48879791435269,
+          "lon": -96.03788115844209
+        },
+        {
+          "lat": 37.97230655513269,
+          "lon": -93.49135820988958
+        },
+        {
+          "lat": 35.67827396692878,
+          "lon": -95.01808241792573
+        },
+        {
+          "lat": 37.912293099314276,
+          "lon": -92.94674763864657
+        },
+        {
+          "lat": 34.091124287829764,
+          "lon": -93.97216174578706
+        },
+        {
+          "lat": 38.516843244090175,
+          "lon": -93.15389588562758
+        },
+        {
+          "lat": 37.95085245789026,
+          "lon": -95.99543142612114
+        },
+        {
+          "lat": 39.36966268424379,
+          "lon": -98.28475842366234
+        },
+        {
+          "lat": 38.3697643560308,
+          "lon": -97.89607526559885
+        },
+        {
+          "lat": 36.35301957939799,
+          "lon": -96.42129793461105
+        },
+        {
+          "lat": 34.82961812122693,
+          "lon": -98.41133620753345
+        },
+        {
+          "lat": 35.57143333823896,
+          "lon": -97.90946640924435
+        },
+        {
+          "lat": 34.88158078978085,
+          "lon": -93.37189557915028
+        },
+        {
+          "lat": 35.45554713706127,
+          "lon": -97.73926851673629
+        },
+        {
+          "lat": 34.2282419028313,
+          "lon": -93.11416115372434
+        },
+        {
+          "lat": 37.212055023578245,
+          "lon": -95.10445200132904
+        },
+        {
+          "lat": 39.680696771407895,
+          "lon": -93.01773723299225
+        },
+        {
+          "lat": 35.60809005368899,
+          "lon": -93.91632261325648
         }
       ]
     },
@@ -740,7 +764,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -802,26 +826,6 @@
         {
           "lat": 61.96861766168804,
           "lon": 23.175483882728614
-        },
-        {
-          "lat": 64.59706843176544,
-          "lon": 24.32440611404446
-        },
-        {
-          "lat": 59.030616416675066,
-          "lon": 25.430342449236043
-        },
-        {
-          "lat": 61.83805976741658,
-          "lon": 22.988719257784012
-        },
-        {
-          "lat": 59.11085439622877,
-          "lon": 26.74884851623044
-        },
-        {
-          "lat": 61.92933315812583,
-          "lon": 27.38997603196394
         }
       ]
     },
@@ -853,7 +857,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -895,29 +899,9 @@
         {
           "lat": 32.885738951895675,
           "lon": 37.37357189804212
-        },
-        {
-          "lat": 33.667045385569,
-          "lon": 33.15317554738726
-        },
-        {
-          "lat": 29.549608924856667,
-          "lon": 34.40519982712045
-        },
-        {
-          "lat": 32.82189403034779,
-          "lon": 36.296864544441654
-        },
-        {
-          "lat": 33.22593395540617,
-          "lon": 36.612669738017644
-        },
-        {
-          "lat": 33.23906464817435,
-          "lon": 36.00755101522187
         }
       ]
     }
   ],
-  "updated_at": "2026-12-27"
+  "updated_at": "2026-12-28"
 }
