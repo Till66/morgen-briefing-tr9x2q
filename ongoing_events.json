@@ -8,10 +8,10 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "label": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-27",
-      "intensity": 7,
+      "last_seen": "2026-12-29",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -193,9 +193,29 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
+        },
+        {
+          "lat": 47.2410417403942,
+          "lon": 29.61412063093533
+        },
+        {
+          "lat": 45.75347750458784,
+          "lon": 32.04224714080203
+        },
+        {
+          "lat": 47.48508185572179,
+          "lon": 29.96273554535926
+        },
+        {
+          "lat": 50.457943303319844,
+          "lon": 28.654934935902
+        },
+        {
+          "lat": 45.48967851656784,
+          "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
     },
     {
       "id": "conflict-russland",
@@ -209,7 +229,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-26",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -251,26 +271,6 @@
         {
           "lat": 63.75037015609685,
           "lon": 104.18022663561307
-        },
-        {
-          "lat": 62.484654079439274,
-          "lon": 103.05585023777137
-        },
-        {
-          "lat": 58.81504355682876,
-          "lon": 103.44979959332751
-        },
-        {
-          "lat": 63.88587262445732,
-          "lon": 103.33511471445232
-        },
-        {
-          "lat": 63.87191970330941,
-          "lon": 105.17372325174969
-        },
-        {
-          "lat": 59.787372958931925,
-          "lon": 108.27318202143516
         }
       ]
     },
@@ -286,7 +286,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-27",
-      "intensity": 3,
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": []
     },
@@ -412,11 +412,11 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+      "label": "Angriffe der USA: Was Trump von Kuba verlangt",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
-      "intensity": 6,
+      "last_seen": "2026-12-29",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -578,6 +578,46 @@
         {
           "lat": 35.60809005368899,
           "lon": -93.91632261325648
+        },
+        {
+          "lat": 39.33990691819901,
+          "lon": -96.35009825205329
+        },
+        {
+          "lat": 34.42646525856934,
+          "lon": -98.35575278591395
+        },
+        {
+          "lat": 37.90376965513285,
+          "lon": -97.62919960362714
+        },
+        {
+          "lat": 34.994509763318,
+          "lon": -95.77146224872604
+        },
+        {
+          "lat": 39.08391466575976,
+          "lon": -94.66305653640734
+        },
+        {
+          "lat": 35.49649690825155,
+          "lon": -96.95681869228424
+        },
+        {
+          "lat": 35.07679443040067,
+          "lon": -94.91941997164976
+        },
+        {
+          "lat": 36.02632213477868,
+          "lon": -95.97438396154435
+        },
+        {
+          "lat": 35.882513766151746,
+          "lon": -98.05890867269235
+        },
+        {
+          "lat": 37.420333201398456,
+          "lon": -94.39844462392013
         }
       ]
     },
@@ -764,7 +804,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -806,26 +846,6 @@
         {
           "lat": 59.63571420566766,
           "lon": 23.809951201064735
-        },
-        {
-          "lat": 61.849898525318,
-          "lon": 23.105397755565214
-        },
-        {
-          "lat": 60.072511320789815,
-          "lon": 23.293552488417493
-        },
-        {
-          "lat": 63.34814029714504,
-          "lon": 24.572652686082677
-        },
-        {
-          "lat": 60.61592768317215,
-          "lon": 23.864653793625454
-        },
-        {
-          "lat": 61.96861766168804,
-          "lon": 23.175483882728614
         }
       ]
     },
@@ -903,5 +923,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-28"
+  "updated_at": "2026-12-29"
 }
