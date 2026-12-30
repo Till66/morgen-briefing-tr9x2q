@@ -8,9 +8,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+      "label": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -215,7 +215,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
     },
     {
       "id": "conflict-russland",
@@ -286,66 +286,9 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-27",
-      "intensity": 2,
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": []
-    },
-    {
-      "id": "conflict-griechenland",
-      "type": "conflict",
-      "location": {
-        "name": "Griechenland",
-        "lat": 39.0742,
-        "lon": 21.8243
-      },
-      "label": "Brisante Wende im griechischen Abhörskandal",
-      "url": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 39.10778113184421,
-          "lon": 23.07127760638012
-        },
-        {
-          "lat": 42.01056695200958,
-          "lon": 24.813525598515298
-        },
-        {
-          "lat": 38.03846293439331,
-          "lon": 22.06452373632533
-        },
-        {
-          "lat": 39.00743817405226,
-          "lon": 23.775272452515498
-        },
-        {
-          "lat": 40.63890178080832,
-          "lon": 21.879901004756896
-        },
-        {
-          "lat": 37.04655676063512,
-          "lon": 23.97578371577996
-        },
-        {
-          "lat": 36.9567359565398,
-          "lon": 20.81248359942832
-        },
-        {
-          "lat": 37.15950415061053,
-          "lon": 23.427239736704095
-        },
-        {
-          "lat": 39.860999604023526,
-          "lon": 19.55164022623099
-        },
-        {
-          "lat": 38.45403798989557,
-          "lon": 20.08414576327257
-        }
-      ]
     },
     {
       "id": "conflict-iran",
@@ -412,10 +355,10 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Angriffe der USA: Was Trump von Kuba verlangt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+      "label": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -921,7 +864,177 @@
           "lon": 37.37357189804212
         }
       ]
+    },
+    {
+      "id": "conflict-t-rkei",
+      "type": "conflict",
+      "location": {
+        "name": "Türkei",
+        "lat": 38.9637,
+        "lon": 35.2433
+      },
+      "label": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 38.03866930520865,
+          "lon": 38.04234435058102
+        },
+        {
+          "lat": 36.17706867385856,
+          "lon": 37.12254879902956
+        },
+        {
+          "lat": 41.282651738374064,
+          "lon": 36.55485958639261
+        },
+        {
+          "lat": 37.98016376913797,
+          "lon": 33.33202372263314
+        },
+        {
+          "lat": 39.824260917728715,
+          "lon": 34.03613968168144
+        },
+        {
+          "lat": 39.11578588567379,
+          "lon": 35.639602892685936
+        },
+        {
+          "lat": 38.40191813828271,
+          "lon": 32.54058108697973
+        },
+        {
+          "lat": 36.3157378056802,
+          "lon": 37.312482465101866
+        },
+        {
+          "lat": 36.375219101451044,
+          "lon": 38.09738402836278
+        },
+        {
+          "lat": 39.17514296862452,
+          "lon": 36.76310181981805
+        },
+        {
+          "lat": 41.43569776057899,
+          "lon": 34.889955862835855
+        },
+        {
+          "lat": 41.59092429438197,
+          "lon": 34.500747860729284
+        },
+        {
+          "lat": 41.513311574399665,
+          "lon": 37.60735889023189
+        },
+        {
+          "lat": 36.700640726809425,
+          "lon": 37.241585291017564
+        },
+        {
+          "lat": 41.33065427619083,
+          "lon": 34.245971436872956
+        }
+      ]
+    },
+    {
+      "id": "conflict-london",
+      "type": "conflict",
+      "location": {
+        "name": "London",
+        "lat": 51.5072,
+        "lon": -0.1276
+      },
+      "label": "Auch London distanziert sich von US-Angriffen auf Kuba",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 50.7997624526787,
+          "lon": -0.11330074909033733
+        },
+        {
+          "lat": 52.79137127353236,
+          "lon": 2.629876655709901
+        },
+        {
+          "lat": 53.974861436057566,
+          "lon": -0.7910374185612976
+        },
+        {
+          "lat": 49.42509650007102,
+          "lon": 2.5266732169978026
+        },
+        {
+          "lat": 53.32228663222545,
+          "lon": 0.17245577004050267
+        },
+        {
+          "lat": 54.05727138604998,
+          "lon": -0.34421524549513477
+        },
+        {
+          "lat": 52.02414557525146,
+          "lon": -1.9681373396446318
+        },
+        {
+          "lat": 50.07365046443828,
+          "lon": 0.5073774919531724
+        },
+        {
+          "lat": 53.90449013559345,
+          "lon": -0.04452192641015201
+        },
+        {
+          "lat": 52.60660330733065,
+          "lon": 0.8214986200862329
+        },
+        {
+          "lat": 48.91936077944547,
+          "lon": 1.518364013562995
+        },
+        {
+          "lat": 53.00449106773093,
+          "lon": -0.27206384812343504
+        },
+        {
+          "lat": 52.51108497719631,
+          "lon": 2.767526602588018
+        },
+        {
+          "lat": 51.8256239411071,
+          "lon": 2.199209477835616
+        },
+        {
+          "lat": 53.62726225463004,
+          "lon": 1.2474146851816712
+        }
+      ]
+    },
+    {
+      "id": "protest-libanon",
+      "type": "protest",
+      "location": {
+        "name": "Libanon",
+        "lat": 33.8547,
+        "lon": 35.8623
+      },
+      "label": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
     }
   ],
-  "updated_at": "2026-12-29"
+  "updated_at": "2026-12-30"
 }
