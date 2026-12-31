@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:39:31.278112+00:00",
+  "generated_at": "2026-12-31T12:00:12.369637+00:00",
   "categories": [
     {
       "id": "politik",
@@ -45,10 +45,26 @@
   },
   "articles": [
     {
-      "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-      "summary": "Die Bundesanwaltschaft ermittelt in Baden-Württemberg wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+      "title": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+      "summary": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 31 Dec 2026 11:18:28 +0100"
+    },
+    {
+      "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+      "summary": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -58,13 +74,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 11:37:48 +0100"
+      "published": "Thu, 31 Dec 2026 08:46:08 +0100"
     },
     {
-      "title": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
-      "summary": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
+      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -74,13 +90,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 10:23:36 +0100"
+      "published": "Thu, 31 Dec 2026 00:00:35 +0100"
     },
     {
-      "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-      "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+      "title": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
+      "summary": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordhardt.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -90,13 +106,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 08:05:29 +0100"
+      "published": "Wed, 30 Dec 2026 19:01:48 +0100"
     },
     {
-      "title": "So könnte ein Silvester ohne Böller aussehen",
-      "summary": "Für manche ein buntes Spektakel, für andere gefährliche Lärm- und Umweltverschmutzung: Die Meinungen zu Silvesterfeuerwerk gehen weit auseinander. Welche Alternativen gäbe es zur Böllerei? Von Jonas Wronna.",
+      "title": "Daran muss die Agrarpolitik 2027 arbeiten",
+      "summary": "Bundesagrarminister Rainer nimmt einige ungelöste Probleme mit ins neue Jahr. An manchen davon arbeitet die Agrarpolitik schon seit Jahrzehnten. Doch es sind auch uneingelöste Versprechen aus dem Koalitionsvertrag dabei. Von Lorenz Storch.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -106,13 +122,45 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 06:43:04 +0100"
+      "published": "Wed, 30 Dec 2026 17:24:47 +0100"
     },
     {
-      "title": "Wie Weidel und Höcke sich annäherten",
-      "summary": "Einst wollte Alice Weidel den thüringischen Landeschef Björn Höcke aus der AfD werfen. Inzwischen sucht sie demonstrativ seine Nähe. Wie kam es dazu, dass aus den ehemaligen Gegnern Verbündete wurden? Von Kilian Pfeffer und Julie Kurz.",
+      "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+      "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
       "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Stuttgart",
+        "lat": 48.7758,
+        "lon": 9.1829
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 22:38:30 +0100"
+    },
+    {
+      "title": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+      "summary": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+      "category": "politik",
+      "event_type": "standard",
+      "location": {
+        "name": "Washington",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 16:38:25 +0100"
+    },
+    {
+      "title": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
+      "summary": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
+      "source": "Aktuelle Nachrichten aus Deutschland",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
       "category": "politik",
       "event_type": "standard",
       "location": {
@@ -122,61 +170,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 17:04:43 +0100"
+      "published": "Wed, 30 Dec 2026 14:49:22 +0100"
     },
     {
-      "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
-      "summary": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur Hoffnung. Von Kim Lucia Ruoff.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 12:42:00 +0100"
-    },
-    {
-      "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-      "summary": "Sie bleiben die Dauerbrenner unter den Babynamen: Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn. In der bundesweiten Liste taucht viel Altbewährtes auf - in den Ländern gibt es mehr Abwechslung.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 10:23:29 +0100"
-    },
-    {
-      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-      "summary": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
-      "source": "Aktuelle Nachrichten aus Deutschland",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-      "category": "politik",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 10:20:23 +0100"
-    },
-    {
-      "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
-      "summary": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
+      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+      "summary": "Der Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Und was bringt der Spritpreisdeckel?",
       "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
       "category": "wirtschaft",
       "event_type": "standard",
       "location": {
@@ -186,7 +186,87 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 12:18:37 +0100"
+      "published": "Thu, 31 Dec 2026 12:56:44 +0100"
+    },
+    {
+      "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
+      "summary": "Heiße Sommer werden zum Problem für Sektproduzenten. Wollen sie weiterhin Sekt in der gewohnten Qualität herstellen, müssen sie sich anpassen - im Weinberg und im Keller. Von M. Holzreiter und D. Bartoschek.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 31 Dec 2026 12:55:13 +0100"
+    },
+    {
+      "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+      "summary": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 19:37:32 +0100"
+    },
+    {
+      "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
+      "summary": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 19:35:56 +0100"
+    },
+    {
+      "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
+      "summary": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 19:21:58 +0100"
+    },
+    {
+      "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+      "summary": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
+      "source": "Wirtschaft und Börsen-Nachrichten",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+      "category": "wirtschaft",
+      "event_type": "standard",
+      "location": {
+        "name": "Deutschland",
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 13:14:26 +0100"
     },
     {
       "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
@@ -221,119 +301,71 @@
       "published": "Wed, 30 Dec 2026 05:10:26 +0100"
     },
     {
-      "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-      "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 08:05:29 +0100"
-    },
-    {
-      "title": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-      "summary": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": "Deutschland",
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 19:25:24 +0100"
-    },
-    {
-      "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-      "summary": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 12:47:28 +0100"
-    },
-    {
-      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-      "summary": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-      "category": "wirtschaft",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 10:20:23 +0100"
-    },
-    {
-      "title": "Marktbericht: DAX startet kleinen Endspurt",
-      "summary": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen.",
-      "source": "Wirtschaft und Börsen-Nachrichten",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-      "category": "wirtschaft",
-      "event_type": "trade",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 09:58:05 +0100"
-    },
-    {
-      "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-      "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+      "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+      "summary": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
-        "name": "Türkei",
-        "lat": 38.9637,
-        "lon": 35.2433
+        "name": "Ukraine",
+        "lat": 48.3794,
+        "lon": 31.1656
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 31 Dec 2026 12:11:31 +0100"
+    },
+    {
+      "title": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+      "summary": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Libanon",
+        "lat": 33.8547,
+        "lon": 35.8623
       },
       "connections": [
         {
           "from": {
-            "name": "Türkei",
-            "lat": 38.9637,
-            "lon": 35.2433
+            "name": "Libanon",
+            "lat": 33.8547,
+            "lon": 35.8623
           },
           "to": {
-            "name": "USA",
-            "lat": 37.0902,
-            "lon": -95.7129
+            "name": "Israel",
+            "lat": 31.0461,
+            "lon": 34.8516
           }
         }
       ],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 12:08:00 +0100"
+      "published": "Thu, 31 Dec 2026 10:58:44 +0100"
     },
     {
-      "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-      "summary": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+      "title": "Neue Welle von Cyberangriffen trifft Frankreich",
+      "summary": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 16:52:53 +0100"
+    },
+    {
+      "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "summary": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -343,13 +375,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 07:34:34 +0100"
+      "published": "Thu, 31 Dec 2026 05:10:29 +0100"
     },
     {
-      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-      "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+      "title": "Hintergrund: Wer hat welche Macht in Kuba?",
+      "summary": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblick.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
+      "category": "konflikte",
+      "event_type": "conflict",
+      "location": {
+        "name": "USA",
+        "lat": 37.0902,
+        "lon": -95.7129
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 16:58:29 +0100"
+    },
+    {
+      "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+      "summary": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -372,13 +420,13 @@
         }
       ],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 04:59:08 +0100"
+      "published": "Wed, 30 Dec 2026 15:29:43 +0100"
     },
     {
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+      "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+      "summary": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
       "category": "konflikte",
       "event_type": "conflict",
       "location": {
@@ -388,7 +436,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Fri, 25 Dec 2026 19:09:04 +0100"
+      "published": "Wed, 30 Dec 2026 07:34:34 +0100"
     },
     {
       "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
@@ -407,65 +455,84 @@
       "published": "Wed, 30 Dec 2026 03:49:12 +0100"
     },
     {
-      "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-      "summary": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+      "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "summary": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-      "category": "konflikte",
-      "event_type": "conflict",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+      "category": "welt",
+      "event_type": "protest",
       "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
-      },
-      "connections": [
-        {
-          "from": {
-            "name": "USA",
-            "lat": 37.0902,
-            "lon": -95.7129
-          },
-          "to": {
-            "name": "China",
-            "lat": 35.8617,
-            "lon": 104.1954
-          }
-        }
-      ],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 21:24:21 +0100"
-    },
-    {
-      "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
-      "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-      "category": "konflikte",
-      "event_type": "conflict",
-      "location": {
-        "name": "London",
-        "lat": 51.5072,
-        "lon": -0.1276
+        "name": "China",
+        "lat": 35.8617,
+        "lon": 104.1954
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 15:47:17 +0100"
+      "published": "Thu, 31 Dec 2026 10:39:06 +0100"
     },
     {
-      "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-      "summary": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+      "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+      "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
       "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-      "category": "konflikte",
-      "event_type": "conflict",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
+      "category": "welt",
+      "event_type": "standard",
       "location": {
-        "name": "USA",
-        "lat": 37.0902,
-        "lon": -95.7129
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 07:23:56 +0100"
+      "published": "Thu, 31 Dec 2026 10:01:51 +0100"
+    },
+    {
+      "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+      "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Türkei",
+        "lat": 38.9637,
+        "lon": 35.2433
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 31 Dec 2026 09:09:28 +0100"
+    },
+    {
+      "title": "Wie die EU größer werden soll",
+      "summary": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickhofen.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": null,
+        "lat": 51.1657,
+        "lon": 10.4515
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 18:13:37 +0100"
+    },
+    {
+      "title": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+      "summary": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+      "source": "Internationale Nachrichten aus aller Welt",
+      "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+      "category": "welt",
+      "event_type": "standard",
+      "location": {
+        "name": "Italien",
+        "lat": 41.8719,
+        "lon": 12.5674
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 14:56:25 +0100"
     },
     {
       "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
@@ -482,22 +549,6 @@
       "connections": [],
       "chokepoint_lane": null,
       "published": "Wed, 30 Dec 2026 12:35:41 +0100"
-    },
-    {
-      "title": "Extremisten oder Staat - wer hat die Macht im Libanon?",
-      "summary": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
-      "category": "welt",
-      "event_type": "protest",
-      "location": {
-        "name": "Libanon",
-        "lat": 33.8547,
-        "lon": 35.8623
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 09:20:38 +0100"
     },
     {
       "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
@@ -532,74 +583,10 @@
       "published": "Tue, 29 Dec 2026 02:52:48 +0100"
     },
     {
-      "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-      "summary": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": "Finnland",
-        "lat": 61.9241,
-        "lon": 25.7482
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 28 Dec 2026 19:57:36 +0100"
-    },
-    {
-      "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
-      "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 28 Dec 2026 03:05:24 +0100"
-    },
-    {
-      "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-      "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Mon, 28 Dec 2026 00:36:34 +0100"
-    },
-    {
-      "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
-      "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
-      "source": "Internationale Nachrichten aus aller Welt",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-      "category": "welt",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Sun, 27 Dec 2026 05:03:54 +0100"
-    },
-    {
-      "title": "Beau Greaves' Darts-WM-Märchen endet im Achtelfinale",
-      "summary": "Der phasenweise überragend spielende Rob Cross hat die wundersame Darts-WM-Reise von Ausnahmespielerin Beau Greaves im Achtelfinale beendet.",
+      "title": "Biathlon: Hettich-Walz verzichtet auf Weltcup in Pokljuka",
+      "summary": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/darts/ueberragender-cross-beendet-greaves-darts-maerchen,darts-wm-greaves-cross-100.html",
+      "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -609,13 +596,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 23:05:19 +0100"
+      "published": "Wed, 30 Dec 2026 20:35:07 +0100"
     },
     {
-      "title": "Darts-WM: Ryan Joyce schaltet Mitfavorit Michael van Gerwen aus",
-      "summary": "Der dreimalige Weltmeister Michael van Gerwen ist nach einer schwachen Leistung in der 3. Runde der Darts-WM überraschend gescheitert.",
+      "title": "Norwegen schnappt sich den Sieg in der Arena",
+      "summary": "Das Spektakel auf Schalke lief aus deutscher Sicht diesmal nicht wie erhofft. Während Norwegen gewann, leisteten sich Strelow und Co. zu viele Fehler.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html",
+      "url": "https://www.sportschau.de/wintersport/biathlon/norwegen-schnappt-sich-sieg-in-der-arena,world-team-challenge-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Norwegen",
+        "lat": 60.472,
+        "lon": 8.4689
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Wed, 30 Dec 2026 19:50:00 +0100"
+    },
+    {
+      "title": "So läuft der Wintersport ab Donnerstag in der Sportschau",
+      "summary": "Die Skispringer ziehen um nach Garmisch - und die Langläufern starten die Tour de Ski. Und der erste Biathlon-Weltcup des jungen Jahres steht auf dem Programm.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-ab-donnerstag-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -625,13 +628,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 21:46:18 +0100"
+      "published": "Wed, 30 Dec 2026 21:19:50 +0100"
     },
     {
-      "title": "Max Hopp verpasst Achtelfinale bei der Darts-WM",
-      "summary": "Max Hopp kommt in der dritten Runde der Darts-WM nicht an seine starken Leistungen zu Turnierbeginn heran. Die logische Folge: Der Hesse scheidet aus, noch dazu ziemlich unnötig.",
+      "title": "Historisches in Pokljuka - Weltmeisterin zurück, Olympiasieger fehlt",
+      "summary": "Die weltbesten Biathleten feiern den Jahreswechsel diesmal in Slowenien, weil es kurz nach Neujahr schon den ersten Weltcup gibt. Vor dem Weltcup gibt es Ärger - und Comeback-Freude.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/hr/hr-enttaeuschung-bei-darts-wm-max-hopp-verpasst-achtelfinale-100.html",
+      "url": "https://www.sportschau.de/wintersport/biathlon/historisches-in-pokljuka-weltmeisterin-zurueck-olympiasieger-fehlt,biathlon-vorschau-pokljuka-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -641,13 +644,29 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 17:55:42 +0100"
+      "published": "Wed, 30 Dec 2026 18:58:06 +0100"
     },
     {
-      "title": "Darts-WM: Comeback-Sieg! Gurney schmeißt van Veen raus",
-      "summary": "Schon wieder hat es bei der Darts-WM einen hochgesetzten Spieler erwischt: Daryl Gurney bezwang Vize-Weltmeister Gian van Veen dank eines starken Comebacks.",
+      "title": "Eintracht Frankfurt Frauen holen Lea Schüller zurück in die Bundesliga",
+      "summary": "Die Eintracht Frankfurt Frauen haben auf dem Transfermarkt zugeschlagen und einen echten Coup gelandet: Nationalstürmerin Lea Schüller wird in der Rückrunde für die Hessinnen auflaufen.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/darts/comeback-sieg-gurney-schmeisst-vorjahresfinalist-van-veen-raus,wm-london-12-28-100.html",
+      "url": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-frauen-holen-lea-schueller-zurueck-in-die-bundesliga-100.html",
+      "category": "sport",
+      "event_type": "standard",
+      "location": {
+        "name": "Frankfurt",
+        "lat": 50.1109,
+        "lon": 8.6821
+      },
+      "connections": [],
+      "chokepoint_lane": null,
+      "published": "Thu, 31 Dec 2026 12:46:39 +0100"
+    },
+    {
+      "title": "Spiel an Silvester - Fans rufen zum Boykott auf",
+      "summary": "Der KEC empfängt heute (13 Uhr) das Team aus Bremerhaven. Die Ansetzung sorgt bei vielen Fans für Unmut und für Boykott-Aufrufe.",
+      "source": "Aktuelle Sportmeldungen ",
+      "url": "https://www.sportschau.de/regional/wdr/wdr-spiel-an-silvester-fans-rufen-zum-boykott-auf-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -657,13 +676,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 08:01:57 +0100"
+      "published": "Thu, 31 Dec 2026 10:46:00 +0100"
     },
     {
-      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "summary": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM? Der Spielplan mit den wichtigsten Partien.",
+      "title": "Wirtz trifft und legt vor - FC Liverpool mit Top-Comeback bei Aston Villa",
+      "summary": "Alles sprach für einen Sieg von Aston Villa - dann brannten Tyrone Mings die Sicherungen durch. Nach dessen Roter Karte feierte der FC Liverpool mit Florian Wirtz einen ganz wichtigen Sieg.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -673,13 +692,13 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 07:59:53 +0100"
+      "published": "Wed, 30 Dec 2026 23:35:07 +0100"
     },
     {
-      "title": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
-      "summary": "Marius Lindvik hat das Auftaktspringen der 75. Vierschanzentournee in Oberstdorf gewonnen. Karl Geiger avancierte zum besten Deutschen.",
+      "title": "FC Arsenal veredelt in Fulham die Ausrutscher der Konkurrenz",
+      "summary": "Nach den Patzern der Verfolger hat der FC Arsenal seine Tabellenführung in der Premier League ausgebaut. Beim Gegner FC Fulham droht Trainer Alvaro Arbeloa das Aus.",
       "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
+      "url": "https://www.sportschau.de/fussball/premier-league/arsenal-veredelt-die-ausrutscher-der-konkurrenz,spielbericht-fulham-arsenal-100.html",
       "category": "sport",
       "event_type": "standard",
       "location": {
@@ -689,39 +708,7 @@
       },
       "connections": [],
       "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 19:42:05 +0100"
-    },
-    {
-      "title": "Schalke-Arena wird wieder zum Winterparadies",
-      "summary": "Heute startet der Biathlon auf Schalke. Für die Veranstalter heißt das: 3.000 Kubikmeter Schnee und ein Wettlauf gegen die Zeit.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/regional/wdr/wdr-schalke-arena-wird-wieder-zum-winterparadies-102.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Wed, 30 Dec 2026 05:02:00 +0100"
-    },
-    {
-      "title": "Emma Aicher scheidet auch im Slalom von Gosau aus - Tränen bei DSV-Star",
-      "summary": "Emma Aicher hat beim Weltcup von Gosau einen bitteren Jahresabschluss erlebt. Der DSV-Star schied im ersten Durchgang des Slaloms aus. Ähnlich erging es Lena Dürr.",
-      "source": "Aktuelle Sportmeldungen ",
-      "url": "https://www.sportschau.de/wintersport/ski-alpin/weltcup-gosau-slalom-emma-aicher-lena-duerr,ski-alpin-weltcup-gosau-slalom-100.html",
-      "category": "sport",
-      "event_type": "standard",
-      "location": {
-        "name": null,
-        "lat": 51.1657,
-        "lon": 10.4515
-      },
-      "connections": [],
-      "chokepoint_lane": null,
-      "published": "Tue, 29 Dec 2026 14:28:45 +0100"
+      "published": "Wed, 30 Dec 2026 22:45:18 +0100"
     }
   ],
   "crises": [
@@ -733,9 +720,9 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "label": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -940,7 +927,7 @@
           "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html"
     },
     {
       "id": "conflict-russland",
@@ -1011,66 +998,9 @@
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-27",
-      "intensity": 1,
-      "chokepoint_lane": null,
-      "subpoints": []
-    },
-    {
-      "id": "conflict-iran",
-      "type": "conflict",
-      "location": {
-        "name": "Iran",
-        "lat": 32.4279,
-        "lon": 53.688
-      },
-      "label": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
       "intensity": 0,
       "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 34.314317452452336,
-          "lon": 54.308931541458925
-        },
-        {
-          "lat": 31.76886970091131,
-          "lon": 54.692949896597526
-        },
-        {
-          "lat": 29.538438052420723,
-          "lon": 51.63503596293624
-        },
-        {
-          "lat": 33.59221060018118,
-          "lon": 51.948650845072386
-        },
-        {
-          "lat": 32.01312081668145,
-          "lon": 51.39715410730736
-        },
-        {
-          "lat": 30.094153977610326,
-          "lon": 56.561110202577225
-        },
-        {
-          "lat": 30.595025316608496,
-          "lon": 54.547099416960755
-        },
-        {
-          "lat": 35.42161254304278,
-          "lon": 54.89078023607163
-        },
-        {
-          "lat": 34.08406327260066,
-          "lon": 55.9460103234523
-        },
-        {
-          "lat": 35.17946601838571,
-          "lon": 51.50571259168576
-        }
-      ]
+      "subpoints": []
     },
     {
       "id": "conflict-usa",
@@ -1080,10 +1010,10 @@
         "lat": 37.0902,
         "lon": -95.7129
       },
-      "label": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+      "label": "Hintergrund: Wer hat welche Macht in Kuba?",
+      "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -1290,120 +1220,6 @@
       ]
     },
     {
-      "id": "conflict-polen",
-      "type": "conflict",
-      "location": {
-        "name": "Polen",
-        "lat": 51.9194,
-        "lon": 19.1451
-      },
-      "label": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 51.009310247384086,
-          "lon": 19.52671016241219
-        },
-        {
-          "lat": 51.268867333021916,
-          "lon": 20.220932986290528
-        },
-        {
-          "lat": 52.50150158152089,
-          "lon": 21.541303291927512
-        },
-        {
-          "lat": 52.426743978040705,
-          "lon": 20.054672188255743
-        },
-        {
-          "lat": 49.023836888849466,
-          "lon": 19.830324861298973
-        },
-        {
-          "lat": 51.99265653104886,
-          "lon": 21.201858155826656
-        },
-        {
-          "lat": 50.72566490754222,
-          "lon": 19.67325012064021
-        },
-        {
-          "lat": 51.43218876664881,
-          "lon": 19.400413936447563
-        },
-        {
-          "lat": 52.83624476749898,
-          "lon": 19.739278216437384
-        },
-        {
-          "lat": 54.68723291757289,
-          "lon": 18.97683596971476
-        }
-      ]
-    },
-    {
-      "id": "conflict-kiew",
-      "type": "conflict",
-      "location": {
-        "name": "Kiew",
-        "lat": 50.4501,
-        "lon": 30.5234
-      },
-      "label": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 52.62998156601318,
-          "lon": 28.326232658589543
-        },
-        {
-          "lat": 50.3313085159312,
-          "lon": 33.389491863221046
-        },
-        {
-          "lat": 51.20745816912664,
-          "lon": 30.683347839835644
-        },
-        {
-          "lat": 52.64227211408358,
-          "lon": 29.159287383864232
-        },
-        {
-          "lat": 49.989688305293484,
-          "lon": 29.873332284175866
-        },
-        {
-          "lat": 52.789783221965024,
-          "lon": 32.13611678810304
-        },
-        {
-          "lat": 47.613306473030896,
-          "lon": 31.572025212639716
-        },
-        {
-          "lat": 50.49795398325134,
-          "lon": 28.57057723397705
-        },
-        {
-          "lat": 48.97908699220479,
-          "lon": 28.400787643530357
-        },
-        {
-          "lat": 48.940084609533564,
-          "lon": 28.087134363895778
-        }
-      ]
-    },
-    {
       "id": "conflict-gaza",
       "type": "conflict",
       "location": {
@@ -1602,7 +1418,7 @@
       "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1644,26 +1460,6 @@
         {
           "lat": 39.17514296862452,
           "lon": 36.76310181981805
-        },
-        {
-          "lat": 41.43569776057899,
-          "lon": 34.889955862835855
-        },
-        {
-          "lat": 41.59092429438197,
-          "lon": 34.500747860729284
-        },
-        {
-          "lat": 41.513311574399665,
-          "lon": 37.60735889023189
-        },
-        {
-          "lat": 36.700640726809425,
-          "lon": 37.241585291017564
-        },
-        {
-          "lat": 41.33065427619083,
-          "lon": 34.245971436872956
         }
       ]
     },
@@ -1679,7 +1475,7 @@
       "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1721,26 +1517,6 @@
         {
           "lat": 52.60660330733065,
           "lon": 0.8214986200862329
-        },
-        {
-          "lat": 48.91936077944547,
-          "lon": 1.518364013562995
-        },
-        {
-          "lat": 53.00449106773093,
-          "lon": -0.27206384812343504
-        },
-        {
-          "lat": 52.51108497719631,
-          "lon": 2.767526602588018
-        },
-        {
-          "lat": 51.8256239411071,
-          "lon": 2.199209477835616
-        },
-        {
-          "lat": 53.62726225463004,
-          "lon": 1.2474146851816712
         }
       ]
     },
@@ -1756,6 +1532,176 @@
       "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
+      "intensity": 0,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-libanon",
+      "type": "conflict",
+      "location": {
+        "name": "Libanon",
+        "lat": 33.8547,
+        "lon": 35.8623
+      },
+      "label": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 35.08641741148264,
+          "lon": 36.34296952533104
+        },
+        {
+          "lat": 33.357864365073475,
+          "lon": 37.621224423427996
+        },
+        {
+          "lat": 35.52647271905164,
+          "lon": 35.41051206828305
+        },
+        {
+          "lat": 36.68397986602981,
+          "lon": 35.87435056510215
+        },
+        {
+          "lat": 31.463858130970124,
+          "lon": 33.238745484435285
+        },
+        {
+          "lat": 32.89288249144549,
+          "lon": 34.98919178113986
+        },
+        {
+          "lat": 33.99781813496592,
+          "lon": 33.40849748484022
+        },
+        {
+          "lat": 31.18912794818767,
+          "lon": 36.81101308886183
+        },
+        {
+          "lat": 34.30592929323726,
+          "lon": 34.24929456290039
+        },
+        {
+          "lat": 35.28182928411251,
+          "lon": 35.73092367784339
+        },
+        {
+          "lat": 34.052103533663,
+          "lon": 34.890949455408716
+        },
+        {
+          "lat": 35.3315490852967,
+          "lon": 34.02218311617632
+        },
+        {
+          "lat": 35.12794185573339,
+          "lon": 35.0312547626695
+        },
+        {
+          "lat": 33.50723245286935,
+          "lon": 36.666029444696505
+        },
+        {
+          "lat": 31.33429856746709,
+          "lon": 36.224436358246706
+        }
+      ]
+    },
+    {
+      "id": "conflict-frankreich",
+      "type": "conflict",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Neue Welle von Cyberangriffen trifft Frankreich",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 45.915260152718346,
+          "lon": -0.6345767860051894
+        },
+        {
+          "lat": 44.0141308962731,
+          "lon": 1.6519135338238935
+        },
+        {
+          "lat": 43.33155325583032,
+          "lon": 4.482713496411269
+        },
+        {
+          "lat": 45.6768928815189,
+          "lon": 3.1206365281394994
+        },
+        {
+          "lat": 47.93219036359205,
+          "lon": 1.7503498517190685
+        },
+        {
+          "lat": 47.859729563631525,
+          "lon": 0.32126278902002636
+        },
+        {
+          "lat": 45.55691212203794,
+          "lon": 3.3862586764916216
+        },
+        {
+          "lat": 45.97331231583732,
+          "lon": 5.10998907476931
+        },
+        {
+          "lat": 47.625256594495674,
+          "lon": 0.7184404653170937
+        },
+        {
+          "lat": 48.55797277574893,
+          "lon": 1.0608894506009268
+        },
+        {
+          "lat": 45.30961612487483,
+          "lon": 0.1883644550409782
+        },
+        {
+          "lat": 46.6189281185998,
+          "lon": 1.5031718019034415
+        },
+        {
+          "lat": 46.09819467538973,
+          "lon": 2.1692676660862675
+        },
+        {
+          "lat": 48.67583414446978,
+          "lon": 3.231686186784223
+        },
+        {
+          "lat": 43.360189050133854,
+          "lon": 3.098220124151492
+        }
+      ]
+    },
+    {
+      "id": "protest-china",
+      "type": "protest",
+      "location": {
+        "name": "China",
+        "lat": 35.8617,
+        "lon": 104.1954
+      },
+      "label": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
       "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": []
