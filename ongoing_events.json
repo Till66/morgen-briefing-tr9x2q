@@ -11,7 +11,7 @@
       "label": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
       "first_seen": "2026-07-11",
       "last_seen": "2026-12-31",
-      "intensity": 8,
+      "intensity": 7,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -193,26 +193,6 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
-        },
-        {
-          "lat": 47.2410417403942,
-          "lon": 29.61412063093533
-        },
-        {
-          "lat": 45.75347750458784,
-          "lon": 32.04224714080203
-        },
-        {
-          "lat": 47.48508185572179,
-          "lon": 29.96273554535926
-        },
-        {
-          "lat": 50.457943303319844,
-          "lon": 28.654934935902
-        },
-        {
-          "lat": 45.48967851656784,
-          "lon": 31.095251176307737
         }
       ],
       "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html"
@@ -301,7 +281,7 @@
       "label": "Hintergrund: Wer hat welche Macht in Kuba?",
       "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -515,11 +495,11 @@
         "lat": 31.5,
         "lon": 34.47
       },
-      "label": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "label": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "intensity": 0,
+      "last_seen": "2027-01-01",
+      "intensity": 1,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -561,6 +541,26 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
+        },
+        {
+          "lat": 29.70543966516979,
+          "lon": 31.731139805489484
+        },
+        {
+          "lat": 31.872210198867183,
+          "lon": 33.97021486554765
+        },
+        {
+          "lat": 30.259098132084844,
+          "lon": 35.608834927263395
+        },
+        {
+          "lat": 33.32409579512293,
+          "lon": 33.95328104347067
+        },
+        {
+          "lat": 33.86002521248535,
+          "lon": 37.36008205893684
         }
       ]
     },
@@ -836,7 +836,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -878,26 +878,6 @@
         {
           "lat": 35.28182928411251,
           "lon": 35.73092367784339
-        },
-        {
-          "lat": 34.052103533663,
-          "lon": 34.890949455408716
-        },
-        {
-          "lat": 35.3315490852967,
-          "lon": 34.02218311617632
-        },
-        {
-          "lat": 35.12794185573339,
-          "lon": 35.0312547626695
-        },
-        {
-          "lat": 33.50723245286935,
-          "lon": 36.666029444696505
-        },
-        {
-          "lat": 31.33429856746709,
-          "lon": 36.224436358246706
         }
       ]
     },
@@ -912,8 +892,8 @@
       "label": "Neue Welle von Cyberangriffen trifft Frankreich",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "intensity": 1,
+      "last_seen": "2027-01-01",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -975,6 +955,26 @@
         {
           "lat": 43.360189050133854,
           "lon": 3.098220124151492
+        },
+        {
+          "lat": 44.075225155199234,
+          "lon": 0.6815046506521767
+        },
+        {
+          "lat": 45.18800764170709,
+          "lon": 1.9553432832231845
+        },
+        {
+          "lat": 47.09365933724578,
+          "lon": 1.4702755462871342
+        },
+        {
+          "lat": 48.53023305020115,
+          "lon": -0.7168540728221076
+        },
+        {
+          "lat": 43.83830980564941,
+          "lon": 4.199873355715855
         }
       ]
     },
@@ -990,10 +990,164 @@
       "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": []
+    },
+    {
+      "id": "conflict-kiew",
+      "type": "conflict",
+      "location": {
+        "name": "Kiew",
+        "lat": 50.4501,
+        "lon": 30.5234
+      },
+      "label": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 52.62998156601318,
+          "lon": 28.326232658589543
+        },
+        {
+          "lat": 50.3313085159312,
+          "lon": 33.389491863221046
+        },
+        {
+          "lat": 51.20745816912664,
+          "lon": 30.683347839835644
+        },
+        {
+          "lat": 52.64227211408358,
+          "lon": 29.159287383864232
+        },
+        {
+          "lat": 49.989688305293484,
+          "lon": 29.873332284175866
+        },
+        {
+          "lat": 52.789783221965024,
+          "lon": 32.13611678810304
+        },
+        {
+          "lat": 47.613306473030896,
+          "lon": 31.572025212639716
+        },
+        {
+          "lat": 50.49795398325134,
+          "lon": 28.57057723397705
+        },
+        {
+          "lat": 48.97908699220479,
+          "lon": 28.400787643530357
+        },
+        {
+          "lat": 48.940084609533564,
+          "lon": 28.087134363895778
+        },
+        {
+          "lat": 47.94889658466643,
+          "lon": 29.295217752572665
+        },
+        {
+          "lat": 49.311037932939485,
+          "lon": 29.905565967110117
+        },
+        {
+          "lat": 53.269015380122816,
+          "lon": 31.036540829632322
+        },
+        {
+          "lat": 50.509987159396864,
+          "lon": 27.66817148841712
+        },
+        {
+          "lat": 48.069011109543155,
+          "lon": 29.35509277567223
+        }
+      ]
+    },
+    {
+      "id": "conflict-moskau",
+      "type": "conflict",
+      "location": {
+        "name": "Moskau",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "label": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 53.85079470076873,
+          "lon": 39.21049073394714
+        },
+        {
+          "lat": 54.43292296817385,
+          "lon": 37.34577609425161
+        },
+        {
+          "lat": 56.315625424933764,
+          "lon": 35.332420415835436
+        },
+        {
+          "lat": 57.070031118260474,
+          "lon": 38.02364534168205
+        },
+        {
+          "lat": 54.1333272409845,
+          "lon": 39.598913219012886
+        },
+        {
+          "lat": 54.52378718370683,
+          "lon": 40.23348585596238
+        },
+        {
+          "lat": 56.705154924715444,
+          "lon": 38.005178698619986
+        },
+        {
+          "lat": 57.61803819033761,
+          "lon": 38.827676879249324
+        },
+        {
+          "lat": 58.440967664588705,
+          "lon": 39.74073244886106
+        },
+        {
+          "lat": 58.38256820429665,
+          "lon": 38.410024057518115
+        },
+        {
+          "lat": 57.51671356919169,
+          "lon": 39.856031501912405
+        },
+        {
+          "lat": 54.1458828807126,
+          "lon": 35.38094586287263
+        },
+        {
+          "lat": 57.510961849957695,
+          "lon": 38.95534149281654
+        },
+        {
+          "lat": 55.2444018672233,
+          "lon": 37.617962361039005
+        },
+        {
+          "lat": 57.98679453449971,
+          "lon": 37.716966003859525
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }
