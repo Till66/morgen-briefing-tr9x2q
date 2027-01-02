@@ -8,10 +8,10 @@
         "lat": 48.3794,
         "lon": 31.1656
       },
-      "label": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+      "label": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
       "first_seen": "2026-07-11",
-      "last_seen": "2026-12-31",
-      "intensity": 7,
+      "last_seen": "2027-01-02",
+      "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -193,66 +193,29 @@
         {
           "lat": 48.94199973988928,
           "lon": 33.41227151673853
+        },
+        {
+          "lat": 47.2410417403942,
+          "lon": 29.61412063093533
+        },
+        {
+          "lat": 45.75347750458784,
+          "lon": 32.04224714080203
+        },
+        {
+          "lat": 47.48508185572179,
+          "lon": 29.96273554535926
+        },
+        {
+          "lat": 50.457943303319844,
+          "lon": 28.654934935902
+        },
+        {
+          "lat": 45.48967851656784,
+          "lon": 31.095251176307737
         }
       ],
-      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html"
-    },
-    {
-      "id": "conflict-russland",
-      "type": "conflict",
-      "location": {
-        "name": "Russland",
-        "lat": 61.524,
-        "lon": 105.3188
-      },
-      "label": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-26",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": [
-        {
-          "lat": 62.13926280306635,
-          "lon": 104.05053692769644
-        },
-        {
-          "lat": 62.66278424887983,
-          "lon": 103.3482246131157
-        },
-        {
-          "lat": 59.306593407850386,
-          "lon": 104.89106372011291
-        },
-        {
-          "lat": 60.25983483876098,
-          "lon": 106.67319605693201
-        },
-        {
-          "lat": 63.26064523398891,
-          "lon": 104.01409593309744
-        },
-        {
-          "lat": 64.38928812252574,
-          "lon": 105.49589105442675
-        },
-        {
-          "lat": 63.11154012002319,
-          "lon": 102.48753231673817
-        },
-        {
-          "lat": 63.52960888950844,
-          "lon": 106.88460029487744
-        },
-        {
-          "lat": 63.52643587535863,
-          "lon": 104.26130963254424
-        },
-        {
-          "lat": 63.75037015609685,
-          "lon": 104.18022663561307
-        }
-      ]
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
     },
     {
       "id": "protest-frankreich",
@@ -281,7 +244,7 @@
       "label": "Hintergrund: Wer hat welche Macht in Kuba?",
       "url": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "intensity": 8,
       "chokepoint_lane": null,
       "subpoints": [
@@ -499,7 +462,7 @@
       "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
       "first_seen": "2026-12-25",
       "last_seen": "2027-01-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -541,26 +504,6 @@
         {
           "lat": 32.88771255043981,
           "lon": 32.23738530648113
-        },
-        {
-          "lat": 29.70543966516979,
-          "lon": 31.731139805489484
-        },
-        {
-          "lat": 31.872210198867183,
-          "lon": 33.97021486554765
-        },
-        {
-          "lat": 30.259098132084844,
-          "lon": 35.608834927263395
-        },
-        {
-          "lat": 33.32409579512293,
-          "lon": 33.95328104347067
-        },
-        {
-          "lat": 33.86002521248535,
-          "lon": 37.36008205893684
         }
       ]
     },
@@ -620,22 +563,6 @@
           "lon": 23.809951201064735
         }
       ]
-    },
-    {
-      "id": "protest-argentinien",
-      "type": "protest",
-      "location": {
-        "name": "Argentinien",
-        "lat": -38.4161,
-        "lon": -63.6167
-      },
-      "label": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "intensity": 0,
-      "chokepoint_lane": null,
-      "subpoints": []
     },
     {
       "id": "conflict-israel",
@@ -892,8 +819,8 @@
       "label": "Neue Welle von Cyberangriffen trifft Frankreich",
       "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "intensity": 2,
+      "last_seen": "2027-01-02",
+      "intensity": 3,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -975,6 +902,26 @@
         {
           "lat": 43.83830980564941,
           "lon": 4.199873355715855
+        },
+        {
+          "lat": 44.02748710694013,
+          "lon": 0.6771608690309014
+        },
+        {
+          "lat": 45.15654840471655,
+          "lon": 3.355213689919727
+        },
+        {
+          "lat": 46.23358804210452,
+          "lon": 4.766603720539274
+        },
+        {
+          "lat": 48.31896392993186,
+          "lon": 0.9551396763177213
+        },
+        {
+          "lat": 45.887500047969986,
+          "lon": 3.3106191626871277
         }
       ]
     },
@@ -1005,8 +952,8 @@
       "label": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "intensity": 1,
+      "last_seen": "2027-01-02",
+      "intensity": 2,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1068,6 +1015,26 @@
         {
           "lat": 48.069011109543155,
           "lon": 29.35509277567223
+        },
+        {
+          "lat": 51.45047349201747,
+          "lon": 28.871659015322724
+        },
+        {
+          "lat": 51.86005130557798,
+          "lon": 30.754070191168474
+        },
+        {
+          "lat": 49.68477979259665,
+          "lon": 31.144236065993837
+        },
+        {
+          "lat": 50.77939239313334,
+          "lon": 31.598203924671093
+        },
+        {
+          "lat": 50.357442341474105,
+          "lon": 32.2222066715884
         }
       ]
     },
@@ -1083,7 +1050,7 @@
       "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "intensity": 1,
+      "intensity": 0,
       "chokepoint_lane": null,
       "subpoints": [
         {
@@ -1125,29 +1092,122 @@
         {
           "lat": 58.38256820429665,
           "lon": 38.410024057518115
+        }
+      ]
+    },
+    {
+      "id": "storm-frankreich",
+      "type": "storm",
+      "location": {
+        "name": "Frankreich",
+        "lat": 46.2276,
+        "lon": 2.2137
+      },
+      "label": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "intensity": 1,
+      "chokepoint_lane": null,
+      "subpoints": []
+    },
+    {
+      "id": "conflict-iran",
+      "type": "conflict",
+      "location": {
+        "name": "Iran",
+        "lat": 32.4279,
+        "lon": 53.688
+      },
+      "label": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "intensity": 2,
+      "chokepoint_lane": null,
+      "subpoints": [
+        {
+          "lat": 34.314317452452336,
+          "lon": 54.308931541458925
         },
         {
-          "lat": 57.51671356919169,
-          "lon": 39.856031501912405
+          "lat": 31.76886970091131,
+          "lon": 54.692949896597526
         },
         {
-          "lat": 54.1458828807126,
-          "lon": 35.38094586287263
+          "lat": 29.538438052420723,
+          "lon": 51.63503596293624
         },
         {
-          "lat": 57.510961849957695,
-          "lon": 38.95534149281654
+          "lat": 33.59221060018118,
+          "lon": 51.948650845072386
         },
         {
-          "lat": 55.2444018672233,
-          "lon": 37.617962361039005
+          "lat": 32.01312081668145,
+          "lon": 51.39715410730736
         },
         {
-          "lat": 57.98679453449971,
-          "lon": 37.716966003859525
+          "lat": 30.094153977610326,
+          "lon": 56.561110202577225
+        },
+        {
+          "lat": 30.595025316608496,
+          "lon": 54.547099416960755
+        },
+        {
+          "lat": 35.42161254304278,
+          "lon": 54.89078023607163
+        },
+        {
+          "lat": 34.08406327260066,
+          "lon": 55.9460103234523
+        },
+        {
+          "lat": 35.17946601838571,
+          "lon": 51.50571259168576
+        },
+        {
+          "lat": 30.746069227642515,
+          "lon": 54.36580543530309
+        },
+        {
+          "lat": 29.635537402277357,
+          "lon": 51.546781450162364
+        },
+        {
+          "lat": 29.491322623105212,
+          "lon": 51.383612127123314
+        },
+        {
+          "lat": 34.96524126722844,
+          "lon": 52.81293564610485
+        },
+        {
+          "lat": 35.299067077652914,
+          "lon": 53.862193762981846
+        },
+        {
+          "lat": 35.12243445535492,
+          "lon": 56.26643792708089
+        },
+        {
+          "lat": 32.26638421062307,
+          "lon": 52.70885998096058
+        },
+        {
+          "lat": 33.90225158269349,
+          "lon": 54.011027908178754
+        },
+        {
+          "lat": 33.23949674790958,
+          "lon": 51.214738362975126
+        },
+        {
+          "lat": 30.222955083649946,
+          "lon": 52.005883823839454
         }
       ]
     }
   ],
-  "updated_at": "2027-01-01"
+  "updated_at": "2027-01-02"
 }
